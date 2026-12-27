@@ -9,3 +9,5 @@ export const soon: Site = { id: "soon", async read({ now }) {
 } };
 /** A page that reads differently from last night is worth a look for two weeks. */
 export const withChange = (now: Soon[], was: Soon[] | undefined, t: Date): Soon[] => now.map((x) => { const o = was?.find((y) => y.id === x.id), moved = !!o?.mark && !!x.mark && o.mark !== x.mark; return { ...x, mark: x.mark ?? o?.mark, seen: x.seen ?? o?.seen, changed: moved ? t.toISOString() : o?.changed && +t - +new Date(o.changed) < 14 * 864e5 ? o.changed : undefined }; });
+/** A contest that Claude noted is left out when the list already has it, such as "NISM Ideathon 2026" beside Unstop's "Ideathon 2026 Competition" by NISM. */
+export const notTwice = (l: Soon[], have: { name: string; inst?: string; by?: string }[]): Soon[] => { const set = (s: string) => new Set(s.toLowerCase().match(/[a-z0-9]+/g) ?? []), all = have.map((c) => set(`${c.name} ${c.inst ?? ""} ${c.by ?? ""}`)); return l.filter((x) => { const w = [...set(x.name)]; return !x.id.startsWith("note-") || w.length < 3 || !all.some((a) => w.every((y) => a.has(y))); }); };

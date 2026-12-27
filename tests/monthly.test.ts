@@ -35,3 +35,8 @@ test("a last date is taken for a trip EVO has, and counts only when the page sho
   assert.equal(merge(empty(), { runs: [{ at: day, on: `${day}T04:00:00.000Z`, effort: "high" }], jobs: n.jobs, finds: n.finds }, day)!.finds.length, 1);
   const now = new Date("2027-01-02T03:00:00+05:30"), x = { country: "United States" } as any, t = { closes: null, state: "unknown", sources: [] } as any, yes = dated(x, t, d() as Note, "TreeHacks\nApplications close January 10, 2027", now), no = dated(x, t, d() as Note, "TreeHacks\nComing soon", now); assert.ok(yes.closes); assert.equal(yes.state, "open"); assert.equal(no.closes, null); assert.match(no.flags!.join(" "), /couldn't see that/); assert.equal(dated(x, t, d() as Note, undefined, now, yes).closes, yes.closes, "a page that is down for a night doesn't lose the date"); assert.equal(dated(x, { ...t, closes: "x" }, d() as Note, "", now).closes, "x");
 });
+test("a contest that Claude noted isn't shown twice when Unstop has it under a longer name", async () => {
+  const { notTwice } = await import("../scan/sites/soon.ts"), note = (id: string, name: string) => ({ id, name, host: "Online", when: "", line: "", todo: "", match: [], until: "2026-12-31", url: "https://x.org" }) as never;
+  const left = notTwice([note("note-1", "NISM Ideathon 2026"), note("note-2", "Stevens High Frequency Trading Competition 2027"), note("own-1", "NISM Ideathon 2026"), note("note-3", "Ideathon 2026")], [{ name: "Ideathon 2026 Competition", inst: "nism" }]).map((x) => x.id);
+  assert.deepEqual(left, ["note-2", "own-1", "note-3"], "a short name says too little, and entries written by hand always stay");
+});
