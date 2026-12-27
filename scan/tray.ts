@@ -14,6 +14,9 @@ const covers = (e: Event, day: string) => dayKey(e.start) <= day && day <= dayKe
 const IG = / on Instagram$/, PAST = /\b(?:admissions? open|grand success|congratulations|winners?|throwback|recap|highlights?)\b/i;
 /** The hall's own post about 17 January, 7 PM is about the show in that hall at that hour, when there is only one. */
 const there = (r: Event, events: Event[]) => { if (r.timeUnknown || !r.at || !IG.test(r.sources[0]?.name ?? "")) return undefined; const l = events.filter((e) => !e.timeUnknown && e.at && e.id !== r.id && Math.abs(+new Date(e.start) - +new Date(r.start)) <= 15 * 6e4 && Math.hypot(e.at[0] - r.at![0], e.at[1] - r.at![1]) < .003); return l.length === 1 ? l[0] : undefined; };
+const postOnly = (e: Event) => e.sources.every((s) => /\/\/(?:www\.)?(?:instagram|facebook|threads)\.(?:com|net)\/|\/\/t\.me\//.test(s.url)), close = (a: Event, b: Event) => !a.at || !b.at || Math.hypot(a.at[0] - b.at[0], a.at[1] - b.at[1]) < .02;
+/** A post about a plan that another site lists backs that plan up. It never changes the plan's own facts, so a post about its children's corner can't turn a festival into a children's event. */
+export const ownPlans = (list: Event[]) => { const known = list.filter((e) => !postOnly(e)); return list.filter((p) => !postOnly(p) || !known.some((e) => covers(e, dayKey(p.start)) && close(e, p) && about(e, `${p.title}\n${p.line}\n${p.details?.about ?? ""}`))); };
 export function tray(review: Event[], events: Event[]): { review: Event[]; posts: Seen[] } {
   const out: Event[] = [], posts: Seen[] = [];
   for (const seen of review) {
