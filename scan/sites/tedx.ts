@@ -1,0 +1,47 @@
+// TED keeps one public list of every licensed TEDx event in the world, with its day, hall and whether the public may come.
+// Mumbai's colleges show up there weeks before their posters do. The list is read page by page until four months ahead.
+import type { Event, Fest, Point } from "../../src/lib/types.ts"; import { AHEAD, dayKey, daysTo, f, noon } from "../../src/lib/time.ts"; import { km } from "../../src/lib/rules.ts"; import type { Site } from "../site.ts"; import { build } from "../build.ts"; import { get, type Page } from "../net.ts"; import { AREAS, areaOf, inMumbai } from "../places.ts"; import { clean, cut } from "../text.ts"; import INST from "../../data/hand/institutes.json" with { type: "json" };
+const LIST = "https://www.ted.com/tedx/events";
+type Place = { city?: string | null; countryName?: string | null; latitude?: number | null; longitude?: number | null; name?: string | null; address1?: string | null; address2?: string | null };
+export type Tedx = { id: string; title: string; beginAt: string; endAt?: string | null; availability?: string; licenseLabel?: string; venue: Place; theme?: string | null; description?: string | null; isFull?: boolean; isPrivate?: boolean; rsvpUrl?: string | null; ticketPrice?: number | string | null; currencyCode?: string | null; speakers?: { name?: string; user?: { name?: { full?: string } } }[] };
+/** The page carries its own facts as data, so nothing has to be guessed from the layout. */
+const facts = (p: Page): any => { try { return JSON.parse(p.body.match(/__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/)?.[1] ?? "null")?.props?.pageProps ?? null; } catch { return null; } };
+const at = (v: Place): Point | null => (v.latitude && v.longitude ? [v.latitude, v.longitude] : null), ist = (d: string) => new Date(+new Date(d) + 330 * 6e4).toISOString().slice(0, 16);
+/** The city and what lies within an easy train ride: Kalyan, Kharghar, Panvel. */
+export const close = (e: Tedx) => /india/i.test(e.venue.countryName ?? "") && (inMumbai(at(e.venue)) || /mumbai|मुंबई|\bthane\b|kalyan|kharghar|panvel|dombivli|vasai|virar/i.test(e.venue.city ?? ""));
+/** "TEDxIIM Bangalore" and "TEDxIIMUdaipur Play" are at institutes EVO follows. "TEDxIIMT University" and "TEDxIIIT Pune" aren't. */
+const plain = (s: string) => s.toLowerCase().replace(/[^a-z]/g, ""), HOME = new Map(Object.entries(INST as Record<string, { name: string }>).map(([id, x]) => [plain(x.name), id])), SHORT: Record<string, string> = { iimv: "iimv", iimb: "iimb", iima: "iima", iimc: "iimc", iiml: "iiml", iitb: "iitb", iitd: "iitd", iitm: "iitm", iitk: "iitk" };
+export const instAt = (e: Pick<Tedx, "title">): string | null => { const k = plain(e.title.replace(/^TEDx\s*/, "").replace(/\s+(?:Play|Salon|Women|Live|Countdown|Studio)$/i, "")); return HOME.get(k) ?? SHORT[k] ?? null; };
+/** A day with no clock is the day on the licence, and colleges do move it. A day with hours and a hall is settled. */
+const times = (e: Tedx) => { const a = ist(e.beginAt), z = e.endAt ? ist(e.endAt) : a, known = a.slice(11) !== "00:00"; return { day: a.slice(0, 10), start: `${a}:00+05:30`, end: known && z > a ? `${z}:00+05:30` : null, known }; };
+const MOVE = "TED's list gives only the day so far, and colleges sometimes move it. Check before you plan.";
+/** What the short names stand for. Each was matched to its spot on TED's map. */
+const FULL: Record<string, string> = { ACE: "Atharva College of Engineering", VIT: "Vidyalankar Institute of Technology", KJSMC: "K. J. Somaiya Medical College", NISM: "National Institute of Securities Markets", BITSoM: "BITS School of Management", EMWS: "École Mondiale World School", SIS: "Singapore International School", "HR College": "H.R. College", "NM College": "Narsee Monjee College" };
+/** "Auditorium -IIM VISAKHAPATNAM" is the auditorium, and "Indian Institute of Management Bangalore" says nothing new. */
+const room = (v: Place) => [v.name, v.address1].map((x) => clean(x ?? "").replace(/[\s,-]*(?:,?\s*|-\s*)\bI(?:IT|IM)\b.*$/i, "").replace(/^Indian Institute of (?:Management|Technology).*$/i, "")).find((x) => x.length > 3) ?? "";
+const about = (e: Tedx) => { const who = (e.speakers ?? []).map((s) => clean(s.name ?? s.user?.name?.full ?? "")).filter(Boolean); return { who, line: e.theme ? `Short talks on the theme "${clean(e.theme)}"` : who.length ? `Short talks by ${who.slice(0, 3).join(", ")}${who.length > 3 ? " and others" : ""}` : `Short talks, run ${/^University$|Play/i.test(e.licenseLabel ?? "") ? "by the college's own team " : ""}under a TED licence. The speakers aren't out yet` }; };
+const entry = (e: Tedx) => (e.availability === "INVITE_ONLY" || e.isPrivate ? "Only with an invitation, says TED's list" : e.isFull ? "The seats are gone, says TED's list" : "Yes, TED's list says it's open to the public");
+export function toEvent(e: Tedx, now: Date): Event | null {
+  const t = times(e), v = e.venue, spot = at(v), bare = clean(e.title.replace(/^TEDx\s*/, "").replace(/\s+(?:Play|Salon|Women|Live|Youth|Countdown|Studio)$/i, "")), hall = clean(v.name ?? ""), street = [v.address1, v.address2].map((x) => clean(x ?? "").replace(/^[2-9A-Z]{4}\+[2-9A-Z]{2,4}\s*,?\s*/, "")).filter(Boolean).join(", "), school = e.licenseLabel === "Youth", home = areaOf(`${hall} ${street}`) ?? (spot && inMumbai(spot) ? Object.entries(AREAS).map(([n, p]) => ({ n, d: km(p, spot) ?? 99 })).sort((a, b) => a.d - b.d).find((x) => x.d < 2.5)?.n : undefined), a = about(e), price = e.ticketPrice != null && Number(e.ticketPrice) >= 0 && /inr/i.test(e.currencyCode ?? "INR") ? Number(e.ticketPrice) : null;
+  const ev = build({ title: e.title, start: t.start, end: t.end, timeUnknown: !t.known, url: `${LIST}/${e.id}`, source: { name: "TED", kind: "official" }, venue: hall || (e.licenseLabel === "University" || school || /Play/.test(e.licenseLabel ?? "") ? FULL[bare] ?? bare : street), address: `${street}, ${home ?? v.city ?? ""}, Mumbai`, at: inMumbai(spot) ? spot : null, city: "Mumbai", text: clean(e.description ?? ""), line: a.line, organiser: { name: e.title, url: `${LIST}/${e.id}` }, price: { min: price }, hint: school || /University|Play/.test(e.licenseLabel ?? "") ? "campus" : "culture", outsiders: entry(e), action: e.rsvpUrl ? "Save my seat" : "Open the TED page", ...(t.known && hall ? {} : { flags: [MOVE], dateStatus: "Reported" }), details: { about: e.description ? cut(clean(e.description), 700) : undefined, artists: a.who.length ? a.who : undefined }, crowd: { organiser: { value: .8, because: "run under a TED licence" } }, confidence: .9 } as Parameters<typeof build>[0], now);
+  if (!ev) return null; ev.tags = [...new Set([...ev.tags, ...(school ? ["school"] : []), ...(e.availability === "INVITE_ONLY" || e.isPrivate ? ["invite-only"] : [])])]; if (/University|Play|Youth/.test(e.licenseLabel ?? "")) ev.section = "campus"; if (!ev.area && home) ev.area = home; if (!ev.at && spot) ev.at = spot; if (e.rsvpUrl && /^https?:/.test(e.rsvpUrl)) ev.action.url = e.rsvpUrl; return ev;
+}
+export function toFest(e: Tedx, inst: string, now: Date): Partial<Fest> {
+  const t = times(e), hall = room(e.venue), a = about(e);
+  return { id: `t-${e.id}`, name: e.title, inst, start: t.day, end: t.day, when: `${f.day(noon(t.day))} ${f.month(noon(t.day))}`, status: t.known ? "Confirmed" : "Reported", kind: "Talks", big: a.who.length ? a.who.slice(0, 4).join(", ") : e.theme ? `Theme: ${clean(e.theme)}` : "Not announced", lineup: a.who, pass: "Not stated", how: "Not stated", idn: "Not stated", walkins: "Not stated", stay: "Not stated", outsiders: entry(e), note: [hall ? `In the ${hall}.` : "", t.known ? `${f.time(t.start)}${t.end ? ` to ${f.time(t.end)}` : ""}.` : MOVE].filter(Boolean).join(" "), url: `${LIST}/${e.id}`, action: "Open the TED page", sources: [{ name: "TED's list of TEDx events", url: `${LIST}/${e.id}`, kind: "official", checked: now.toISOString() }], lastChecked: now.toISOString() };
+}
+export const tedx: Site = { id: "tedx", async read({ now, log, until }) {
+  const rows: Tedx[] = []; let n = 1, last = 1, part = false, why: string | undefined;
+  for (; n <= last && n <= 60; n++) {
+    if (Date.now() > until - 20_000) { part = true; break; } const p = await get(n > 1 ? `${LIST}?page=${n}` : LIST, { gap: 1200 }), d = p.ok ? facts(p)?.directory : null; if (!d?.events) { why = p.why ?? "the list came back without its data"; part = n > 1; break; }
+    last = d.pageInfo?.pageCount ?? 1; rows.push(...d.events); if (!d.events.length || daysTo(d.events[0].beginAt, now) > AHEAD) break;
+  }
+  if (!rows.length) return { events: [], blocked: why ?? "nothing came back" };
+  const events: Event[] = [], fests: Partial<Fest>[] = [], today = dayKey(now), seen = new Set<string>();
+  for (const r of rows) {
+    const inst = instAt(r), here = close(r); if ((!here && !inst) || seen.has(r.id) || times(r).day < today || daysTo(r.beginAt, now) > AHEAD) continue; seen.add(r.id); if (Date.now() > until) { part = true; break; }
+    const p = await get(`${LIST}/${r.id}`, { gap: 1200 }), full: Tedx = { ...r, ...(p.ok ? facts(p)?.detail?.event : {}) }; if (here) { const e = toEvent(full, now); if (e) events.push(e); } else fests.push(toFest(full, inst!, now));
+  }
+  log(`tedx: ${rows.length} TEDx events in the world, ${events.length} around Mumbai, ${fests.length} at IITs and IIMs elsewhere`);
+  return { events, fests, ...(part ? { part } : {}), note: `${events.length} around Mumbai, ${fests.length} at IITs and IIMs` };
+} };

@@ -1,0 +1,368 @@
+[
+ {
+  "id": "iimm",
+  "name": "IIM Mumbai",
+  "area": "Powai",
+  "site": "https://iimmumbai.ac.in/",
+  "match": "iim ?mumbai|nitie|prerana|avartan",
+  "sources": [
+   "iimmumbai"
+  ],
+  "at": [
+   19.1339,
+   72.8986
+  ]
+ },
+ {
+  "id": "iitb",
+  "name": "IIT Bombay",
+  "area": "Powai",
+  "site": "https://www.iitb.ac.in/",
+  "match": "iit ?bombay|iitb|mood indigo|techfest|genvision",
+  "sources": [
+   "iitb-events",
+   "moodi",
+   "techfest",
+   "ecell-iitb",
+   "sine",
+   "dsse",
+   "genvision",
+   "iitb-lists",
+   "iitb-som"
+  ],
+  "at": [
+   19.1334,
+   72.9133
+  ]
+ },
+ {
+  "id": "xaviers",
+  "name": "St. Xavier's College",
+  "area": "Fort",
+  "site": "https://xaviers.ac/",
+  "match": "xavier'?s|malhar",
+  "sources": [
+   "xaviers",
+   "malhar"
+  ],
+  "at": [
+   18.94309,
+   72.83165
+  ]
+ },
+ {
+  "id": "nmims",
+  "name": "NMIMS",
+  "area": "Vile Parle",
+  "site": "https://www.nmims.edu/",
+  "match": "nmims|vaayu",
+  "sources": [
+   "nmims"
+  ],
+  "at": [
+   19.10327,
+   72.83646
+  ]
+ },
+ {
+  "id": "nm",
+  "name": "Narsee Monjee College (NM)",
+  "area": "Vile Parle",
+  "site": "https://nmcollege.in/",
+  "match": "n\\.? ?m\\.? college|narsee monjee college|umang|nmcollege",
+  "sources": [
+   "nmcollege"
+  ],
+  "at": [
+   19.10372,
+   72.83736
+  ]
+ },
+ {
+  "id": "mithibai",
+  "name": "Mithibai College",
+  "area": "Vile Parle",
+  "site": "https://mithibai.ac.in/",
+  "match": "mithibai|kshitij",
+  "sources": [
+   "mithibai-kshitij",
+   "mithibai"
+  ],
+  "at": [
+   19.10291,
+   72.83743
+  ]
+ },
+ {
+  "id": "jaihind",
+  "name": "Jai Hind College",
+  "area": "Churchgate",
+  "site": "https://www.jaihindcollege.com/",
+  "match": "jai ?hind college|talaash|entourage",
+  "sources": [
+   "jaihind"
+  ],
+  "at": [
+   18.93472,
+   72.82516
+  ]
+ },
+ {
+  "id": "hr",
+  "name": "H.R. College",
+  "area": "Churchgate",
+  "site": "https://www.hrcollege.edu/",
+  "match": "h\\.? ?r\\.? college",
+  "sources": [
+   "hrcollege"
+  ],
+  "at": [
+   18.92973,
+   72.82678
+  ]
+ },
+ {
+  "id": "kc",
+  "name": "K.C. College",
+  "area": "Churchgate",
+  "site": "https://kccollege.edu.in/",
+  "match": "k\\.? ?c\\.? college(?! of eng)|blitzkrieg",
+  "sources": [
+   "kccollege"
+  ],
+  "at": [
+   18.92958,
+   72.82709
+  ]
+ },
+ {
+  "id": "sophia",
+  "name": "Sophia College",
+  "area": "Breach Candy",
+  "site": "https://www.sophiacollegemumbai.com/",
+  "match": "sophia college|kaleidoscope",
+  "sources": [
+   "sophia"
+  ],
+  "at": [
+   18.96968,
+   72.80674
+  ]
+ },
+ {
+  "id": "spjimr",
+  "name": "SPJIMR",
+  "area": "Andheri",
+  "site": "https://www.spjimr.org/",
+  "match": "spjimr",
+  "sources": [
+   "spjimr"
+  ],
+  "at": [
+   19.12373,
+   72.837
+  ]
+ },
+ {
+  "id": "jbims",
+  "name": "JBIMS",
+  "area": "Churchgate",
+  "site": "https://www.jbims.edu/",
+  "match": "jbims|jamnalal bajaj",
+  "sources": [
+   "jbims"
+  ]
+ },
+ {
+  "id": "tiss",
+  "name": "TISS",
+  "area": "Chembur",
+  "site": "https://www.tiss.ac.in/",
+  "match": "\\btiss\\b|tata institute of social",
+  "sources": [
+   "tiss"
+  ],
+  "at": [
+   19.04431,
+   72.91263
+  ]
+ },
+ {
+  "id": "vjti",
+  "name": "VJTI",
+  "area": "Matunga",
+  "site": "https://vjti.ac.in/",
+  "match": "vjti|technovanza|pratibimb",
+  "sources": [
+   "vjti-technovanza"
+  ],
+  "at": [
+   19.02181,
+   72.85594
+  ]
+ },
+ {
+  "id": "ict",
+  "name": "ICT Mumbai",
+  "area": "Matunga",
+  "site": "https://www.ictmumbai.edu.in/",
+  "match": "\\bict mumbai|institute of chemical technology",
+  "sources": [
+   "ict"
+  ],
+  "at": [
+   19.02402,
+   72.85879
+  ]
+ },
+ {
+  "id": "djsce",
+  "name": "D.J. Sanghvi",
+  "area": "Vile Parle",
+  "site": "https://www.djsce.ac.in/",
+  "match": "sanghvi|djsce",
+  "sources": [
+   "djsce"
+  ],
+  "at": [
+   19.10735,
+   72.83728
+  ]
+ },
+ {
+  "id": "spit",
+  "name": "SPIT",
+  "area": "Andheri",
+  "site": "https://www.spit.ac.in/",
+  "match": "\\bspit\\b|sardar patel institute of tech|oculus",
+  "sources": [
+   "spit"
+  ],
+  "at": [
+   19.1231,
+   72.83606
+  ]
+ },
+ {
+  "id": "nift",
+  "name": "NIFT Mumbai",
+  "area": "Navi Mumbai",
+  "site": "https://www.nift.ac.in/mumbai/",
+  "match": "\\bnift\\b",
+  "sources": [
+   "nift"
+  ],
+  "at": [
+   19.03033,
+   73.06078
+  ]
+ },
+ {
+  "id": "wwi",
+  "name": "Whistling Woods",
+  "area": "Goregaon",
+  "site": "https://www.whistlingwoods.net/",
+  "match": "whistling woods",
+  "sources": [
+   "whistlingwoods"
+  ],
+  "at": [
+   19.16228,
+   72.88619
+  ]
+ },
+ {
+  "id": "sfit",
+  "name": "St. Francis Institute of Technology",
+  "area": "Borivali",
+  "site": "https://www.sfit.ac.in/",
+  "match": "st\\.? francis|sfit",
+  "sources": [
+   "sfit"
+  ],
+  "at": [
+   19.24359,
+   72.85577
+  ]
+ },
+ {
+  "id": "tcet",
+  "name": "Thakur College of Engineering",
+  "area": "Kandivali",
+  "site": "https://www.tcetmumbai.in/",
+  "match": "thakur college|tcet",
+  "sources": [
+   "tcet"
+  ],
+  "at": [
+   19.20607,
+   72.87461
+  ]
+ },
+ {
+  "id": "somaiya",
+  "name": "K.J. Somaiya",
+  "area": "Vidyavihar",
+  "site": "https://kjsce.somaiya.edu/en",
+  "match": "somaiya",
+  "sources": [
+   "somaiya"
+  ],
+  "at": [
+   19.07445,
+   72.89936
+  ]
+ },
+ {
+  "id": "ruia",
+  "name": "Ruia College",
+  "area": "Matunga",
+  "site": "https://www.ruiacollege.edu/",
+  "match": "\\bruia\\b",
+  "sources": [
+   "ruia"
+  ],
+  "at": [
+   19.02372,
+   72.85011
+  ]
+ },
+ {
+  "id": "tsec",
+  "name": "Thadomal Shahani (TSEC)",
+  "area": "Bandra",
+  "site": "https://tsec.edu/",
+  "match": "thadomal|\\btsec\\b",
+  "sources": [
+   "tsec"
+  ],
+  "at": [
+   19.06391,
+   72.83579
+  ]
+ },
+ {
+  "id": "wilson",
+  "name": "Wilson College",
+  "area": "Girgaon",
+  "site": "https://wilsoncollege.edu/",
+  "match": "wilson college",
+  "sources": [],
+  "at": [
+   18.95654,
+   72.81106
+  ]
+ },
+ {
+  "id": "weschool",
+  "name": "WeSchool (Welingkar)",
+  "area": "Matunga",
+  "site": "https://www.welingkar.org/",
+  "match": "weschool|welingkar|we4tech",
+  "sources": [],
+  "at": [
+   19.02505,
+   72.85044
+  ]
+ }
+]

@@ -1,0 +1,3800 @@
+[
+ {
+  "id": "hand-soulstice",
+  "title": "Christmas Ball with Soulstice",
+  "line": "Live band playing crowd favourites on Christmas night",
+  "section": "after-dark",
+  "tags": [
+   "live music",
+   "christmas",
+   "powai"
+  ],
+  "start": "2026-12-25T20:30:00+05:30",
+  "end": "2026-12-25T23:00:00+05:30",
+  "venue": "The Finch, Powai",
+  "area": "Powai",
+  "at": [
+   19.1152,
+   72.889
+  ],
+  "price": {
+   "min": 750,
+   "max": null
+  },
+  "age": {
+   "min": 0,
+   "text": "Entry allowed for all ages"
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.district.in/events/christmas-ball-ft-soulstice-finch-powai-dec25-2026-buy-tickets"
+  },
+  "organiser": {
+   "name": "District"
+  },
+  "sources": [
+   {
+    "name": "District",
+    "url": "https://www.district.in/events/christmas-ball-ft-soulstice-finch-powai-dec25-2026-buy-tickets",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "hand": {
+   "score": 67,
+   "why": "In Powai, at a venue that has run gigs for 9 years",
+   "bring": "Photo ID"
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-velocrush",
+  "title": "Midnight ride with Velocrush",
+  "line": "Worli to Marine Drive and back. Cycle, snacks and guides included.",
+  "section": "ride",
+  "tags": [
+   "cycling",
+   "night ride"
+  ],
+  "start": "2026-12-25T22:30:00+05:30",
+  "end": "2026-12-26T02:30:00+05:30",
+  "venue": "Worli Sea Face parking lot",
+  "area": "Worli",
+  "at": [
+   19.0037,
+   72.8187
+  ],
+  "price": {
+   "min": 149,
+   "max": null
+  },
+  "age": {
+   "min": 16,
+   "text": "Entry allowed for ages 16 and above"
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.district.in/events/mumbai-midnight-cycling-velocrush-oct2-2026-buy-tickets"
+  },
+  "organiser": {
+   "name": "District"
+  },
+  "sources": [
+   {
+    "name": "District",
+    "url": "https://www.district.in/events/mumbai-midnight-cycling-velocrush-oct2-2026-buy-tickets",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "solo": true,
+  "hand": {
+   "score": 71,
+   "why": "85% of guests liked this host, and a group ride is easy to join alone",
+   "bring": "Photo ID",
+   "note": "It ends at 2:30 AM, when local trains aren't running."
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-frc-26",
+  "title": "Founders Running Club",
+  "line": "Easy run with founders and tech people, then coffee",
+  "section": "run",
+  "tags": [
+   "run club",
+   "startup",
+   "coffee"
+  ],
+  "start": "2026-12-26T06:30:00+05:30",
+  "end": "2026-12-26T08:00:00+05:30",
+  "venue": "The Library Cafe, Bandra West",
+  "area": "Bandra West",
+  "at": [
+   19.0596,
+   72.8295
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "RSVP on Meetup",
+   "url": "https://www.meetup.com/founders-running-club-mumbai/events/317893241/"
+  },
+  "organiser": {
+   "name": "Meetup"
+  },
+  "sources": [
+   {
+    "name": "Meetup",
+    "url": "https://www.meetup.com/founders-running-club-mumbai/events/317893241/",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "solo": true,
+  "hand": {
+   "score": 75,
+   "why": "Easy pace, coffee after, and built for meeting people"
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-networking",
+  "title": "Global Startups Club",
+  "line": "Startup networking at DevX",
+  "section": "build",
+  "tags": [
+   "startup",
+   "networking"
+  ],
+  "start": "2026-12-26T14:00:00+05:30",
+  "end": null,
+  "venue": "DevX",
+  "area": "Mumbai",
+  "at": null,
+  "price": {
+   "min": 499,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.district.in/events/global-startups-club-startup-networking-mumbai-26-december-2026-dec26-2026-buy-tickets"
+  },
+  "organiser": {
+   "name": "District"
+  },
+  "sources": [
+   {
+    "name": "District",
+    "url": "https://www.district.in/events/global-startups-club-startup-networking-mumbai-26-december-2026-dec26-2026-buy-tickets",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "hand": {
+   "score": 34,
+   "why": "The same slot is sold under three different names"
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-human-library",
+  "title": "Human Library",
+  "line": "Borrow a person instead of a book, one conversation at a time",
+  "section": "wild",
+  "tags": [
+   "conversation"
+  ],
+  "start": "2026-12-26T17:00:00+05:30",
+  "end": "2026-12-26T18:00:00+05:30",
+  "venue": "Butterfly High, Oshiwara",
+  "area": "Oshiwara",
+  "at": [
+   19.1522,
+   72.8319
+  ],
+  "price": {
+   "min": 199,
+   "max": null
+  },
+  "age": {
+   "min": 0,
+   "text": "Entry allowed for all ages"
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.district.in/events/human-library-mumbai-nov7-2026-buy-tickets"
+  },
+  "organiser": {
+   "name": "District"
+  },
+  "sources": [
+   {
+    "name": "District",
+    "url": "https://www.district.in/events/human-library-mumbai-nov7-2026-buy-tickets",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "hand": {
+   "score": 31,
+   "why": "Only 42% liked this host, and the slot is sold under six names"
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-pickle",
+  "title": "Infinity Pro Pickleball Tournament",
+  "line": "Singles and doubles for beginners and intermediates",
+  "section": "play",
+  "tags": [
+   "pickleball",
+   "tournament"
+  ],
+  "start": "2026-12-27T10:00:00+05:30",
+  "end": "2026-12-27T16:00:00+05:30",
+  "venue": "Infinity Pro Pickleball, Chandivali",
+  "area": "Chandivali",
+  "at": [
+   19.1104,
+   72.8884
+  ],
+  "price": {
+   "min": 700,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.district.in/events/infinity-pro-pickleball-tournament-december-2026-dec27-2026-buy-tickets"
+  },
+  "organiser": {
+   "name": "District"
+  },
+  "sources": [
+   {
+    "name": "District",
+    "url": "https://www.district.in/events/infinity-pro-pickleball-tournament-december-2026-dec27-2026-buy-tickets",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "solo": true,
+  "hand": {
+   "score": null
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-codex",
+  "title": "Codex Community Build Hours",
+  "line": "Build beside other developers, then show it in a lightning demo",
+  "section": "build",
+  "tags": [
+   "AI",
+   "coding"
+  ],
+  "start": "2026-12-27T14:00:00+05:30",
+  "end": "2026-12-27T18:00:00+05:30",
+  "venue": "Address on the event page",
+  "area": "Mumbai",
+  "at": null,
+  "price": {
+   "min": 0,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Ask to join on Luma",
+   "url": "https://luma.com/uld4i30a"
+  },
+  "organiser": {
+   "name": "Luma"
+  },
+  "sources": [
+   {
+    "name": "Luma",
+    "url": "https://luma.com/uld4i30a",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "solo": true,
+  "hand": {
+   "score": 69,
+   "why": "Hands-on, matches AI and building apps, run by the community"
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-1159",
+  "title": "11:59 Run",
+  "line": "Start in 2026, finish in 2027. Neon, music and a midnight countdown.",
+  "section": "run",
+  "tags": [
+   "night run",
+   "new year"
+  ],
+  "start": "2026-12-31T23:45:00+05:30",
+  "end": "2027-01-01T00:45:00+05:30",
+  "venue": "Marine Drive promenade, Chowpatty end",
+  "area": "Marine Drive",
+  "at": [
+   18.9558,
+   72.815
+  ],
+  "price": {
+   "min": 499,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.district.in/events/1159-run-mumbai-marine-drive-beach-dec31-2026-buy-tickets"
+  },
+  "organiser": {
+   "name": "District"
+  },
+  "sources": [
+   {
+    "name": "District",
+    "url": "https://www.district.in/events/1159-run-mumbai-marine-drive-beach-dec31-2026-buy-tickets",
+    "kind": "seller",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "hand": {
+   "score": 55,
+   "why": "Walkers welcome, but expect New Year's Eve crowds",
+   "covers": [
+    "https://www.district.in/events/1159-run-mumbai-juhu-beach-dec31-2026-buy-tickets",
+    "https://www.district.in/events/1159-run-mumbai-juhu-joggers-park-dec31-2026-buy-tickets",
+    "https://www.district.in/events/1159-run-mumbai-worli-seaface-dec31-2026-buy-tickets",
+    "https://www.district.in/events/1159-run-mumbai-girgaon-chowpatty-dec31-2026-buy-tickets",
+    "https://mumbai2go.in/event/11-59-run-mumbai-girgaon-chowpatty-20261231-6d1138",
+    "https://mumbai2go.in/event/11-59-run-mumbai-juhu-beach-20261231-06f593",
+    "https://mumbai2go.in/event/11-59-run-mumbai-juhu-joggers-park-20261231-d2f0c3",
+    "https://mumbai2go.in/event/11-59-run-mumbai-marine-drive-beach-20261231-e329d8",
+    "https://mumbai2go.in/event/11-59-run-mumbai-worli-seaface-20261231-5e88ab"
+   ]
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30",
+  "details": {
+   "know": [
+    "The same run also starts at Juhu Beach, Juhu Joggers Park, Worli Sea Face and Girgaon Chowpatty. Each place has its own ticket",
+    "It starts at 11:45 PM, so check your last train home before you book"
+   ],
+   "links": [
+    {
+     "label": "From Juhu Beach",
+     "url": "https://www.district.in/events/1159-run-mumbai-juhu-beach-dec31-2026-buy-tickets"
+    },
+    {
+     "label": "From Juhu Joggers Park",
+     "url": "https://www.district.in/events/1159-run-mumbai-juhu-joggers-park-dec31-2026-buy-tickets"
+    },
+    {
+     "label": "From Worli Sea Face",
+     "url": "https://www.district.in/events/1159-run-mumbai-worli-seaface-dec31-2026-buy-tickets"
+    },
+    {
+     "label": "From Girgaon Chowpatty",
+     "url": "https://www.district.in/events/1159-run-mumbai-girgaon-chowpatty-dec31-2026-buy-tickets"
+    }
+   ]
+  }
+ },
+ {
+  "id": "hand-frc-02",
+  "title": "Founders Running Club",
+  "line": "First run of the year with founders and tech people, then coffee",
+  "section": "run",
+  "tags": [
+   "run club",
+   "startup",
+   "coffee"
+  ],
+  "start": "2027-01-02T06:30:00+05:30",
+  "end": "2027-01-02T08:00:00+05:30",
+  "venue": "Check the event page",
+  "area": "Bandra West",
+  "at": [
+   19.0596,
+   72.8295
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "RSVP on Meetup",
+   "url": "https://www.meetup.com/founders-running-club-mumbai/events/317777229/"
+  },
+  "organiser": {
+   "name": "Meetup"
+  },
+  "sources": [
+   {
+    "name": "Meetup",
+    "url": "https://www.meetup.com/founders-running-club-mumbai/events/317777229/",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "solo": true,
+  "hand": {
+   "score": 75,
+   "why": "Easy pace, coffee after, and built for meeting people"
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-aamchi",
+  "title": "Aamchi Mumbai Marathon",
+  "line": "Morning race from the Eastern Express Highway service road",
+  "section": "run",
+  "tags": [
+   "race"
+  ],
+  "start": "2027-01-03T05:30:00+05:30",
+  "end": null,
+  "venue": "Godrej Mangroves Area, Ghatkopar",
+  "area": "Ghatkopar",
+  "at": [
+   19.0839,
+   72.9207
+  ],
+  "price": {
+   "min": 1090,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get a bib",
+   "url": "https://www.district.in/events/aamchi-mumbai-marathon-aug30-2025-buy-tickets"
+  },
+  "organiser": {
+   "name": "District"
+  },
+  "sources": [
+   {
+    "name": "District",
+    "url": "https://www.district.in/events/aamchi-mumbai-marathon-aug30-2025-buy-tickets",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "hand": {
+   "score": null,
+   "note": "Reach by 5 AM for 21K, 5:30 for 10K, 6 for 5K."
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-powairun",
+  "title": "Powai Run 2027",
+  "line": "Your home race. 4K or 10K, in aid of Rotary charities.",
+  "section": "run",
+  "tags": [
+   "race",
+   "powai",
+   "charity"
+  ],
+  "start": "2027-01-10T04:00:00+05:30",
+  "end": "2027-01-10T09:30:00+05:30",
+  "venue": "Hiranandani, Powai",
+  "area": "Powai",
+  "at": [
+   19.1176,
+   72.906
+  ],
+  "price": {
+   "min": 699,
+   "max": null,
+   "note": "4K ₹699, 10K ₹1,499, plus tax"
+  },
+  "age": {
+   "min": 0,
+   "text": "Entry allowed for all ages"
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get a bib",
+   "url": "https://registrations.indiarunning.com/bgre_powai_run_2027_44682"
+  },
+  "organiser": {
+   "name": "Powai Run"
+  },
+  "sources": [
+   {
+    "name": "Powai Run",
+    "url": "https://www.powairun.com/",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "solo": true,
+  "hand": {
+   "score": 77,
+   "why": "Rotary Club race with earlier editions, minutes from college"
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-walkathon",
+  "title": "Chalo Bharat Walkathon",
+  "line": "3K, 5K and 10K walks with music and breakfast",
+  "section": "run",
+  "tags": [
+   "walk"
+  ],
+  "start": "2027-01-10T05:30:00+05:30",
+  "end": null,
+  "venue": "Bandra Kurla Complex",
+  "area": "Bandra Kurla Complex",
+  "at": [
+   19.0688,
+   72.8703
+  ],
+  "price": {
+   "min": 849,
+   "max": null
+  },
+  "age": {
+   "min": 0,
+   "text": "Entry allowed for all ages"
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get a bib",
+   "url": "https://www.district.in/events/bajaj-general-chalo-bharat-walkathon-mumbai-edition-2027-jan10-2027-buy-tickets"
+  },
+  "organiser": {
+   "name": "District"
+  },
+  "sources": [
+   {
+    "name": "District",
+    "url": "https://www.district.in/events/bajaj-general-chalo-bharat-walkathon-mumbai-edition-2027-jan10-2027-buy-tickets",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "hand": {
+   "score": null
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-tmm",
+  "title": "Tata Mumbai Marathon",
+  "line": "Road entries are closed. Run it virtually, or go and cheer.",
+  "section": "run",
+  "tags": [
+   "marathon"
+  ],
+  "start": "2027-01-17T00:00:00+05:30",
+  "end": null,
+  "timeUnknown": true,
+  "venue": "Start point not announced",
+  "area": "South Mumbai",
+  "at": null,
+  "price": {
+   "min": 599,
+   "max": 599,
+   "note": "For the virtual run. Road race entry is closed"
+  },
+  "age": {
+   "min": 18,
+   "text": "18 and above for the full and half marathon, 15 and above for the 10K"
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See the virtual run",
+   "url": "https://tatamumbaimarathon.procam.in/race-categories/virtual-run/registration-date"
+  },
+  "organiser": {
+   "name": "Tata Mumbai Marathon"
+  },
+  "sources": [
+   {
+    "name": "Tata Mumbai Marathon",
+    "url": "https://tatamumbaimarathon.procam.in/race-categories/virtual-run/faqs",
+    "kind": "official",
+    "checked": "2026-12-26T01:30:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "solo": true,
+  "hand": {
+   "score": 83,
+   "why": "The city's biggest race day, with every run club out"
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-26T01:30:00+05:30",
+  "details": {
+   "about": "The city's best-known race day. The full marathon, half marathon, 10K, Dream Run, senior citizens' run and the run for people with disability all happen on one Sunday. Entry for the road races is over, so this year you can run it virtually or cheer along the route.",
+   "gets": [
+    "Virtual run: 5K, 10K, half or full, on your own route, any time from 10 to 17 January",
+    "It is tracked in the HDOR app"
+   ],
+   "know": [
+    "Virtual run entry closes on 8 January, or earlier if places run out",
+    "Entry closed on 5 November for the full marathon, 18 August for the half and 11 August for the 10K",
+    "Fees this year were ₹5,000 for the full, ₹3,500 for the half and ₹2,100 plus a timing band for the 10K",
+    "The 2027 start time isn't out yet"
+   ],
+   "links": [
+    {
+     "label": "Fees, dates and age limits",
+     "url": "https://tatamumbaimarathon.procam.in/race-categories/marathon/faqs"
+    }
+   ]
+  },
+  "regClose": "2027-01-08T23:59:00+05:30"
+ },
+ {
+  "id": "hand-nitrro",
+  "title": "Nitrrothon Mumbai",
+  "line": "3K and 5K with the Nitrro gym community",
+  "section": "run",
+  "tags": [
+   "race"
+  ],
+  "start": "2027-01-24T05:30:00+05:30",
+  "end": null,
+  "venue": "Nitrro Bespoke Fitness, Breach Candy",
+  "area": "Breach Candy",
+  "at": [
+   18.9752,
+   72.8062
+  ],
+  "price": {
+   "min": 599,
+   "max": null
+  },
+  "age": {
+   "min": 16,
+   "text": "Entry allowed for ages 16 and above"
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get a bib",
+   "url": "https://www.district.in/events/nitrrothon-mumbai-2026-jan24-2027-buy-tickets"
+  },
+  "organiser": {
+   "name": "District"
+  },
+  "sources": [
+   {
+    "name": "District",
+    "url": "https://www.district.in/events/nitrrothon-mumbai-2026-jan24-2027-buy-tickets",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "solo": true,
+  "hand": {
+   "score": null,
+   "bring": "Photo ID",
+   "note": "The page says bib pickup is Friday 23 January, but the 23rd is a Saturday. Check first."
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-run2cure",
+  "title": "Run2Cure Marathon",
+  "line": "Sixth edition. Every entry supports tree planting.",
+  "section": "run",
+  "tags": [
+   "race"
+  ],
+  "start": "2027-01-31T05:30:00+05:30",
+  "end": null,
+  "venue": "Arun Kumar Vaidya Ground, Ghatkopar East",
+  "area": "Ghatkopar",
+  "at": [
+   19.0825,
+   72.911
+  ],
+  "price": {
+   "min": 240,
+   "max": null
+  },
+  "age": {
+   "min": 0,
+   "text": "Entry allowed for all ages"
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get a bib",
+   "url": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets"
+  },
+  "organiser": {
+   "name": "District"
+  },
+  "sources": [
+   {
+    "name": "District",
+    "url": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.97,
+  "hand": {
+   "score": 57,
+   "why": "Sixth edition, run by a local community group"
+  },
+  "firstSeen": "2026-12-22T20:00:00+05:30",
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "hand-lolla",
+  "title": "Lollapalooza India",
+  "line": "Two days, four stages and more than 40 acts, led by Olivia Dean, Limp Bizkit, KATSEYE and Fontaines D.C.",
+  "section": "culture",
+  "tags": [
+   "concert",
+   "festival"
+  ],
+  "start": "2027-01-23T00:00:00+05:30",
+  "end": "2027-01-24T23:59:00+05:30",
+  "timeUnknown": true,
+  "venue": "Mahalaxmi Racecourse",
+  "area": "Mahalaxmi",
+  "at": [
+   18.9837,
+   72.819
+  ],
+  "price": {
+   "min": 7499,
+   "max": null,
+   "note": "The lowest price seen on BookMyShow on 3 September. It goes up in phases, so check the ticket page",
+   "from": true
+  },
+  "age": {
+   "min": 0,
+   "text": "All ages. Children under 5 enter free"
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets on BookMyShow",
+   "url": "https://in.bookmyshow.com/events/lollapalooza-india-2027/ET00513740"
+  },
+  "organiser": {
+   "name": "BookMyShow Live",
+   "url": "https://www.lollaindia.com/",
+   "instagram": "lollaindia"
+  },
+  "sources": [
+   {
+    "name": "Lollapalooza India",
+    "url": "https://www.lollaindia.com/tickets",
+    "kind": "official",
+    "checked": "2026-12-26T13:20:00+05:30"
+   },
+   {
+    "name": "One World News",
+    "url": "https://www.oneworldnews.com/culture-festivals/lollapalooza-india-2027-tickets/",
+    "kind": "listing",
+    "checked": "2026-12-26T13:20:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.98,
+  "hand": {
+   "score": 88,
+   "why": "The biggest music festival of the month, with four headliners"
+  },
+  "firstSeen": "2026-12-26T13:20:00+05:30",
+  "lastChecked": "2026-12-26T13:20:00+05:30",
+  "details": {
+   "about": "The Indian edition of the American music festival, now in its fifth year. It is open air and mostly standing, with music for about 8 hours on each of the two days.",
+   "people": [
+    {
+     "name": "Olivia Dean"
+    },
+    {
+     "name": "Limp Bizkit"
+    },
+    {
+     "name": "KATSEYE"
+    },
+    {
+     "name": "Fontaines D.C."
+    }
+   ],
+   "gets": [
+    "General Access: both days, all four stages, food stalls to buy from and free drinking water",
+    "Lolla Comfort: adds shade, seating, air-conditioned toilets and its own bar and food stalls",
+    "Lolla VIP: adds a viewing area near the two main stages, its own zone and a faster entry lane",
+    "RuPay Amplified Access: VIP and Comfort extras, plus food, drink and merchandise vouchers. Only for RuPay credit card holders",
+    "Lolla Platinum: adds an air-conditioned lounge, the pits in front of the stages, and food and drinks. People aged 5 to 25 buy its Under 25 version"
+   ],
+   "bring": [
+    "Your wristband, already on your wrist",
+    "An empty, clear, reusable plastic bottle of up to 500 ml",
+    "A government ID, if you collect the wristband at the box office"
+   ],
+   "rules": [
+    "One entry a day. If you go out, you can't come back in that day",
+    "Bags must be smaller than A4, and there are no lockers",
+    "Phone cameras are fine. Professional cameras aren't",
+    "No food or drink from outside",
+    "No vapes and no cigarette packets",
+    "No pets"
+   ],
+   "know": [
+    "Your ticket is a wristband, sent to your home about a week before. Lost ones aren't replaced",
+    "The wristband is also the only way to pay inside. You top it up by scanning its QR code",
+    "There is no parking. The nearest stations are Mahalaxmi on the Western line, Byculla on the Central line and Science Centre on the metro",
+    "Exact timings and the day-by-day line-up come out closer to the dates",
+    "BookMyShow is the only official seller. Tickets bought elsewhere may be fake"
+   ],
+   "refund": "Tickets can't be cancelled or given to someone else. If the festival is called off you can claim a refund, but not the convenience and delivery fees.",
+   "links": [
+    {
+     "label": "What each ticket includes",
+     "url": "https://www.lollaindia.com/tickets"
+    },
+    {
+     "label": "Questions, getting there and what you can carry",
+     "url": "https://www.lollaindia.com/festival-ready"
+    }
+   ]
+  }
+ },
+ {
+  "id": "hand-garrix",
+  "title": "Martin Garrix: Sunburn Arena",
+  "line": "The Dutch DJ's ten-city India tour comes to Mumbai on a Sunday",
+  "section": "after-dark",
+  "tags": [
+   "edm",
+   "concert"
+  ],
+  "start": "2027-03-21T00:00:00+05:30",
+  "end": null,
+  "timeUnknown": true,
+  "venue": "MMRDA Grounds, BKC",
+  "area": "BKC",
+  "at": [
+   19.0608,
+   72.8656
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See how to get tickets",
+   "url": "https://www.esquireindia.co.in/culture/books-and-music/martin-garrix-india-tour-2027-dates-cities-presale-and-how-to-get-tickets"
+  },
+  "organiser": {
+   "name": "Sunburn"
+  },
+  "sources": [
+   {
+    "name": "Esquire India",
+    "url": "https://www.esquireindia.co.in/culture/books-and-music/martin-garrix-india-tour-2027-dates-cities-presale-and-how-to-get-tickets",
+    "kind": "listing",
+    "checked": "2026-12-25T23:30:00+05:30"
+   },
+   {
+    "name": "Time Out Mumbai",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526",
+    "kind": "listing",
+    "checked": "2026-12-25T23:30:00+05:30"
+   },
+   {
+    "name": "Rolling Stone India",
+    "url": "https://rollingstoneindia.com/martin-garrix-india-tour-2027-dates-tickets-cities/",
+    "kind": "listing",
+    "checked": "2026-12-25T23:30:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "hand": {
+   "score": 60,
+   "why": "A headline DJ at a big ground"
+  },
+  "firstSeen": "2026-12-25T23:30:00+05:30",
+  "lastChecked": "2026-12-25T23:30:00+05:30"
+ },
+ {
+  "id": "hand-mumbai-builds",
+  "title": "Mumbai Builds 2027: the finale",
+  "line": "An eight-hour build day that ends a two-month hackathon for people in and around Mumbai",
+  "section": "build",
+  "tags": [
+   "hackathon",
+   "ai",
+   "compete"
+  ],
+  "start": "2027-02-07T08:00:00+05:30",
+  "end": "2027-02-07T18:00:00+05:30",
+  "venue": "Venue to be announced",
+  "area": null,
+  "at": null,
+  "price": {
+   "min": 0,
+   "max": null,
+   "note": "Round 1 is free. Teams picked for the final round pay a fee that isn't announced yet."
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": "Open to people in Mumbai, Thane, Palghar and Raigad. Carry a valid ID.",
+  "action": {
+   "label": "Register your team",
+   "url": "https://www.mumbaibuilds.tech/"
+  },
+  "regClose": "2027-01-12T23:59:00+05:30",
+  "organiser": {
+   "name": "Mumbai Builds",
+   "url": "https://www.mumbaibuilds.tech/"
+  },
+  "details": {
+   "about": "Round 1 is a submission from home. Teams that get through receive the final problem on 6 February, build overnight, and meet in Mumbai on 7 February for the last eight hours.",
+   "gets": [
+    "Up to ₹50,000 in prizes in total",
+    "Time with mentors from the industry",
+    "Tracks for AI, social impact and sponsor technology"
+   ],
+   "know": [
+    "Registration and Round 1 both close on 12 January, and the Round 1 problems are already online",
+    "The final problem comes out online on 6 February, the night before",
+    "Teams have four people, and they can come from different colleges",
+    "The final round lasts 36 hours, but only the last eight are in person"
+   ]
+  },
+  "sources": [
+   {
+    "name": "Mumbai Builds",
+    "url": "https://www.mumbaibuilds.tech/",
+    "kind": "official",
+    "checked": "2026-12-25T23:16:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.95,
+  "hand": {
+   "score": 66,
+   "why": "Made for students around Mumbai, and teams can mix colleges",
+   "bring": "A laptop and a valid ID"
+  },
+  "firstSeen": "2026-12-25T23:16:00+05:30",
+  "lastChecked": "2026-12-25T23:16:00+05:30"
+ },
+ {
+  "id": "hand-mumbai-fringe",
+  "title": "Mumbai Fringe Festival 2027",
+  "line": "Twelve days of stand-up, small theatre, magic and clowning in tiny rooms across the city",
+  "section": "culture",
+  "tags": [
+   "comedy",
+   "theatre",
+   "music"
+  ],
+  "start": "2027-01-27T00:00:00+05:30",
+  "end": "2027-02-07T23:59:00+05:30",
+  "timeUnknown": true,
+  "venue": "Third Bell Studios, 3 Art House and others",
+  "address": "Versova, Khar and Bandra",
+  "area": "Versova",
+  "at": null,
+  "price": {
+   "min": 799,
+   "max": null,
+   "note": "Each show has its own ticket. The first ones went on sale at ₹799."
+  },
+  "age": {
+   "min": null,
+   "text": "Each show sets its own limit. Several say 16+ or 18+."
+  },
+  "action": {
+   "label": "See the shows",
+   "url": "https://www.altbollywood.com/post/mumbai-fringe-2027-andheri-third-bell-studios-shows-tickets"
+  },
+  "organiser": {
+   "name": "Mumbai Fringe"
+  },
+  "details": {
+   "about": "This is the second edition of the festival. Shows last about an hour, and most start at 6:30 PM or later, so you can see two in one evening. Tickets are sold on BookMyShow, and more shows are still being added.",
+   "programme": [
+    {
+     "time": "27 Jan",
+     "what": "Premiere night at Bal Gandharva Rang Mandir, Bandra"
+    },
+    {
+     "time": "28 Jan to 1 Feb",
+     "what": "Shows at Third Bell Studios in Versova, Andheri West"
+    },
+    {
+     "time": "29 Jan to 4 Feb, 9:30 PM",
+     "what": "Mark Watson, stand-up from Britain, at two of the venues"
+    },
+    {
+     "time": "29 to 31 Jan, 6:30 PM",
+     "what": "Why English?, a movement piece by Vibhinna Ramdev"
+    },
+    {
+     "time": "3 Feb, 10:30 PM",
+     "what": "The Art of Mischief, card magic by Arjun Singh, at 3 Art House in Khar"
+    },
+    {
+     "time": "5 Feb, 6:30 PM",
+     "what": "Mysterious Kayden, mind reading and comedy, at 3 Art House"
+    }
+   ],
+   "people": [
+    {
+     "name": "Mark Watson",
+     "role": "stand-up"
+    },
+    {
+     "name": "Arjun Singh",
+     "role": "magic"
+    },
+    {
+     "name": "Mysterious Kayden",
+     "role": "magic and comedy"
+    },
+    {
+     "name": "Vibhinna Ramdev",
+     "role": "movement theatre"
+    }
+   ],
+   "know": [
+    "There's no late entry, so reach before the show starts",
+    "Every show is a separate ticket"
+   ]
+  },
+  "sources": [
+   {
+    "name": "AltBollywood",
+    "url": "https://www.altbollywood.com/post/mumbai-fringe-2027-andheri-third-bell-studios-shows-tickets",
+    "kind": "listing",
+    "checked": "2026-12-25T23:50:00+05:30"
+   },
+   {
+    "name": "AltBollywood",
+    "url": "https://www.altbollywood.com/post/mumbai-fringe-2027-3-art-house-bandra-khar-early-bird-tickets",
+    "kind": "listing",
+    "checked": "2026-12-25T23:50:00+05:30"
+   },
+   {
+    "name": "AltBollywood",
+    "url": "https://www.altbollywood.com/post/mumbai-fringe-festival-2027-tickets-bookmyshow-second-edition",
+    "kind": "listing",
+    "checked": "2026-12-25T23:50:00+05:30"
+   },
+   {
+    "name": "AltBollywood",
+    "url": "https://www.altbollywood.com/post/mumbai-fringe-festival-2027-dates-second-edition",
+    "kind": "listing",
+    "checked": "2026-12-25T23:50:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.88,
+  "solo": true,
+  "hand": {
+   "score": 70,
+   "why": "Short shows, new acts every night, and you can see two in one evening",
+   "covers": true
+  },
+  "firstSeen": "2026-12-25T23:50:00+05:30",
+  "lastChecked": "2026-12-25T23:50:00+05:30"
+ },
+ {
+  "id": "hand-codefest",
+  "title": "IICPC Global CodeFest 2027: Prelims",
+  "line": "One three-hour paper with seven coding problems, sat on the same day by students across the world",
+  "section": "build",
+  "tags": [
+   "compete"
+  ],
+  "start": "2027-01-31T00:00:00+05:30",
+  "end": null,
+  "timeUnknown": true,
+  "venue": "60 centres across India",
+  "address": null,
+  "area": null,
+  "at": null,
+  "price": {
+   "min": 0,
+   "max": null,
+   "note": "Registration is free for every eligible student."
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": "Open to undergraduate, integrated master's and master's students. 30 of the 60 centres in India take students from any college. The other 30 only take their own.",
+  "action": {
+   "label": "Register free",
+   "url": "https://codefest.iicpc.com/"
+  },
+  "organiser": {
+   "name": "IICPC",
+   "url": "https://codefest.iicpc.com/"
+  },
+  "details": {
+   "about": "This is a contest and a hiring exam in one. You solve problems on algorithms, data structures and graph theory by yourself. The best 600 in India go on to the Regionals, and up to 90 people meet for the finals in Chennai.",
+   "programme": [
+    {
+     "time": "31 Jan",
+     "what": "Prelims at a centre in India: three hours, seven problems"
+    },
+    {
+     "time": "7 Mar",
+     "what": "Regionals at ten centres in India: coding, an informatics olympiad style paper and computer science basics"
+    },
+    {
+     "time": "9 to 12 Apr",
+     "what": "Grand Finals in Chennai"
+    }
+   ],
+   "gets": [
+    "More than ₹8 lakh in prizes in total",
+    "Finalists get their hotel, food and most of their travel paid",
+    "Finalists can interview with trading and tech firms"
+   ],
+   "know": [
+    "You take part alone, not in a team",
+    "The page doesn't say if there is a centre in Mumbai. You can check your centre on its Status page after you register.",
+    "The last date to register isn't stated"
+   ]
+  },
+  "sources": [
+   {
+    "name": "IICPC Global CodeFest",
+    "url": "https://codefest.iicpc.com/",
+    "kind": "official",
+    "checked": "2026-12-26T00:25:00+05:30"
+   },
+   {
+    "name": "IICPC Global CodeFest: questions",
+    "url": "https://codefest.iicpc.com/faq",
+    "kind": "official",
+    "checked": "2026-12-26T00:25:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.95,
+  "hand": {
+   "score": 72,
+   "why": "Pure algorithms and data structures, and the sponsors are trading firms",
+   "bring": "Your college ID"
+  },
+  "firstSeen": "2026-12-26T00:25:00+05:30",
+  "lastChecked": "2026-12-26T00:25:00+05:30"
+ },
+ {
+  "id": "hand-wpl-01-26",
+  "title": "WPL 2027 at Wankhede",
+  "line": "Mumbai Indians v Royal Challengers Bengaluru",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-01-26T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wpl-01-27",
+  "title": "WPL 2027 at Wankhede",
+  "line": "Delhi Capitals v Gujarat Giants",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-01-27T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wpl-01-28",
+  "title": "WPL 2027 at Wankhede",
+  "line": "Mumbai Indians v UP Warriorz",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-01-28T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wpl-01-29",
+  "title": "WPL 2027 at Wankhede",
+  "line": "Royal Challengers Bengaluru v Delhi Capitals",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-01-29T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wpl-01-30",
+  "title": "WPL 2027 at Wankhede",
+  "line": "Mumbai Indians v Gujarat Giants",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-01-30T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wpl-01-31",
+  "title": "WPL 2027 at Wankhede",
+  "line": "UP Warriorz v Royal Challengers Bengaluru",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-01-31T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wpl-02-01",
+  "title": "WPL 2027 at Wankhede",
+  "line": "Mumbai Indians v Delhi Capitals",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-02-01T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wpl-02-02",
+  "title": "WPL 2027 at Wankhede",
+  "line": "Royal Challengers Bengaluru v Gujarat Giants",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-02-02T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wpl-02-03",
+  "title": "WPL 2027 at Wankhede",
+  "line": "Delhi Capitals v UP Warriorz",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-02-03T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wpl-02-05",
+  "title": "WPL 2027 at Wankhede",
+  "line": "The eliminator, for a place in the final",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-02-05T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wpl-02-07",
+  "title": "WPL 2027 at Wankhede",
+  "line": "The final, the last match of the tournament",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "wpl"
+  ],
+  "start": "2027-02-07T19:30:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": 99,
+   "max": 299
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get tickets",
+   "url": "https://www.wplt20.com/"
+  },
+  "organiser": {
+   "name": "Women's Premier League",
+   "url": "https://www.wplt20.com"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Indians",
+    "url": "https://www.mumbaiindians.com/news/wpl-2027-tickets-are-live-paltan-block-your-dates",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "CricTracker fixtures",
+    "url": "https://www.crictracker.com/cricket-news/wpl-season-5-schedule-announced-with-vadodara-and-mumbai-hosting-matches-from-january-14/",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   },
+   {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/cricket/wpl-2027-wankhede-stadium-replaces-brabourne-mumbai-leg-459049.html",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A Women's Premier League match under lights. The Mumbai leg moved from Brabourne to Wankhede.",
+   "know": [
+    "Mumbai Indians' own page says Wankhede hosts the Mumbai matches. The official ticket page still named Brabourne in December, so read your ticket before you leave",
+    "Tickets were ₹99, ₹149 and ₹299 when sales opened"
+   ]
+  }
+ },
+ {
+  "id": "hand-wct-02-14",
+  "title": "ICC Women's Champions Trophy at Brabourne",
+  "line": "India v England",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "icc"
+  ],
+  "start": "2027-02-14T19:30:00+05:30",
+  "venue": "Brabourne Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9322,
+   72.8249
+  ],
+  "price": {
+   "min": 149,
+   "max": null,
+   "from": true
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See schedule and tickets",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "organiser": {
+   "name": "ICC",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "sources": [
+   {
+    "name": "ICC",
+    "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A match in the first ICC Women's Champions Trophy. Six teams play in Mumbai and Vadodara."
+  }
+ },
+ {
+  "id": "hand-wct-02-16",
+  "title": "ICC Women's Champions Trophy at Brabourne",
+  "line": "India v New Zealand",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "icc"
+  ],
+  "start": "2027-02-16T19:30:00+05:30",
+  "venue": "Brabourne Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9322,
+   72.8249
+  ],
+  "price": {
+   "min": 149,
+   "max": null,
+   "from": true
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See schedule and tickets",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "organiser": {
+   "name": "ICC",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "sources": [
+   {
+    "name": "ICC",
+    "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A match in the first ICC Women's Champions Trophy. Six teams play in Mumbai and Vadodara."
+  }
+ },
+ {
+  "id": "hand-wct-02-19",
+  "title": "ICC Women's Champions Trophy at Brabourne",
+  "line": "New Zealand v Sri Lanka",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "icc"
+  ],
+  "start": "2027-02-19T19:30:00+05:30",
+  "venue": "Brabourne Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9322,
+   72.8249
+  ],
+  "price": {
+   "min": 99,
+   "max": null,
+   "from": true
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See schedule and tickets",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "organiser": {
+   "name": "ICC",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "sources": [
+   {
+    "name": "ICC",
+    "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A match in the first ICC Women's Champions Trophy. Six teams play in Mumbai and Vadodara."
+  }
+ },
+ {
+  "id": "hand-wct-02-21",
+  "title": "ICC Women's Champions Trophy at Brabourne",
+  "line": "Australia v England",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "icc"
+  ],
+  "start": "2027-02-21T19:30:00+05:30",
+  "venue": "Brabourne Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9322,
+   72.8249
+  ],
+  "price": {
+   "min": 99,
+   "max": null,
+   "from": true
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See schedule and tickets",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "organiser": {
+   "name": "ICC",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "sources": [
+   {
+    "name": "ICC",
+    "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A match in the first ICC Women's Champions Trophy. Six teams play in Mumbai and Vadodara."
+  }
+ },
+ {
+  "id": "hand-wct-02-23",
+  "title": "ICC Women's Champions Trophy at Brabourne",
+  "line": "India v Australia",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "icc"
+  ],
+  "start": "2027-02-23T19:30:00+05:30",
+  "venue": "Brabourne Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9322,
+   72.8249
+  ],
+  "price": {
+   "min": 149,
+   "max": null,
+   "from": true
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See schedule and tickets",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "organiser": {
+   "name": "ICC",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "sources": [
+   {
+    "name": "ICC",
+    "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A match in the first ICC Women's Champions Trophy. Six teams play in Mumbai and Vadodara."
+  }
+ },
+ {
+  "id": "hand-wct-02-25",
+  "title": "ICC Women's Champions Trophy at Brabourne",
+  "line": "India v Sri Lanka",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "icc"
+  ],
+  "start": "2027-02-25T19:30:00+05:30",
+  "venue": "Brabourne Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9322,
+   72.8249
+  ],
+  "price": {
+   "min": 149,
+   "max": null,
+   "from": true
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See schedule and tickets",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "organiser": {
+   "name": "ICC",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "sources": [
+   {
+    "name": "ICC",
+    "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A match in the first ICC Women's Champions Trophy. Six teams play in Mumbai and Vadodara."
+  }
+ },
+ {
+  "id": "hand-wct-02-26",
+  "title": "ICC Women's Champions Trophy at Brabourne",
+  "line": "Australia v South Africa",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "icc"
+  ],
+  "start": "2027-02-26T19:30:00+05:30",
+  "venue": "Brabourne Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9322,
+   72.8249
+  ],
+  "price": {
+   "min": 99,
+   "max": null,
+   "from": true
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See schedule and tickets",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "organiser": {
+   "name": "ICC",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "sources": [
+   {
+    "name": "ICC",
+    "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A match in the first ICC Women's Champions Trophy. Six teams play in Mumbai and Vadodara."
+  }
+ },
+ {
+  "id": "hand-wct-02-28",
+  "title": "ICC Women's Champions Trophy at Brabourne",
+  "line": "The final, the last match of the tournament",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium",
+   "icc"
+  ],
+  "start": "2027-02-28T19:30:00+05:30",
+  "venue": "Brabourne Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9322,
+   72.8249
+  ],
+  "price": {
+   "min": null,
+   "max": null,
+   "note": "Final tickets to be announced"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See schedule and tickets",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "organiser": {
+   "name": "ICC",
+   "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027"
+  },
+  "sources": [
+   {
+    "name": "ICC",
+    "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/schedule-announced-for-icc-women-s-champions-trophy-2027",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A match in the first ICC Women's Champions Trophy. Six teams play in Mumbai and Vadodara."
+  }
+ },
+ {
+  "id": "hand-isl-01-12",
+  "title": "ISL football: Mumbai City FC at home",
+  "line": "Mumbai City FC v Odisha FC",
+  "section": "play",
+  "tags": [
+   "football",
+   "stadium",
+   "isl"
+  ],
+  "start": "2027-01-12T19:30:00+05:30",
+  "venue": "Mumbai Football Arena",
+  "area": "Andheri West",
+  "at": [
+   19.13,
+   72.835
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See fixtures",
+   "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures"
+  },
+  "organiser": {
+   "name": "Indian Super League",
+   "url": "https://www.indiansuperleague.com"
+  },
+  "sources": [
+   {
+    "name": "Khel Now",
+    "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Mumbai City FC play at home in the Indian Super League."
+  }
+ },
+ {
+  "id": "hand-isl-01-17",
+  "title": "ISL football: Mumbai City FC at home",
+  "line": "Mumbai City FC v NorthEast United FC",
+  "section": "play",
+  "tags": [
+   "football",
+   "stadium",
+   "isl"
+  ],
+  "start": "2027-01-17T19:30:00+05:30",
+  "venue": "Mumbai Football Arena",
+  "area": "Andheri West",
+  "at": [
+   19.13,
+   72.835
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See fixtures",
+   "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures"
+  },
+  "organiser": {
+   "name": "Indian Super League",
+   "url": "https://www.indiansuperleague.com"
+  },
+  "sources": [
+   {
+    "name": "Khel Now",
+    "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Mumbai City FC play at home in the Indian Super League."
+  }
+ },
+ {
+  "id": "hand-isl-02-06",
+  "title": "ISL football: Mumbai City FC at home",
+  "line": "Mumbai City FC v Chennaiyin FC",
+  "section": "play",
+  "tags": [
+   "football",
+   "stadium",
+   "isl"
+  ],
+  "start": "2027-02-06T19:30:00+05:30",
+  "venue": "Mumbai Football Arena",
+  "area": "Andheri West",
+  "at": [
+   19.13,
+   72.835
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See fixtures",
+   "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures"
+  },
+  "organiser": {
+   "name": "Indian Super League",
+   "url": "https://www.indiansuperleague.com"
+  },
+  "sources": [
+   {
+    "name": "Khel Now",
+    "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Mumbai City FC play at home in the Indian Super League."
+  }
+ },
+ {
+  "id": "hand-isl-02-14",
+  "title": "ISL football: Mumbai City FC at home",
+  "line": "Mumbai City FC v Bengaluru FC",
+  "section": "play",
+  "tags": [
+   "football",
+   "stadium",
+   "isl"
+  ],
+  "start": "2027-02-14T19:30:00+05:30",
+  "venue": "Mumbai Football Arena",
+  "area": "Andheri West",
+  "at": [
+   19.13,
+   72.835
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See fixtures",
+   "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures"
+  },
+  "organiser": {
+   "name": "Indian Super League",
+   "url": "https://www.indiansuperleague.com"
+  },
+  "sources": [
+   {
+    "name": "Khel Now",
+    "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Mumbai City FC play at home in the Indian Super League."
+  }
+ },
+ {
+  "id": "hand-isl-02-17",
+  "title": "ISL football: Mumbai City FC at home",
+  "line": "Mumbai City FC v FC Goa",
+  "section": "play",
+  "tags": [
+   "football",
+   "stadium",
+   "isl"
+  ],
+  "start": "2027-02-17T19:30:00+05:30",
+  "venue": "Mumbai Football Arena",
+  "area": "Andheri West",
+  "at": [
+   19.13,
+   72.835
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See fixtures",
+   "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures"
+  },
+  "organiser": {
+   "name": "Indian Super League",
+   "url": "https://www.indiansuperleague.com"
+  },
+  "sources": [
+   {
+    "name": "Khel Now",
+    "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Mumbai City FC play at home in the Indian Super League."
+  }
+ },
+ {
+  "id": "hand-isl-02-25",
+  "title": "ISL football: Mumbai City FC at home",
+  "line": "Mumbai City FC v Churchill Brothers",
+  "section": "play",
+  "tags": [
+   "football",
+   "stadium",
+   "isl"
+  ],
+  "start": "2027-02-25T19:30:00+05:30",
+  "venue": "Mumbai Football Arena",
+  "area": "Andheri West",
+  "at": [
+   19.13,
+   72.835
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See fixtures",
+   "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures"
+  },
+  "organiser": {
+   "name": "Indian Super League",
+   "url": "https://www.indiansuperleague.com"
+  },
+  "sources": [
+   {
+    "name": "Khel Now",
+    "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Mumbai City FC play at home in the Indian Super League."
+  }
+ },
+ {
+  "id": "hand-isl-03-13",
+  "title": "ISL football: Mumbai City FC at home",
+  "line": "Mumbai City FC v Kerala Blasters FC",
+  "section": "play",
+  "tags": [
+   "football",
+   "stadium",
+   "isl"
+  ],
+  "start": "2027-03-13T19:30:00+05:30",
+  "venue": "Mumbai Football Arena",
+  "area": "Andheri West",
+  "at": [
+   19.13,
+   72.835
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See fixtures",
+   "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures"
+  },
+  "organiser": {
+   "name": "Indian Super League",
+   "url": "https://www.indiansuperleague.com"
+  },
+  "sources": [
+   {
+    "name": "Khel Now",
+    "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Mumbai City FC play at home in the Indian Super League."
+  }
+ },
+ {
+  "id": "hand-isl-03-20",
+  "title": "ISL football: Mumbai City FC at home",
+  "line": "Mumbai City FC v Punjab FC",
+  "section": "play",
+  "tags": [
+   "football",
+   "stadium",
+   "isl"
+  ],
+  "start": "2027-03-20T19:30:00+05:30",
+  "venue": "Mumbai Football Arena",
+  "area": "Andheri West",
+  "at": [
+   19.13,
+   72.835
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See fixtures",
+   "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures"
+  },
+  "organiser": {
+   "name": "Indian Super League",
+   "url": "https://www.indiansuperleague.com"
+  },
+  "sources": [
+   {
+    "name": "Khel Now",
+    "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-fixtures",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Mumbai City FC play at home in the Indian Super League."
+  }
+ },
+ {
+  "id": "hand-ranji-utt",
+  "title": "Ranji Trophy: Mumbai v Uttarakhand",
+  "line": "Four-day domestic cricket at Wankhede, 17 to 20 January",
+  "section": "play",
+  "tags": [
+   "cricket",
+   "stadium"
+  ],
+  "start": "2027-01-17T09:30:00+05:30",
+  "end": "2027-01-20T17:00:00+05:30",
+  "venue": "Wankhede Stadium",
+  "area": "Churchgate",
+  "at": [
+   18.9389,
+   72.8258
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See schedule",
+   "url": "https://www.sportsdunia.com/cricket-news/mumbai-ranji-trophy-schedule-squad-2026-27"
+  },
+  "organiser": {
+   "name": "BCCI",
+   "url": "https://www.bcci.tv"
+  },
+  "sources": [
+   {
+    "name": "SportsDunia",
+    "url": "https://www.sportsdunia.com/cricket-news/mumbai-ranji-trophy-schedule-squad-2026-27",
+    "kind": "listing",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Mumbai's first-class side plays a four-day league match. Entry rules are not announced; check before going."
+  }
+ },
+ {
+  "id": "hand-ncpa-park-01-23",
+  "title": "NCPA@thePark: Shivaji Park",
+  "line": "Free live performance in a park, first come first served",
+  "section": "culture",
+  "tags": [
+   "music",
+   "theatre",
+   "free",
+   "park"
+  ],
+  "start": "2027-01-23T18:00:00+05:30",
+  "venue": "Narali Baug, Shivaji Park",
+  "area": "Dadar",
+  "at": [
+   19.0269,
+   72.8386
+  ],
+  "price": {
+   "min": 0,
+   "max": 0,
+   "note": "Free, first come first served"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See details",
+   "url": "https://www.ncpamumbai.com/event/ncpathepark-season-6/"
+  },
+  "organiser": {
+   "name": "NCPA",
+   "url": "https://www.ncpamumbai.com/event/ncpathepark-season-6/"
+  },
+  "sources": [
+   {
+    "name": "NCPA",
+    "url": "https://www.ncpamumbai.com/event/ncpathepark-season-6/",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Part of NCPA@thePark Season 6, which brings music, dance, theatre or comedy to open gardens."
+  }
+ },
+ {
+  "id": "hand-ncpa-park-01-30",
+  "title": "NCPA@thePark: Cooperage Bandstand Garden",
+  "line": "Free live performance in a park, first come first served",
+  "section": "culture",
+  "tags": [
+   "music",
+   "theatre",
+   "free",
+   "park"
+  ],
+  "start": "2027-01-30T18:00:00+05:30",
+  "venue": "Cooperage Bandstand Garden",
+  "area": "Fort",
+  "at": [
+   18.9266,
+   72.8264
+  ],
+  "price": {
+   "min": 0,
+   "max": 0,
+   "note": "Free, first come first served"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See details",
+   "url": "https://www.ncpamumbai.com/event/ncpathepark-season-6/"
+  },
+  "organiser": {
+   "name": "NCPA",
+   "url": "https://www.ncpamumbai.com/event/ncpathepark-season-6/"
+  },
+  "sources": [
+   {
+    "name": "NCPA",
+    "url": "https://www.ncpamumbai.com/event/ncpathepark-season-6/",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Part of NCPA@thePark Season 6, which brings music, dance, theatre or comedy to open gardens."
+  }
+ },
+ {
+  "id": "hand-gallery-weekend",
+  "title": "Mumbai Gallery Weekend 2027",
+  "line": "Free art shows, talks and walks in galleries across the city",
+  "section": "culture",
+  "tags": [
+   "art",
+   "gallery",
+   "free"
+  ],
+  "start": "2027-01-14T12:00:00+05:30",
+  "end": "2027-01-17T20:00:00+05:30",
+  "venue": "Galleries across Mumbai",
+  "area": "Fort",
+  "at": null,
+  "price": {
+   "min": 0,
+   "max": 0,
+   "note": "Free"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See galleries",
+   "url": "https://www.mumbaigalleryweekend.com/"
+  },
+  "organiser": {
+   "name": "Mumbai Gallery Association",
+   "url": "https://www.mumbaigalleryweekend.com/"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Gallery Association",
+    "url": "https://www.mumbaigalleryweekend.com/",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Leading galleries open new exhibitions together for four days, with talks and walk guides."
+  }
+ },
+ {
+  "id": "hand-isec-data-challenge",
+  "title": "ISEC Student Data Science Challenge: finals",
+  "line": "Ten teams present their model. Enter online by 31 December",
+  "section": "build",
+  "tags": [
+   "data science",
+   "machine learning",
+   "kaggle",
+   "compete"
+  ],
+  "start": "2027-02-18T00:00:00+05:30",
+  "end": "2027-02-20T23:59:00+05:30",
+  "timeUnknown": true,
+  "venue": "Sardar Patel Institute of Technology",
+  "area": "Andheri West",
+  "at": [
+   19.1232,
+   72.8361
+  ],
+  "price": {
+   "min": 0,
+   "max": null,
+   "note": "Entering online is free. Finalists pay the student conference fee, ₹2,360 to ₹2,950 with tax"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": "Open to undergraduate students",
+  "action": {
+   "label": "Join the challenge",
+   "url": "https://conf.researchr.org/track/isec-2027/isec-2027-student-posters-and-data-science-challenge"
+  },
+  "organiser": {
+   "name": "ISEC 2027",
+   "url": "https://conf.researchr.org/track/isec-2027/isec-2027-student-posters-and-data-science-challenge"
+  },
+  "sources": [
+   {
+    "name": "ISEC 2027",
+    "url": "https://conf.researchr.org/track/isec-2027/isec-2027-student-posters-and-data-science-challenge",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "Train a model that tells code written by people from code written by AI, alone or in a team of up to four. The online round is on Kaggle. The ten best teams present at the ISEC conference in Mumbai.",
+   "know": [
+    "Last day to submit is 31 December, anywhere on Earth. That is 5:29 PM on 1 January in India",
+    "Finalists are told on 15 January",
+    "Open to undergraduates. You can enter alone"
+   ]
+  },
+  "regClose": "2027-01-01T17:29:00+05:30",
+  "solo": true
+ },
+ {
+  "id": "hand-salon-chocolat",
+  "title": "Salon du Chocolat India 2027",
+  "line": "The Paris chocolate and pastry show, two days at BKC",
+  "section": "culture",
+  "tags": [
+   "food",
+   "exhibition"
+  ],
+  "start": "2027-02-20T10:00:00+05:30",
+  "end": "2027-02-21T18:00:00+05:30",
+  "venue": "Jio World Convention Centre",
+  "area": "BKC",
+  "at": [
+   19.064,
+   72.8656
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get a visitor pass",
+   "url": "https://visit.salonduchocolatindia.com/"
+  },
+  "organiser": {
+   "name": "Salon du Chocolat India",
+   "url": "https://www.salonduchocolatindia.com/"
+  },
+  "sources": [
+   {
+    "name": "Salon du Chocolat India",
+    "url": "https://visit.salonduchocolatindia.com/",
+    "kind": "official",
+    "checked": "2026-12-26T19:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-26T19:00:00+05:30",
+  "lastChecked": "2026-12-26T19:00:00+05:30",
+  "details": {
+   "about": "A chocolate and pastry show with a visitor pass. The price was not shown on the pages read."
+  }
+ },
+ {
+  "id": "hand-red-lorry",
+  "title": "Red Lorry Film Festival 2027",
+  "line": "Three days of award-winning films from around the world",
+  "section": "culture",
+  "tags": [
+   "film",
+   "festival",
+   "cinema"
+  ],
+  "start": "2027-03-19T00:00:00+05:30",
+  "end": "2027-03-21T23:59:00+05:30",
+  "timeUnknown": true,
+  "venue": "INOX Maison and PVR Maison, BKC",
+  "area": "BKC",
+  "at": [
+   19.064,
+   72.8656
+  ],
+  "price": {
+   "min": 799,
+   "max": 9999,
+   "tiers": [
+    {
+     "name": "One day pass",
+     "price": 799
+    },
+    {
+     "name": "Three day pass",
+     "price": 1499
+    },
+    {
+     "name": "Premium pass",
+     "price": 9999
+    }
+   ],
+   "note": "Early prices from the festival's own post"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Read about it",
+   "url": "https://www.altbollywood.com/post/red-lorry-film-festival-2027-japanese-films"
+  },
+  "organiser": {
+   "name": "Red Lorry Film Festival"
+  },
+  "sources": [
+   {
+    "name": "AltBollywood",
+    "url": "https://www.altbollywood.com/post/red-lorry-film-festival-2027-japanese-films",
+    "kind": "listing",
+    "checked": "2026-12-26T20:00:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.9,
+  "firstSeen": "2026-12-26T20:00:00+05:30",
+  "lastChecked": "2026-12-26T20:00:00+05:30",
+  "details": {
+   "about": "A film festival across two cinemas at BKC. Six Japanese films were the first to be named, including work by Hamaguchi and Koreeda.",
+   "know": [
+    "The festival's website still showed last year's prices in December, so check again before you pay"
+   ]
+  }
+ },
+ {
+  "id": "hand-qrd-2027",
+  "title": "QRD 2027: Conference on Quant, Risk and Data",
+  "line": "Trading, risk and data science at IIT Bombay, with a hands-on day before it",
+  "section": "build",
+  "tags": [
+   "trading",
+   "algo trading",
+   "statistics",
+   "data science",
+   "quant",
+   "conference"
+  ],
+  "start": "2027-03-04T09:30:00+05:30",
+  "end": "2027-03-06T17:30:00+05:30",
+  "venue": "Victor Menezes Convention Centre, IIT Bombay",
+  "area": "Powai",
+  "at": [
+   19.1334,
+   72.9133
+  ],
+  "price": {
+   "min": 800,
+   "max": 3000,
+   "tiers": [
+    {
+     "name": "One workshop on 4 March",
+     "price": 800
+    },
+    {
+     "name": "Conference on 5 and 6 March, paid by 25 January",
+     "price": 2500
+    },
+    {
+     "name": "Conference, paid by 10 February",
+     "price": 3000
+    }
+   ],
+   "note": "Prices for students. GST is added on top"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": "Open to students from any college. You don't need to send a paper",
+  "action": {
+   "label": "See prices and register",
+   "url": "https://www.qrdconference.com/registration.php"
+  },
+  "organiser": {
+   "name": "IIT Bombay's Quantitative Research Lab with Citadel Securities",
+   "url": "https://www.qrdconference.com/"
+  },
+  "sources": [
+   {
+    "name": "QRD 2027",
+    "url": "https://www.qrdconference.com/registration.php",
+    "kind": "official",
+    "checked": "2026-12-26T20:30:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-27T01:50:00+05:30",
+  "lastChecked": "2026-12-26T20:30:00+05:30",
+  "details": {
+   "about": "A conference on quantitative finance, risk and data science. The day before it has two workshops at the same time: high-frequency trading with a team from the National Stock Exchange, or derivative pricing. You can take only one of them. The two main days have talks, papers and posters.",
+   "programme": [
+    {
+     "time": "4 March, 9:30 AM to 5 PM",
+     "what": "Workshops: high-frequency trading, or derivative pricing"
+    },
+    {
+     "time": "5 March, 8:30 AM to 5:30 PM",
+     "what": "Main conference, then a cultural evening and dinner"
+    },
+    {
+     "time": "6 March, 9 AM to 5:30 PM",
+     "what": "Main conference"
+    }
+   ],
+   "know": [
+    "Registration hadn't opened when EVO read the page on 26 December. The early price runs to 25 January and registration closes on 10 February",
+    "Want to show your own work? Send a poster idea by 10 January. The answer comes on 15 January, and a student's poster fee of ₹2,000 to ₹2,500 already covers both main days and lunch",
+    "Awards for papers and posters add up to ₹1,50,000",
+    "Rooms on campus for students will be announced. People who take both the workshop and the conference are considered first"
+   ],
+   "links": [
+    {
+     "label": "The two workshops",
+     "url": "https://www.qrdconference.com/workshops.php"
+    },
+    {
+     "label": "Full programme",
+     "url": "https://www.qrdconference.com/programme.php"
+    }
+   ]
+  },
+  "regClose": "2027-02-10T23:59:00+05:30",
+  "inst": "iitb",
+  "solo": true
+ },
+ {
+  "id": "hand-invent-2027",
+  "title": "INV.ENT 2027: IIT Bombay's entrepreneurship conference",
+  "line": "Startup talks, new research and founders pitching to investors, over two days",
+  "section": "build",
+  "tags": [
+   "startups",
+   "entrepreneurship",
+   "conference"
+  ],
+  "start": "2027-01-30T09:00:00+05:30",
+  "end": "2027-01-31T19:30:00+05:30",
+  "venue": "DSSE Building, IIT Bombay",
+  "area": "Powai",
+  "at": [
+   19.1334,
+   72.9133
+  ],
+  "price": {
+   "min": 5900,
+   "max": 5900,
+   "tiers": [
+    {
+     "name": "Student, both days",
+     "price": 5900
+    }
+   ],
+   "note": "₹5,000 and ₹900 GST"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": "Anyone can register as a general attendee",
+  "action": {
+   "label": "See the conference",
+   "url": "https://www.groww-invent-iitb.org/conference"
+  },
+  "organiser": {
+   "name": "Desai Sethi School of Entrepreneurship, IIT Bombay",
+   "url": "https://www.dsse.iitb.ac.in/"
+  },
+  "sources": [
+   {
+    "name": "INV.ENT 2027",
+    "url": "https://www.groww-invent-iitb.org/conference/research",
+    "kind": "official",
+    "checked": "2026-12-26T20:30:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-27T01:50:00+05:30",
+  "lastChecked": "2026-12-26T20:30:00+05:30",
+  "details": {
+   "about": "IIT Bombay's entrepreneurship school brings founders, investors and researchers together. The first day has two workshops, a poster session and a gala dinner. Startups pitch to investors on the second day.",
+   "programme": [
+    {
+     "time": "30 January, 10 AM to 12:30 PM",
+     "what": "Workshop on writing a research paper"
+    },
+    {
+     "time": "30 January, 2 PM to 4:30 PM",
+     "what": "Workshop on teaching entrepreneurship with AI"
+    },
+    {
+     "time": "30 January, 5:30 PM",
+     "what": "Posters, then the gala dinner from 7 PM"
+    },
+    {
+     "time": "31 January",
+     "what": "Talks and startup pitches"
+    }
+   ],
+   "gets": [
+    "Both workshops, though seats are limited, so book them after you register"
+   ],
+   "know": [
+    "You need to make an account on their site before you pay",
+    "They don't arrange any stay",
+    "The workshops are made for researchers and teachers, so the talks and pitches on 31 January will suit you more"
+   ],
+   "links": [
+    {
+     "label": "Questions and answers",
+     "url": "https://www.groww-invent-iitb.org/conference/faq"
+    },
+    {
+     "label": "Workshops",
+     "url": "https://www.groww-invent-iitb.org/conference/workshop"
+    }
+   ]
+  },
+  "inst": "iitb",
+  "solo": true
+ },
+ {
+  "id": "hand-oracle-ai-tour",
+  "title": "Oracle AI World Tour Mumbai",
+  "line": "A free day of AI talks and demos, with lunch and a reception",
+  "section": "build",
+  "tags": [
+   "ai",
+   "data science",
+   "conference"
+  ],
+  "start": "2027-02-25T08:30:00+05:30",
+  "end": "2027-02-25T18:00:00+05:30",
+  "venue": "Jio World Convention Centre",
+  "area": "BKC",
+  "at": [
+   19.064,
+   72.8656
+  ],
+  "price": {
+   "min": 0,
+   "max": 0,
+   "note": "Free, and lunch is included. Oracle approves each person"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": "Anyone can ask for a place. Oracle decides who gets one",
+  "action": {
+   "label": "Ask for a free place",
+   "url": "https://www.oracle.com/in/ai-world-tour/"
+  },
+  "organiser": {
+   "name": "Oracle",
+   "url": "https://www.oracle.com/in/"
+  },
+  "sources": [
+   {
+    "name": "Oracle",
+    "url": "https://www.oracle.com/in/ai-world-tour/",
+    "kind": "official",
+    "checked": "2026-12-26T20:30:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-27T01:50:00+05:30",
+  "lastChecked": "2026-12-26T20:30:00+05:30",
+  "details": {
+   "about": "Oracle shows how companies use its AI and database tools. There is a keynote, sessions through the afternoon and time to meet people.",
+   "programme": [
+    {
+     "time": "8:30 AM",
+     "what": "Doors and demo area open"
+    },
+    {
+     "time": "10 AM to 11:30 AM",
+     "what": "Keynote"
+    },
+    {
+     "time": "12 PM to 4:45 PM",
+     "what": "Sessions, with lunch from 12:30 to 2 PM"
+    },
+    {
+     "time": "4:45 PM to 6 PM",
+     "what": "Networking reception"
+    }
+   ],
+   "bring": [
+    "A government photo ID"
+   ],
+   "know": [
+    "You need a free Oracle account to register",
+    "It is made for people at work, so say you're a student and why you want to come. Your place counts only after their confirmation email"
+   ],
+   "links": [
+    {
+     "label": "Questions and answers",
+     "url": "https://www.oracle.com/in/ai-world-tour/faq/"
+    }
+   ]
+  },
+  "solo": true
+ },
+ {
+  "id": "hand-cfa-iic-2027",
+  "title": "17th India Investment Conference",
+  "line": "Well-known fund managers on Indian shares, bonds and world markets",
+  "section": "build",
+  "tags": [
+   "stock markets",
+   "investing",
+   "finance",
+   "conference"
+  ],
+  "start": "2027-01-15T09:00:00+05:30",
+  "end": "2027-01-16T17:00:00+05:30",
+  "venue": "Taj Lands End",
+  "area": "Bandra West",
+  "at": [
+   19.04358,
+   72.81969
+  ],
+  "price": {
+   "min": 7500,
+   "max": 10000,
+   "tiers": [
+    {
+     "name": "Anyone who isn't a member, both days",
+     "price": 10000
+    },
+    {
+     "name": "Signed up for the CFA exams",
+     "price": 7500
+    }
+   ],
+   "note": "The page gives no student price"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": "Open to people who aren't members",
+  "action": {
+   "label": "See the speakers and register",
+   "url": "https://cfasocietyindia.org/events/17th-india-investment-conference-mumbai/"
+  },
+  "organiser": {
+   "name": "CFA Society India",
+   "url": "https://cfasocietyindia.org/"
+  },
+  "sources": [
+   {
+    "name": "CFA Society India",
+    "url": "https://cfasocietyindia.org/events/17th-india-investment-conference-mumbai/",
+    "kind": "official",
+    "checked": "2026-12-26T20:30:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.96,
+  "firstSeen": "2026-12-27T01:50:00+05:30",
+  "lastChecked": "2026-12-26T20:30:00+05:30",
+  "details": {
+   "about": "The yearly conference of India's CFA charter holders. This year's theme is the lasting change in what money costs. Prashant Jain of 3P and Rajeev Thakkar of PPFAS are among the speakers.",
+   "know": [
+    "It is made for people who work in investing. Write to CFA Society India and ask about a student price before you pay",
+    "Cheaper early tickets are for members only and can end without notice"
+   ]
+  },
+  "solo": true
+ },
+ {
+  "id": "hand-nism-research-2027",
+  "title": "SEBI and NISM's research conference on securities markets",
+  "line": "Three days of new research on Indian stock markets, at the regulator's own institute",
+  "section": "build",
+  "tags": [
+   "stock markets",
+   "finance",
+   "statistics",
+   "conference"
+  ],
+  "start": "2027-02-10T00:00:00+05:30",
+  "end": "2027-02-12T23:59:00+05:30",
+  "venue": "NISM campus, Patalganga",
+  "area": "Patalganga",
+  "at": null,
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": "Not stated. Ask NISM if a student can come just to listen",
+  "action": {
+   "label": "Read about it",
+   "url": "https://nism.ac.in/?p=51996&post_type=conference"
+  },
+  "organiser": {
+   "name": "NISM and SEBI",
+   "url": "https://www.nism.ac.in/"
+  },
+  "sources": [
+   {
+    "name": "Web search",
+    "url": "https://nism.ac.in/?p=51996&post_type=conference",
+    "kind": "listing",
+    "checked": "2026-12-26T20:30:00+05:30"
+   }
+  ],
+  "dateStatus": "Reported",
+  "status": "on",
+  "confidence": 0.8,
+  "firstSeen": "2026-12-27T01:50:00+05:30",
+  "lastChecked": "2026-12-26T20:30:00+05:30",
+  "details": {
+   "about": "The seventh yearly conference on securities markets. Its theme is technology, trust and transition. The last day to send a paper was 1 December, so this one would be for listening.",
+   "know": [
+    "Registration is said to open on 15 January",
+    "The campus is near Rasayani, well outside Mumbai, so plan the travel first",
+    "NISM's website doesn't allow automatic reading, so EVO can't check this page for changes. Open it yourself before you plan"
+   ]
+  },
+  "timeUnknown": true
+ },
+ {
+  "id": "hand-vintage-fiesta",
+  "title": "Vintage Car Fiesta 2027",
+  "line": "Grand old cars and bikes on show at the World Trade Center for two days",
+  "section": "wild",
+  "tags": [
+   "cars",
+   "vintage",
+   "exhibition"
+  ],
+  "start": "2027-01-30T00:00:00+05:30",
+  "end": "2027-01-31T23:59:00+05:30",
+  "timeUnknown": true,
+  "venue": "World Trade Center Mumbai",
+  "area": "Cuffe Parade",
+  "at": [
+   18.9142097,
+   72.8183219
+  ],
+  "price": {
+   "min": null,
+   "max": null
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "See the club's page",
+   "url": "https://www.vccci.in/30th-31st-january-2027/"
+  },
+  "organiser": {
+   "name": "Vintage & Classic Car Club of India",
+   "url": "https://www.vccci.in/"
+  },
+  "sources": [
+   {
+    "name": "Vintage & Classic Car Club of India",
+    "url": "https://www.vccci.in/30th-31st-january-2027/",
+    "kind": "official",
+    "checked": "2026-12-27T02:10:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.95,
+  "firstSeen": "2026-12-27T02:10:00+05:30",
+  "lastChecked": "2026-12-27T02:10:00+05:30",
+  "poster": {
+   "url": "https://www.vccci.in/wp-content/uploads/2026/12/VCCCI-VINTAGE-CAR-FIESTA-2027-819x1024.jpeg",
+   "credit": "Vintage & Classic Car Club of India",
+   "page": "https://www.vccci.in/30th-31st-january-2027/"
+  },
+  "details": {
+   "about": "The yearly show of one of India's oldest vintage car clubs. The poster promises a 1915 Ford Model T. The form on the page is for people who bring their own old car.",
+   "know": [
+    "The poster gives the days and the hall, but no opening hours and no ticket price. Check the club's page a week before."
+   ]
+  }
+ },
+ {
+  "id": "hand-art-bazaar",
+  "title": "Mumbai Art Bazaar 2027",
+  "line": "Artists sell straight to you by the sea on Carter Road, for three days",
+  "section": "culture",
+  "tags": [
+   "art",
+   "market",
+   "free"
+  ],
+  "start": "2027-01-22T11:00:00+05:30",
+  "end": "2027-01-24T21:00:00+05:30",
+  "venue": "Carter Road Promenade Amphitheatre",
+  "area": "Bandra",
+  "at": null,
+  "price": {
+   "min": 0,
+   "max": 0,
+   "note": "Free"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Get a free visitor pass",
+   "url": "https://www.mumbaiartbazaar.com/"
+  },
+  "organiser": {
+   "name": "Art Circle Media",
+   "url": "https://www.mumbaiartbazaar.com/"
+  },
+  "sources": [
+   {
+    "name": "Mumbai Art Bazaar",
+    "url": "https://www.mumbaiartbazaar.com/",
+    "kind": "official",
+    "checked": "2026-12-27T02:15:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 0.95,
+  "firstSeen": "2026-12-27T02:15:00+05:30",
+  "lastChecked": "2026-12-27T02:15:00+05:30",
+  "details": {
+   "about": "An open-air art market on the seafront. Each artist has a small stall and talks to visitors. It is open from 11 AM to 9 PM on all three days."
+  }
+ },
+ {
+  "id": "hand-afsana",
+  "title": "AFSANA 2027",
+  "line": "The Somaiya storytelling festival, two days on a campus near Powai.",
+  "section": "culture",
+  "tags": [
+   "storytelling",
+   "festival"
+  ],
+  "start": "2027-01-15T00:00:00+05:30",
+  "end": "2027-01-16T23:59:00+05:30",
+  "timeUnknown": true,
+  "venue": "Somaiya Vidyavihar University",
+  "area": "Vidyavihar",
+  "at": [
+   19.0728,
+   72.8997
+  ],
+  "price": {
+   "min": null,
+   "max": null,
+   "note": "Not stated yet"
+  },
+  "age": {
+   "min": null,
+   "text": null
+  },
+  "outsiders": null,
+  "action": {
+   "label": "Register",
+   "url": "https://somaiyaevents.zohobackstage.com/Afsana2027"
+  },
+  "organiser": {
+   "name": "Somaiya Vidyavihar University"
+  },
+  "sources": [
+   {
+    "name": "AFSANA",
+    "url": "https://afsana.somaiya.edu/",
+    "kind": "official",
+    "checked": "2026-12-27T14:50:00+05:30"
+   }
+  ],
+  "dateStatus": "Confirmed",
+  "status": "on",
+  "confidence": 1,
+  "firstSeen": "2026-12-27T14:50:00+05:30",
+  "lastChecked": "2026-12-27T14:50:00+05:30"
+ }
+]

@@ -1,0 +1,25 @@
+# Private to this Mac: your details, keys and original files never go to GitHub
+.env*
+data/private/
+EVO_PROMPT.md
+*.xlsx
+designs/
+
+# Tools and build output
+.tools/
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+.DS_Store
+supabase/.temp/
+supabase/.branches/
+
+# The scan's notebook of pages it has already read. GitHub keeps its own copy between runs.
+data/memory.json
+public/vendor/
+
+# Marks a copy made by the publishing script
+.evo-public

@@ -1,0 +1,135 @@
+[
+ {
+  "name": "Opportunity Desk",
+  "url": "https://opportunitydesk.org/",
+  "use": "new finds",
+  "terms": "no ban found",
+  "ok": true
+ },
+ {
+  "name": "Opportunities for Youth",
+  "url": "https://opportunitiesforyouth.org/",
+  "use": "new finds",
+  "terms": "no ban found",
+  "ok": true
+ },
+ {
+  "name": "Opportunities Corners",
+  "url": "https://opportunitiescorners.com/",
+  "use": "new finds",
+  "terms": "no ban found",
+  "ok": true
+ },
+ {
+  "name": "Opportunities Circle",
+  "url": "https://www.opportunitiescircle.com/",
+  "use": "new finds",
+  "terms": "no ban found",
+  "ok": true
+ },
+ {
+  "name": "Mladiinfo",
+  "url": "https://www.mladiinfo.eu/",
+  "use": "new finds",
+  "terms": "no ban found",
+  "ok": true
+ },
+ {
+  "name": "Scholarships Corner",
+  "url": "https://scholarshipscorner.website/",
+  "use": "new finds",
+  "terms": "no ban found",
+  "ok": true
+ },
+ {
+  "name": "ContestWatchers",
+  "url": "https://www.contestwatchers.com/",
+  "use": "new finds",
+  "terms": "no ban found",
+  "ok": true
+ },
+ {
+  "name": "OYA Opportunities",
+  "url": "https://oyaop.com/",
+  "use": "new finds",
+  "terms": "no ban found",
+  "ok": true
+ },
+ {
+  "name": "Student Competitions",
+  "url": "https://studentcompetitions.com/",
+  "use": "new finds, from its public data service",
+  "terms": "bans reading its pages, but offers a public data service for this",
+  "ok": true
+ },
+ {
+  "name": "European Central Bank",
+  "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "use": "the day's exchange rates",
+  "terms": "free to use with credit",
+  "ok": true
+ },
+ {
+  "name": "Exchange Rate API",
+  "url": "https://www.exchangerate-api.com",
+  "use": "rates for money the bank doesn't list, copied by hand on 26 December 2026",
+  "terms": "free to use with credit",
+  "ok": true
+ },
+ {
+  "name": "US State Department",
+  "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+  "use": "visa waits. The figures in the app came through other sites that quote it",
+  "terms": "refuses programs",
+  "ok": false
+ },
+ {
+  "name": "HackLeague",
+  "url": "https://app.hackleague.org/",
+  "use": "hackathons",
+  "terms": "says no in robots.txt",
+  "ok": false
+ },
+ {
+  "name": "TAIKAI",
+  "url": "https://taikai.network/",
+  "use": "hackathons",
+  "terms": "bans automated reading",
+  "ok": false
+ },
+ {
+  "name": "Devpost",
+  "url": "https://devpost.com/",
+  "use": "hackathons",
+  "terms": "refuses programs (403)",
+  "ok": false
+ },
+ {
+  "name": "Youth Opportunities",
+  "url": "https://www.youthop.com/",
+  "use": "new finds",
+  "terms": "didn't answer",
+  "ok": false
+ },
+ {
+  "name": "VFS Global",
+  "url": "https://www.vfsglobal.com/",
+  "use": "visa fees and centres",
+  "terms": "refuses programs",
+  "ok": false
+ },
+ {
+  "name": "L'Oréal Brandstorm",
+  "url": "https://brandstorm.loreal.com/",
+  "use": "its own contest",
+  "terms": "refuses programs. The Unstop page is read instead",
+  "ok": false
+ },
+ {
+  "name": "Citadel",
+  "url": "https://www.citadel.com/careers/programs-and-events/",
+  "use": "trading events",
+  "terms": "refuses programs",
+  "ok": false
+ }
+]

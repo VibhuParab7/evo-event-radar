@@ -1,0 +1,47 @@
+import assert from "node:assert/strict"; import { readFileSync } from "node:fs"; import test from "node:test"; import { due } from "../scan/due.ts";
+import { alone, type Books, health, joinRuns, limits, nextScan, nights, plain, rows, type Run, sayWhen, tokenDays, took } from "../src/lib/control.ts"; import { stateOf, together } from "../scan/routes.ts"; import { githubMinutes, keysIn } from "../scan/use.ts";
+const at = (s: string) => new Date(`${s}+05:30`), run = (d: string, o: Partial<Run> = {}): Run => ({ at: at(`${d}T02:52:00`).toISOString(), end: at(`${d}T02:57:30`).toISOString(), kind: "full", where: "GitHub", by: "timer", sources: 125, failed: [], events: 450, added: 10, changed: 1, ...o });
+test("the next scan is the 2:40 AM one at night and the 1:10 PM one in the morning", () => {
+  assert.equal(sayWhen(nextScan(at("2026-12-25T18:00:00")).at, at("2026-12-25T18:00:00")), "Tonight, 2:40 AM"); assert.equal(sayWhen(nextScan(at("2026-12-26T01:00:00")).at, at("2026-12-26T01:00:00")), "Tonight, 2:40 AM");
+  const m = nextScan(at("2026-12-26T09:00:00")); assert.equal(m.kind, "light"); assert.equal(sayWhen(m.at, at("2026-12-26T09:00:00")), "Today, 1:10 PM");
+});
+test("three nights in a row only counts scans the timer started in the cloud", () => {
+  const t = at("2026-12-28T10:00:00"); assert.equal(nights([run("2026-12-26"), run("2026-12-27"), run("2026-12-28")], t), 3); assert.equal(nights([run("2026-12-26"), run("2026-12-27", { by: "hand" }), run("2026-12-28")], t), 1); assert.equal(nights([run("2026-12-26"), run("2026-12-27", { where: "this Mac" }), run("2026-12-28", { sources: 3 })], t), 0);
+  assert.equal(nights([run("2026-12-26"), run("2026-12-27")], at("2026-12-28T01:00:00")), 2, "last night still counts before tonight's scan"); assert.equal(health([run("2026-12-26")], at("2026-12-28T10:00:00")).late, true); assert.equal(health([run("2026-12-28")], t).late, false); assert.equal(health([], t).late, true); assert.equal(took(run("2026-12-28")), "5 min 30 s");
+});
+test("a refusal, a dead address and an empty page are three different things", () => {
+  const s = (why: string, ok = false) => stateOf([{ route: "page", at: "", ok, found: 0, why }]); assert.equal(s("not opened, because bans automation"), "refused"); assert.equal(s("the site blocks automated reading"), "refused"); assert.equal(s("not opened, because domain expired"), "broken"); assert.equal(s("robots.txt didn't answer (503)"), "broken"); assert.equal(s("answered 500"), "broken"); assert.equal(s("read it, but found no dated events", true), "quiet");
+  assert.equal(plain({ route: "page", at: "", ok: false, found: 0, why: "not opened, because bans automation" }), "Not opened. Its rules don't allow programs."); assert.equal(plain({ route: "search", at: "", ok: false, found: 0, why: "Web search is waiting for your free Tavily key" }), "Not tried yet. It needs your free Tavily key."); assert.equal(plain({ route: "page", at: "", ok: false, found: 0, why: "answered 403" }), "It turned EVO away."); assert.equal(plain({ route: "browser", at: "", ok: true, found: 3 }), "3 plans found");
+});
+test("a way that wasn't tried tonight keeps its old result and date", () => {
+  const all = together([{ route: "page", at: "b", ok: true, found: 0 }], [{ route: "page", at: "a", ok: true, found: 0 }, { route: "browser", at: "a", ok: true, found: 0 }, { route: "search", at: "a", ok: false, found: 0 }]); assert.deepEqual(all.map((x) => [x.route, x.at]), [["page", "b"], ["browser", "a"]]);
+});
+const books = (o: Partial<Books> = {}): Books => ({ last: null, health: {}, routes: {}, ai: null, search: null, runs: [], ...o });
+test("limits warn at 80%, stop at 100%, and show nothing they don't know", () => {
+  const t = at("2026-12-25T18:00:00"), L = limits(books({ ai: { used: 50, limit: 60, provider: "gemini", day: "2026-12-25" }, search: { used: 900, limit: 900, month: "2026-12" }, keys: { tavily: true, gemini: true }, use: { github: { month: "2026-12", used: 90, limit: 2000 } } }), 122, t), of = (id: string) => L.find((x) => x.id === id)!;
+  assert.deepEqual([of("ai").level, of("search").level, of("github").level, of("instagram").used, of("database").used], ["near", "out", "ok", null, null]); assert.equal(limits(books({ ai: { used: 60, limit: 60, provider: "gemini", day: "2026-12-20" } }), 0, t)[0].used, 0, "yesterday's use doesn't carry over"); assert.equal(limits(books({ ai: { used: 0, limit: 40, provider: "none", day: "2026-12-25" } }), 0, t)[0].used, null);
+});
+test("the register lists every place once, with sites that wait for a key kept apart", () => {
+  const r = rows(books({ routes: { a: { name: "Alpha", url: "https://a.example/", state: "elsewhere", tried: [{ route: "page", at: "", ok: false, found: 0, why: "answered 403" }, { route: "elsewhere", at: "", ok: true, found: 4 }], via: ["District"] } }, health: { a: { id: "a", name: "Alpha", url: "", ok: false, found: 0, ms: 1, access: "page" }, instagram: { id: "instagram", name: "instagram", url: "", ok: false, found: 0, ms: 1, access: "page", note: "waiting for your Instagram token" }, luma: { id: "luma", name: "Luma Mumbai", url: "", ok: true, found: 6, ms: 1, access: "feed" } } }));
+  assert.deepEqual(r.map((x) => [x.id, x.state, x.found]), [["luma", "working", 6], ["a", "elsewhere", 4], ["instagram", "waiting", 0]]);
+});
+test("only yes or no is kept about a key, and the token's last day is counted", async () => {
+  const k = keysIn({ INSTAGRAM_TOKEN: "very-secret", INSTAGRAM_USER_ID: "1", INSTAGRAM_TOKEN_EXPIRES: "2027-01-02", GEMINI_API_KEY: "also-secret" }); assert.equal(/secret/.test(JSON.stringify(k)), false); assert.equal(tokenDays(k, at("2026-12-26T05:30:00")), 7); assert.equal(tokenDays(k, at("2026-12-26T00:10:00")), 7); assert.equal(tokenDays(k, at("2026-12-26T23:50:00")), 7); assert.equal(tokenDays({}, at("2026-12-26T05:30:00")), null);
+  const fake = (async () => Response.json({ workflow_runs: [{ status: "completed", run_started_at: "2026-12-25T07:50:21Z", updated_at: "2026-12-25T07:55:32Z" }, { status: "completed", run_started_at: "2026-12-25T07:50:21Z", updated_at: "2026-12-25T07:50:47Z" }] })) as unknown as typeof fetch; assert.deepEqual(await githubMinutes({ GITHUB_TOKEN: "t", GITHUB_REPOSITORY: "a/b" }, at("2026-12-25T18:00:00"), fake), { month: "2026-12", used: 7, limit: 2000 }); assert.equal(await githubMinutes({}, new Date()), undefined);
+});
+test("the Mac's log and GitHub's log become one, and a short scan by the timer is said so", () => {
+  const run = (at: string, by: "timer" | "hand", kind = "light") => ({ at, end: at, kind, where: by === "timer" ? "GitHub" : "this Mac", by, sources: 1, failed: [], events: 1, added: 0, changed: 0 }), a = run("2026-12-25T10:00:00Z", "hand", "full"), b = run("2026-12-25T15:14:00Z", "timer");
+  const all = joinRuns([a], [b, a]); assert.deepEqual(all.map((r) => r.at), [a.at, b.at]); assert.equal(alone([a]), "Every scan so far was started by hand."); assert.equal(alone(all), "One short scan has run by itself. No full night yet.");
+});
+test("GitHub's late timer: one full scan a night, one short scan a day, and no more", () => {
+  const r = (t: string, o: Partial<Run> = {}): Run => ({ at: at(t).toISOString(), end: at(t).toISOString(), kind: "full", where: "GitHub", by: "timer", sources: 153, failed: [], events: 670, added: 0, changed: 0, ...o }), old = r("2026-12-26T06:35:00");
+  assert.equal(due(at("2026-12-26T20:40:00"), [old, r("2026-12-26T13:10:00", { kind: "light", sources: 24 })]), "no", "nothing left to do in the evening"); assert.equal(due(at("2026-12-27T00:40:00"), [old]), "no", "not before 1 AM");
+  for (const t of ["01:05", "02:40", "06:35", "11:50", "17:00"]) assert.equal(due(at(`2026-12-27T${t}:00`), [old]), "full", `a turn at ${t} still does the night's scan`);
+  const night = r("2026-12-27T02:41:00"); assert.equal(due(at("2026-12-27T04:40:00"), [old, night]), "no"); assert.equal(due(at("2026-12-27T13:10:00"), [old, night]), "light"); assert.equal(due(at("2026-12-27T15:10:00"), [old, night, r("2026-12-27T13:11:00", { kind: "light", sources: 24 })]), "no");
+  assert.equal(due(at("2026-12-27T04:00:00"), [old, r("2026-12-27T02:00:00", { by: "hand" }), r("2026-12-27T03:00:00", { where: "this Mac" }), r("2026-12-27T03:30:00", { sources: 6 })]), "full", "scans started by hand, on the Mac or of a few sites don't count"); assert.equal(due(at("2026-12-27T03:00:00"), [old], 3), "no", "three failures in a day are enough"); assert.equal(due(at("2026-12-27T03:00:00"), []), "full");
+});
+test("the workflow asks often enough for a timer up to eight hours late", () => {
+  const y = readFileSync(new URL("../.github/workflows/scan.yml", import.meta.url), "utf8"), starts = [...y.matchAll(/cron: "(\d+) ([\d,]+) \* \* \*"/g)].flatMap((m) => m[2].split(",").map((h) => (+h * 60 + +m[1] + 330) % 1440)); if (!/^\s+- cron:/m.test(y)) return; // a copy with its timer still off assert.equal(starts.length, 10);
+  for (let late = 0; late <= 480; late += 10) { const hit = (from: number, to: number) => starts.some((s) => { const m = (s + late) % 1440; return m >= from && m <= to; }); assert.ok(hit(60, 360), `${late} minutes late, a turn still lands between 1 and 6 AM`); assert.ok(hit(750, 1020), `${late} minutes late, a turn still lands between 12:30 and 5 PM`); }
+  const after = y.slice(y.indexOf("id: due")); assert.equal(after.split("steps.due.outputs.kind != 'no'").length - 1, after.match(/^ {6}- /gm)?.length, "every step after the check is skipped when there's nothing to do"); assert.match(y, /ref: main/);
+});

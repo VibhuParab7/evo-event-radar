@@ -1,0 +1,691 @@
+[
+ {
+  "name": "A*STAR SIPGA",
+  "host": "A*STAR",
+  "country": "Singapore",
+  "url": "https://www.a-star.edu.sg/Scholarships/aga-faqs/faqs-scholarships-sipga",
+  "from": "Year 3 or 4 (reported)",
+  "opens": "Rolling",
+  "why": "S$2,000 a month research attachment."
+ },
+ {
+  "name": "AAAI Undergraduate Consortium",
+  "host": "AAAI conference",
+  "country": "Changes each year",
+  "url": "https://aaai.org/conference/aaai/aaai-27/undergraduate-consortium-call-for-participation/",
+  "from": "Best in year 2 or 3, with an AI research proposal",
+  "opens": "About September (2027 closed 5 October 2026)",
+  "why": "Every accepted student got travel funding for 2027."
+ },
+ {
+  "name": "ANU Future Research Talent Awards (India)",
+  "host": "Australian National University",
+  "country": "Australia",
+  "url": "https://science.anu.edu.au/study/scholarships/future-research-talent-awards-india",
+  "from": "later year, and your college must be a partner that nominates you",
+  "opens": "August (2027 closed 25 September 2026)",
+  "why": "A$8,500 for 11 to 12 weeks of research; ask your college whether it is a partner."
+ },
+ {
+  "name": "Akuna Capital Trading Sneak Peek",
+  "host": "Akuna Capital",
+  "country": "United States",
+  "url": "https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500",
+  "from": "2027 sessions: graduating December 2027 to July 2028.",
+  "opens": "autumn",
+  "why": "Travel and housing covered.",
+  "bar": true
+ },
+ {
+  "name": "Asia-Europe Foundation Young Leaders Summit (ASEFYLS)",
+  "host": "ASEF",
+  "country": "Varies",
+  "url": "https://asef.org/programmes/asef-young-leaders-summit/",
+  "from": "Any year, but usually wants a youth leadership role; age 18 to 30",
+  "opens": "Usually around May",
+  "why": "Travel and stay paid for selected people; no 2027 call yet."
+ },
+ {
+  "name": "CERN Summer Student Programme",
+  "host": "CERN",
+  "country": "Switzerland",
+  "url": "https://careers.cern/",
+  "from": "3 years of study",
+  "opens": "November to January",
+  "why": "Paid 8 to 13 week placement; computing and data projects."
+ },
+ {
+  "name": "CERN openlab Summer Student Programme",
+  "host": "CERN openlab",
+  "country": "Switzerland",
+  "url": "https://openlab.cern/faqs-summer-student-programme/",
+  "from": "6 semesters completed by that summer",
+  "opens": "December to January",
+  "why": "IT and AI projects, 94 CHF a day plus travel."
+ },
+ {
+  "name": "CISPA Summer Research Internship",
+  "host": "CISPA Helmholtz Center",
+  "country": "Germany",
+  "url": "https://career.cispa.de/internship",
+  "from": "4 completed semesters",
+  "opens": "September to November",
+  "why": "Paid security and AI research."
+ },
+ {
+  "name": "Citadel Fixed Income and Macro Central Bank Challenge",
+  "host": "Citadel",
+  "country": "United Kingdom / United States",
+  "url": "https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/",
+  "from": "Only universities in Europe (London) or US and Canada (New York).",
+  "opens": "autumn",
+  "why": "Travel and hotel paid.",
+  "bar": true
+ },
+ {
+  "name": "Citadel Securities Quant Invitational (EMEA)",
+  "host": "Citadel Securities",
+  "country": "United Kingdom",
+  "url": "https://www.citadelsecurities.com/careers/programs-and-events/",
+  "from": "Europe-based students only.",
+  "opens": "winter",
+  "why": "Invite-only research challenge.",
+  "bar": true
+ },
+ {
+  "name": "D. E. Shaw London Insight Programme",
+  "host": "D. E. Shaw",
+  "country": "United Kingdom",
+  "url": "https://campus.deshaw.com/",
+  "from": "UK and EU university students.",
+  "opens": "autumn",
+  "why": "Hedge fund insight days.",
+  "bar": true
+ },
+ {
+  "name": "DAAD University Summer Course grant (HSK)",
+  "host": "DAAD",
+  "country": "Germany",
+  "url": "https://www.daad.in/en/study-research-in-germany/scholarships/",
+  "from": "2 academic years completed",
+  "opens": "September to December",
+  "why": "Funded German language and culture summer course. DAAD portals were down in December 2026 after a cyber attack."
+ },
+ {
+  "name": "DAAD WISE",
+  "host": "DAAD",
+  "country": "Germany",
+  "url": "https://www.daad.in/",
+  "from": "Later year; only selected Indian partner institutes",
+  "opens": "October to November",
+  "why": "Funded research internship; check that your institute is eligible."
+ },
+ {
+  "name": "DESY Summer Student Programme",
+  "host": "DESY",
+  "country": "Germany",
+  "url": "https://summerstudents.desy.de/",
+  "from": "Later undergraduate years (usually third); check",
+  "opens": "November to January",
+  "why": "Paid physics and scientific computing internship in Hamburg or Zeuthen."
+ },
+ {
+  "name": "Discover Citadel and Citadel Securities (Hong Kong, India page)",
+  "host": "Citadel and Citadel Securities",
+  "country": "Hong Kong",
+  "url": "https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/apply-india/",
+  "from": "First and second years, but search results say the India page is for IIT students only and the Hong Kong page is for Hong Kong and mainland China universities. Page refuses automated reading; open it yourself.",
+  "opens": "about October; 2027 closes 14 February",
+  "why": "Paid two-day trading event.",
+  "bar": true
+ },
+ {
+  "name": "Discover DRW Trading (Singapore, London, Chicago)",
+  "host": "DRW",
+  "country": "Singapore",
+  "url": "https://www.drw.com/work-at-drw/listings/discover-drw-trading-singapore-3674013",
+  "from": "2027: graduating December 2028 to June 2029, APAC universities. Watch the next round (second year).",
+  "opens": "about November",
+  "why": "Travel and hotel paid."
+ },
+ {
+  "name": "ETH Student Summer Research Fellowship",
+  "host": "ETH Zurich Computer Science",
+  "country": "Switzerland",
+  "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
+  "from": "About two years of study (from third-party pages)",
+  "opens": "November",
+  "why": "Paid CS research (CHF 4,000 plus travel); the 2027 round closed on 16 December 2026."
+ },
+ {
+  "name": "Five Rings QT Connect",
+  "host": "Five Rings",
+  "country": "United States",
+  "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5473153008",
+  "from": "US or EU/UK university students only.",
+  "opens": "autumn; 2027 closes 4 January",
+  "why": "Funded New York trading programme.",
+  "bar": true
+ },
+ {
+  "name": "G-Research Spring into Quant Finance",
+  "host": "G-Research",
+  "country": "France (2027)",
+  "url": "https://www.gresearch.com/spring-into-quant-finance/",
+  "from": "2027 round: bachelor students graduating in 2028 only. For a 2030 graduate, the 2029 round.",
+  "opens": "autumn",
+  "why": "Fully funded week (travel, stay, stipend), students from anywhere."
+ },
+ {
+  "name": "GIST Global Intern Program",
+  "host": "GIST",
+  "country": "South Korea",
+  "url": "https://eecs.gist.ac.kr/m53.php",
+  "from": "Year 3 or 4 (department rule)",
+  "opens": "February to May",
+  "why": "Stipend and dormitory."
+ },
+ {
+  "name": "GSA Women Insight Days",
+  "host": "GSA Capital",
+  "country": "United Kingdom",
+  "url": "https://www.gsacapital.com/join-us",
+  "from": "First-year women in STEM, any university.",
+  "opens": "open now (rolling)",
+  "why": "Stay and travel paid."
+ },
+ {
+  "name": "Global Student Entrepreneur Awards",
+  "host": "Entrepreneurs' Organization",
+  "country": "Varies",
+  "url": "https://gsea.org/",
+  "from": "Needs a business you already run; rules not checked this time.",
+  "opens": "autumn",
+  "why": "National winners go to a global final."
+ },
+ {
+  "name": "Global Undergraduate Awards and Summit",
+  "host": "Global Undergraduate Awards",
+  "country": "Ireland",
+  "url": "https://undergraduateawards.com/how-to-submit/",
+  "from": "3rd year of a four-year degree",
+  "opens": "about November to early June",
+  "why": "25 global winners get a funded trip to the summit in Ireland."
+ },
+ {
+  "name": "HKU International Techno-Entrepreneurship Challenge",
+  "host": "University of Hong Kong",
+  "country": "Hong Kong",
+  "url": "https://tec.hku.hk/ietc/",
+  "from": "2027 rules not read (site refuses automated reading). The 2026 round offered hotel to top overseas teams (listing).",
+  "opens": "about spring",
+  "why": "Startup contest with Hong Kong final."
+ },
+ {
+  "name": "HKU Summer Research Programme",
+  "host": "The University of Hong Kong",
+  "country": "Hong Kong",
+  "url": "https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2027",
+  "from": "Year 3 or 4 (CGPA 3.6); year 2 may try",
+  "opens": "January",
+  "why": "HK$10,000 plus airfare and room support. 2027 closes 3 February; fee HK$300."
+ },
+ {
+  "name": "HZDR Summer Student Program",
+  "host": "Helmholtz-Zentrum Dresden-Rossendorf",
+  "country": "Germany",
+  "url": "https://www.hzdr.de/db/Cms?pNid=2527",
+  "from": "3 years of study by 30 September",
+  "opens": "November to January",
+  "why": "Paid research with help for stay and travel."
+ },
+ {
+  "name": "HackMIT",
+  "host": "MIT students",
+  "country": "United States",
+  "url": "https://hackmit.org/",
+  "from": "Any year; applications open after April",
+  "opens": "About summer for a September event",
+  "why": "Gave travel reimbursement up to a regional cap in 2026; needs a US visa."
+ },
+ {
+  "name": "Hansen Leadership Institute",
+  "host": "University of San Diego",
+  "country": "United States",
+  "url": "https://opportunitiescorners.com/hansen-leadership-institute-2027/",
+  "from": "age 20 to 25 (reported, not checked on an official page)",
+  "opens": "November to January",
+  "why": "Reported fully funded three weeks with airfare; check again when you are 20."
+ },
+ {
+  "name": "Heidelberg-style research conferences as a presenter (IJCAI, ACL, RecSys 2027)",
+  "host": "Various",
+  "country": "Japan and others",
+  "url": "https://2027.ijcai.org/",
+  "from": "Usually later, once you have a paper",
+  "opens": "Volunteer calls usually open in spring",
+  "why": "Student volunteer places at big AI conferences; 2027 calls were not out."
+ },
+ {
+  "name": "IAESTE internships",
+  "host": "IAESTE",
+  "country": "Europe",
+  "url": "https://iaeste.org/internships",
+  "from": "Usually 2nd year or above; fee to apply",
+  "opens": "Offers posted through the year",
+  "why": "Paid technical internships; not realistic in first year."
+ },
+ {
+  "name": "ICANN Fellowship (ICANN90 and later)",
+  "host": "ICANN",
+  "country": "Rotates",
+  "url": "https://www.icann.org/en/fellowship/how-to-apply",
+  "from": "Age 21 or older",
+  "opens": "22 March 2027 round, then yearly rounds",
+  "why": "Travel-paid Internet governance fellowship; needs age 21, so use NextGen now."
+ },
+ {
+  "name": "IEEEXtreme (first place wins a paid trip to an IEEE conference)",
+  "host": "IEEE",
+  "country": "Winner's choice",
+  "url": "https://ieeextreme.org/",
+  "from": "Any year; needs IEEE student membership (paid) and a team",
+  "opens": "August to October",
+  "why": "The 2026 contest was on 31 October 2026; the next is likely late 2027."
+ },
+ {
+  "name": "IIPP internships",
+  "host": "Taiwan NSTC",
+  "country": "Taiwan",
+  "url": "https://iipp.stpi.niar.org.tw/applicant",
+  "from": "Third year (reported)",
+  "opens": "Late December",
+  "why": "NT$1,000 a day for 60 to 90 days."
+ },
+ {
+  "name": "IMC Launchpad",
+  "host": "IMC",
+  "country": "Netherlands / United States",
+  "url": "https://www.imc.com/us/careers/students-graduates/programs/launchpad",
+  "from": "US class of 2029 or Europe and UK students.",
+  "opens": "rolling in winter",
+  "why": "Funded two-day trading programme.",
+  "bar": true
+ },
+ {
+  "name": "IMC Prosperity (online route)",
+  "host": "IMC",
+  "country": "Online",
+  "url": "https://prosperity.imc.com/",
+  "from": "Any student. Online only, so no trip; good practice.",
+  "opens": "about March to April",
+  "why": "Algo trading contest that trading firms know."
+ },
+ {
+  "name": "INFORMS Undergraduate Operations Research Prize",
+  "host": "INFORMS",
+  "country": "United States",
+  "url": "https://www.informs.org/Recognizing-Excellence/INFORMS-Prizes/Undergraduate-Operations-Research-Prize",
+  "from": "Any undergraduate with a finished operations research project (likely year 2 onwards)",
+  "opens": "Spring; last cycle closed 30 June 2026",
+  "why": "Finalists present at the INFORMS Annual Meeting; reported, the site blocks reading."
+ },
+ {
+  "name": "ISTernship",
+  "host": "Institute of Science and Technology Austria",
+  "country": "Austria",
+  "url": "https://phd.pages.ist.ac.at/isternship/",
+  "from": "About 2 years (to confirm)",
+  "opens": "Paused for 2026 and 2027",
+  "why": "Paid research internship, paused at present."
+ },
+ {
+  "name": "Indian government youth exchange delegations",
+  "host": "Ministry of Youth Affairs / MY Bharat",
+  "country": "Various",
+  "url": "https://mybharat.gov.in",
+  "from": "Any year; no 2027 call published",
+  "opens": "Irregular",
+  "why": "Paid delegations abroad are sometimes called on MY Bharat; none found for 2027."
+ },
+ {
+  "name": "Internet Society Fellowship",
+  "host": "Internet Society",
+  "country": "Varies",
+  "url": "https://www.internetsociety.org/",
+  "from": "Professional or later-stage experience",
+  "opens": "Usually autumn",
+  "why": "Project money and travel to an Internet event; the 2027 round closed on 18 December 2026."
+ },
+ {
+  "name": "Jane Street INSIGHT, WiSE, FOCUS and IN FOCUS",
+  "host": "Jane Street",
+  "country": "Hong Kong / United Kingdom / United States",
+  "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
+  "from": "INSIGHT is for women, transgender and gender-expansive students (Hong Kong 2027 closed 8 November 2026). FOCUS and IN FOCUS need barriers to STEM access; IN FOCUS moves to May 2027 and reopens.",
+  "opens": "September to October",
+  "why": "All travel paid; check if one fits you."
+ },
+ {
+  "name": "Jane Street SEE and Bridge (London)",
+  "host": "Jane Street",
+  "country": "United Kingdom",
+  "url": "https://www.janestreet.com/join-jane-street/programs-and-events/see/",
+  "from": "Listings say SEE London is for students at some continental European universities and Bridge London for 2029 graduates in the UK. Watch for SEE Hong Kong (2026 round was in July).",
+  "opens": "winter",
+  "why": "Travel, meals and housing paid.",
+  "bar": true
+ },
+ {
+  "name": "KAI-X Summer Research Internship",
+  "host": "KAIST",
+  "country": "South Korea",
+  "url": "https://kaist.ac.kr/en/",
+  "from": "Year 3 or 4 (reported)",
+  "opens": "January",
+  "why": "Dormitory and allowance."
+ },
+ {
+  "name": "KAUST Visiting Student Research Program",
+  "host": "KAUST",
+  "country": "Saudi Arabia",
+  "url": "https://admissions.kaust.edu.sa/study/internships",
+  "from": "Third year (reported)",
+  "opens": "Any time",
+  "why": "Paid research with airfare."
+ },
+ {
+  "name": "Khalifa University visiting undergraduate research",
+  "host": "Khalifa University",
+  "country": "United Arab Emirates",
+  "url": "https://pgapply.ku.ac.ae/register/UG_Research",
+  "from": "Junior or senior year (reported)",
+  "opens": "Not checked",
+  "why": "Summer research for high achievers."
+ },
+ {
+  "name": "Lindau Nobel Laureate Meetings (Economic Sciences)",
+  "host": "Lindau Meetings",
+  "country": "Germany",
+  "url": "https://www.lindau-nobel.org/",
+  "from": "Master's or PhD level",
+  "opens": "Nominations open in the year before",
+  "why": "Young economists meet Nobel winners; needs advanced study and nomination."
+ },
+ {
+  "name": "MBZUAI Global Research Internship Program",
+  "host": "MBZUAI",
+  "country": "United Arab Emirates",
+  "url": "https://mbzuai.ac.ae/",
+  "from": "Near the final year (per listing)",
+  "opens": "January",
+  "why": "Funded four-week research stay in Abu Dhabi for later-year students."
+ },
+ {
+  "name": "Marshall International Case Competition",
+  "host": "USC Marshall",
+  "country": "United States",
+  "url": "https://marshallinternationalcasecomp.com/arrival",
+  "from": "Invited university teams",
+  "opens": "Not stated",
+  "why": "Teams pay travel and hotel; only through your institute.",
+  "bar": true
+ },
+ {
+  "name": "Mitacs Globalink Research Internship",
+  "host": "Mitacs",
+  "country": "Canada",
+  "url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/",
+  "from": "second year or later (India list: check your college is on it; IITs were excluded for 2027)",
+  "opens": "August (closed mid-September for 2027)",
+  "why": "Paid 12-week research in Canada with flight, stay stipend and insurance; a top target for summer 2028."
+ },
+ {
+  "name": "NIG-INTERN",
+  "host": "National Institute of Genetics",
+  "country": "Japan",
+  "url": "https://www.nig.ac.jp/en/students/nig-intern/",
+  "from": "Second-last year",
+  "opens": "December",
+  "why": "Airfare up to 200,000 yen."
+ },
+ {
+  "name": "Nordic Probabilistic AI School (ProbAI)",
+  "host": "ProbAI, 2027 in Uppsala",
+  "country": "Sweden",
+  "url": "https://probabilistic.ai/",
+  "from": "Aimed at MSc, PhD and researchers",
+  "opens": "Spring",
+  "why": "7 to 11 June 2027; strong probabilistic ML school."
+ },
+ {
+  "name": "OIST Research Internship",
+  "host": "Okinawa Institute of Science and Technology",
+  "country": "Japan",
+  "url": "https://www.oist.jp/admissions/research-internship",
+  "from": "Last two years (reported)",
+  "opens": "April and October rounds",
+  "why": "Paid research; summer 2027 round closed on 15 October 2026."
+ },
+ {
+  "name": "Optiver FutureFocus Amsterdam",
+  "host": "Optiver",
+  "country": "Netherlands",
+  "url": "https://www.optiver.com/join-us/students/programs/",
+  "from": "Students at European universities only (graduating 2029 for the 2027 round).",
+  "opens": "autumn",
+  "why": "Travel and stay covered.",
+  "bar": true
+ },
+ {
+  "name": "Perimeter PSI Start and summer school",
+  "host": "Perimeter Institute",
+  "country": "Canada",
+  "url": "https://perimeterinstitute.ca/undergraduate-summer-programs",
+  "from": "later year with classical and quantum mechanics",
+  "opens": "November to January",
+  "why": "Free physics school with travel, stay and food; only useful if you study quantum mechanics."
+ },
+ {
+  "name": "Portal by Jane Street",
+  "host": "Jane Street",
+  "country": "Varies",
+  "url": "https://www.janestreet.com/join-jane-street/programs-and-events/portal/",
+  "from": "University students; held in cities without an office. No open 2027 session found.",
+  "opens": "varies",
+  "why": "Travel and stay paid."
+ },
+ {
+  "name": "Rice Business Plan Competition",
+  "host": "Rice University",
+  "country": "United States",
+  "url": "https://rbpc.rice.edu/",
+  "from": "Team needs at least one graduate student",
+  "opens": "Autumn (2027 closes late January)",
+  "why": "Very large student start-up contest; join a team with a master's student later."
+ },
+ {
+  "name": "Robotics Institute Summer Scholars (RISS)",
+  "host": "Carnegie Mellon University",
+  "country": "United States",
+  "url": "https://riss.ri.cmu.edu/faq/",
+  "from": "students abroad can apply only through a partner university; two semesters completed",
+  "opens": "November to January",
+  "why": "Paid robotics research; ask your college if it can become a partner."
+ },
+ {
+  "name": "Rotman International Trading Competition",
+  "host": "University of Toronto",
+  "country": "Canada",
+  "url": "https://www.rotman.utoronto.ca/faculty-and-research/education-labs/bmo-financial-group-finance-research-and-trading-lab/rotman-international-trading-competition/",
+  "from": "Entry through a university team with a fee from CAD 2,000 per team.",
+  "opens": "autumn; closes January",
+  "why": "Only if the college sends a team.",
+  "bar": true
+ },
+ {
+  "name": "S. N. Bose Scholars Program",
+  "host": "IUSSTF, DST and WINStep Forward",
+  "country": "United States",
+  "url": "https://iusstf.org/s-n-bose-scholars-program",
+  "from": "a later year of a maths, computing, science or engineering bachelor's with time left in the degree",
+  "opens": "around September (check it is running)",
+  "why": "Funded summer research in the US with airfare and stipend, for Indian students."
+ },
+ {
+  "name": "SIG Hong Kong and Dublin discovery programmes",
+  "host": "Susquehanna",
+  "country": "Hong Kong / Ireland",
+  "url": "https://careers.sig.com/",
+  "from": "Hong Kong: students in Hong Kong or Singapore, graduating 2028 to 2029. Dublin: could not read the rules.",
+  "opens": "winter",
+  "why": "Trading games with a market maker.",
+  "bar": true
+ },
+ {
+  "name": "Sant'Anna ABM4ECO",
+  "host": "Sant'Anna School Pisa",
+  "country": "Italy",
+  "url": "https://www.santannapisa.it/en/node/369255",
+  "from": "Master's or PhD",
+  "opens": "Open until 10 May 2027",
+  "why": "Agent-based models in economics."
+ },
+ {
+  "name": "St. Gallen Symposium Global Essay Competition",
+  "host": "St. Gallen Symposium",
+  "country": "Switzerland",
+  "url": "https://symposium.org/",
+  "from": "Master's or above",
+  "opens": "Usually closes early February",
+  "why": "Paid trip to Switzerland for the best essays, but for graduate students only."
+ },
+ {
+  "name": "Summer@EPFL",
+  "host": "EPFL",
+  "country": "Switzerland",
+  "url": "https://summer.epfl.ch/",
+  "from": "Enrolled in 2nd year or above at the time of application",
+  "opens": "November",
+  "why": "Paid CS research (CHF 1,800 a month plus travel). Deadline is around 1 December: apply in late 2027 for 2028."
+ },
+ {
+  "name": "Taiwan International Internship Program (TIIP)",
+  "host": "Academia Sinica",
+  "country": "Taiwan",
+  "url": "https://tiip.dia.sinica.edu.tw/",
+  "from": "Year 3 of a 4-year degree",
+  "opens": "Late December",
+  "why": "Paid two-month research. 2029 and later graduates are not eligible."
+ },
+ {
+  "name": "Thammasat Undergraduate Business Challenge",
+  "host": "Thammasat Business School",
+  "country": "Thailand",
+  "url": "https://tubc.page/",
+  "from": "Any year, but only invited university teams",
+  "opens": "Early in the year",
+  "why": "Entry is by invitation to universities, so your institute would have to be invited.",
+  "bar": true
+ },
+ {
+  "name": "TiE University Global Pitch",
+  "host": "TiE",
+  "country": "United States",
+  "url": "https://tie-u.org/global-pitch-competition/",
+  "from": "Through a local TiE chapter programme; travel not stated.",
+  "opens": "October",
+  "why": "Global pitch at the TiE summit."
+ },
+ {
+  "name": "UChicago BGC and Brevan Howard trading contests",
+  "host": "University of Chicago",
+  "country": "United States",
+  "url": "https://careeradvancement.uchicago.edu/careers-in/finance/finance-competitions/",
+  "from": "BGC is aimed at year 2 and 3; outside students not confirmed",
+  "opens": "Spring",
+  "why": "AI in finance and digital asset trading; ask whether outside students may enter."
+ },
+ {
+  "name": "USEQIP (quantum information summer school)",
+  "host": "Institute for Quantum Computing, University of Waterloo",
+  "country": "Canada",
+  "url": "https://uwaterloo.ca/institute-for-quantum-computing/outreach/useqip",
+  "from": "mainly students one year from finishing their degree",
+  "opens": "November to December (2027 closes 3 January 2027)",
+  "why": "Free two weeks with travel bursaries; fits your semester 5 quantum computing course."
+ },
+ {
+  "name": "USTC Future Scientist Exchange Program (FuSEP)",
+  "host": "University of Science and Technology of China",
+  "country": "China",
+  "url": "https://fusep.ustc.edu.cn/fusep/",
+  "from": "After two years of study",
+  "opens": "January to March",
+  "why": "Tuition and room waived, travel and meal fellowship."
+ },
+ {
+  "name": "UTRIP",
+  "host": "University of Tokyo, Graduate School of Science",
+  "country": "Japan",
+  "url": "https://www.s.u-tokyo.ac.jp/en/utrip/",
+  "from": "Second year or later",
+  "opens": "November to December",
+  "why": "Funded six-week research."
+ },
+ {
+  "name": "Undergraduate summer research experience, Warwick Statistics",
+  "host": "University of Warwick",
+  "country": "United Kingdom",
+  "url": "https://warwick.ac.uk/fac/sci/statistics/research/summer_research_experience/",
+  "from": "third year or later in a quantitative subject",
+  "opens": "around January to February",
+  "why": "Paid stipend and housing help for statistics research."
+ },
+ {
+  "name": "University of Alberta Research Experience (UARE)",
+  "host": "University of Alberta",
+  "country": "Canada",
+  "url": "https://www.ualberta.ca/en/admissions-programs/visiting-student-and-internship-programs/research-internships/ualberta-research-experience/index.html",
+  "from": "third or final year, partner universities only",
+  "opens": "November to December",
+  "why": "CAD 6,000 for a 12-week internship."
+ },
+ {
+  "name": "VCIC Global Finals",
+  "host": "UNC Kenan-Flagler",
+  "country": "United States",
+  "url": "https://www.vcic.org/",
+  "from": "Needs a school team that wins a qualifying round",
+  "opens": "Autumn",
+  "why": "Venture capital contest; possible only if your institute enters.",
+  "bar": true
+ },
+ {
+  "name": "Vienna BioCenter Summer School",
+  "host": "Vienna BioCenter",
+  "country": "Austria",
+  "url": "https://training.vbc.ac.at/summer-school/",
+  "from": "At least 2 years of university study",
+  "opens": "November to January",
+  "why": "Fully paid 9-week research, includes computational biology. Deadline around 11 January."
+ },
+ {
+  "name": "Westlake international undergraduate summer camp",
+  "host": "Westlake University",
+  "country": "China",
+  "url": "https://en.westlake.edu.cn/admissions/summer_sessions/international_undergraduate_summer_camp/",
+  "from": "Junior or senior year (reported)",
+  "opens": "Spring",
+  "why": "Free, life sciences."
+ },
+ {
+  "name": "Yenching Global Symposium",
+  "host": "Peking University",
+  "country": "China",
+  "url": "https://www.yenchingglobalsymposium.com/faq",
+  "from": "Final year of bachelor's",
+  "opens": "December (closes early January)",
+  "why": "Fully paid trip to China (flights, stay, food), but only final-year students or graduates."
+ }
+]

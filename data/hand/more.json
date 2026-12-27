@@ -1,0 +1,63 @@
+{
+ "https://www.hyfitgames.com/find-your-race/mumbai-mar-2027": {
+  "line": "Six strength stations with a 200 m run before each, indoors and air-conditioned",
+  "solo": true,
+  "outsiders": "Yes, anyone aged 8 to 84. You can enter alone.",
+  "details": {
+   "about": "A hybrid fitness race in the style of Hyrox, but shorter. You memorise a pattern at the start, do six stations with a 200 m run before each one, and repeat the pattern at the end. The Open category is meant for ordinary gym-goers and first-timers; Pro uses heavier weights.",
+   "programme": [
+    {
+     "time": "Start",
+     "what": "Memorise a pattern"
+    },
+    {
+     "time": "Station 1",
+     "what": "30 dumbbell step-ups, 10 kg in each hand"
+    },
+    {
+     "time": "Station 2",
+     "what": "Farmer's carry, 200 m, 16 kg in each hand"
+    },
+    {
+     "time": "Station 3",
+     "what": "Bear crawl, 20 m"
+    },
+    {
+     "time": "Station 4",
+     "what": "30 burpees"
+    },
+    {
+     "time": "Station 5",
+     "what": "Front carry, 20 m with 30 kg, then 30 squats"
+    },
+    {
+     "time": "Station 6",
+     "what": "30 tyre flips, 50 kg"
+    },
+    {
+     "time": "Finish",
+     "what": "Repeat the pattern from the start"
+    }
+   ],
+   "gets": [
+    "Race entry and a finisher medal"
+   ],
+   "know": [
+    "The weights above are for the Open men's category. Other categories have their own.",
+    "Open solo is ₹1,799, Pro solo ₹2,159 and doubles ₹2,999 a pair, as listed by Races India on 24 December.",
+    "The hall isn't announced yet. The page says an indoor, air-conditioned arena."
+   ],
+   "refund": "No refund and no change of name, unless you add their paid Shield when you book. It works until 7 days before the race.",
+   "links": [
+    {
+     "label": "Race format and weights",
+     "url": "https://www.hyfitgames.com/race-format"
+    },
+    {
+     "label": "Questions and answers",
+     "url": "https://www.hyfitgames.com/faq"
+    }
+   ]
+  }
+ }
+}

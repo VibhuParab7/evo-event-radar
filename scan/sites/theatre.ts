@@ -1,0 +1,29 @@
+// India Theatre Guide lists the city's plays, with the story, the writer, the director, the cast and every show.
+// Its schedule is filled in by a browser. Each play has a plain page of its own.
+import type { Event } from "../../src/lib/types.ts"; import { AHEAD, dayKey, daysTo } from "../../src/lib/time.ts"; import type { Site } from "../site.ts"; import { build } from "../build.ts"; import { clock, findDates, toIso } from "../dates.ts"; import { get } from "../net.ts"; import { render } from "../render.ts"; import { cheerio, clean, lines } from "../text.ts";
+const HOME = "https://indiatheatreguide.com", TONGUES = ["hindi", "english", "marathi", "gujarati", "other"], PLAY = /\/dramas\/(hindi|english|marathi|gujarati|[a-z]+)\/[a-z0-9-]+-play-(?:preview|review)[a-z0-9-]*\.asp/i;
+export type Show = { start: string; hall: string; city: string };
+export type Play = { title: string; tongue: string; writer?: string; director?: string; cast: string[]; story: string; shows: Show[] };
+const names = (s?: string) => (s ?? "").split(/\s*(?:,|&|\band\b|;)\s*/i).map(clean).filter((n) => n.length > 2 && n.length < 40 && !/^(?:others?|many more|more|etc|team|group|and)\b/i.test(n));
+export function playOf(html: string, url: string, now: Date): Play | null {
+  const $ = cheerio.load(html), L = lines(html), at = L.findIndex((l) => /Play Schedule\(s\)/i.test(l)); if (at < 0) return null; let title = clean(L[at].replace(/^#+\s*/, "").replace(/\s*Play Schedule\(s\).*$/i, "")); if (!title) return null;
+  const fact = (k: string) => { const l = L.slice(0, at).find((x) => new RegExp(`^${k}\\s*:`, "i").test(x)); return l ? clean(l.replace(/^[^:]+:\s*/, "")) : undefined; }, director = fact("Director"), writer = fact("Writer"), s = L.findLastIndex((l, i) => i < at && (/\bStory\s*:\s*$/i.test(l) || /^(?:writer|director|producer|cast|music|language|duration|lights?|sets?|costumes?|choreograph\w*|presents?)\s*:/i.test(l))), story = s >= 0 ? L.slice(s + 1, at).filter((l) => l.length > 20 && !/^(?:host-a-performance|by mtg)/i.test(l)).join("\n") : "";
+  // "KABIRA KHADA BAZAAR MEIN BY RAJESH A BABBAR": the director's name is on its own line already.
+  if (director) title = clean(title.replace(new RegExp(`\\s+by\\s+${director.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*$`, "i"), "")) || title;
+  /* the site shouts every name */ if (title === title.toUpperCase()) title = title.toLowerCase().replace(/(^|[\s(:+-])([a-z])/g, (_, a, b) => a + b.toUpperCase());
+  const shows: Show[] = []; for (const t of $("table.t-border").toArray()) { const when = clean($(t).find(".general_schedule_tbl").first().text()), box = $(t).find(".showtimetitle_actual_case").first(), hall = clean(box.find("a").first().text()), city = clean(box.text().slice(box.text().indexOf(hall) + hall.length)).replace(/^[\s,]+/, ""), time = clock(when)[0]?.t, day = findDates(when.replace(/^[^,]*,\s*\w{3},\s*/, ""), now)[0]?.start; if (day && hall) shows.push({ start: time ? toIso(day, time) : day, hall, city }); }
+  return { title, tongue: url.match(PLAY)?.[1]?.toLowerCase() ?? "", writer, director, cast: names(fact("Cast")), story, shows };
+}
+export function toEvents(p: Play, url: string, now: Date): Event[] {
+  const spoken = /^(?:hindi|english|marathi|gujarati|urdu|bengali|kannada|malayalam|tamil|telugu)$/.test(p.tongue) ? p.tongue[0].toUpperCase() + p.tongue.slice(1) : "", who = [...names(p.director).slice(0, 2).map((name) => ({ name, role: "Director" })), ...names(p.writer).slice(0, 2).map((name) => ({ name, role: "Writer" })), ...p.cast.slice(0, 14).map((name) => ({ name, role: undefined as string | undefined }))].filter((x, i, all) => all.findIndex((y) => y.name === x.name) === i).map((x) => (x.role ? x : { name: x.name })), out: Event[] = [];
+  for (const s of p.shows) { if (+new Date(s.start.length > 10 ? s.start : `${s.start}T23:59:00+05:30`) < +now || daysTo(`${s.start.slice(0, 10)}T12:00:00+05:30`, now) > AHEAD) continue;
+    const e = build({ title: p.title, start: s.start.length > 10 ? s.start : `${s.start}T00:00:00+05:30`, timeUnknown: s.start.length === 10, url, source: { name: "India Theatre Guide", kind: "listing" }, venue: s.hall, address: `${s.hall}, ${s.city}`, city: s.city, text: p.story, organiser: undefined, price: { min: null }, hint: "culture", action: "See the play", confidence: .82, dateStatus: "Reported", people: who.length ? who : undefined, line: p.story ? undefined : `${spoken ? `A ${spoken} play` : "A play"} at ${s.hall}`, know: spoken ? [`In ${spoken}`] : [] } as Parameters<typeof build>[0], now); if (e) out.push(e); }
+  return out;
+}
+export const theatre: Site = { id: "theatreguide", async read({ now, mem, until, log }) {
+  const urls = new Set<string>(((mem.kept["leads:theatre"] as { v?: string[] } | undefined)?.v ?? []).map((u) => u.replace(/^https?:\/\/(?:www\.)?/, "https://")).filter((u) => PLAY.test(u))); let seen = 0, why: string | undefined;
+  for (const t of TONGUES) { const p = await render(`${HOME}/dramas/schedule/language/${t}`, { settle: 3500 }); if (!p.ok) { why ??= p.why; continue; } seen++; for (const a of cheerio.load(p.body)("a[href]").toArray()) { const u = new URL(a.attribs.href, HOME).href; if (PLAY.test(u) && u.includes(`/${t === "other" ? "" : t}`)) urls.add(u); } }
+  if (!urls.size) return { events: [], blocked: why ?? "its schedule was empty" }; const events: Event[] = []; let read = 0, left = 0;
+  for (const u of urls) { if (Date.now() > until || read >= 60) { left++; continue; } const p = await get(u, { gap: 700 }); read++; const play = p.ok ? playOf(p.body, u, now) : null; if (play) events.push(...toEvents(play, u, now)); }
+  log(`theatre guide: ${urls.size} plays, ${events.length} shows ahead`); return { events, note: `${urls.size} plays, ${events.length} shows ahead`, part: left > 0 || seen < TONGUES.length };
+} };

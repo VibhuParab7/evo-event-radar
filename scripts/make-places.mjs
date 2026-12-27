@@ -1,0 +1,14 @@
+// Run by hand, about twice a year: node scripts/make-places.mjs
+// Downloads the names and positions of Mumbai's venues from OpenStreetMap once (© OpenStreetMap contributors, ODbL) and saves a small list,
+// so EVO can put events on the map without asking any service at night.
+import { writeFileSync } from "node:fs";
+const BOX = "18.86,72.76,19.36,73.16", KIND = [
+  ["amenity", "theatre|arts_centre|college|university|community_centre|conference_centre|events_venue|exhibition_centre|nightclub|bar|pub|cafe|library|planetarium|social_centre|cinema|marketplace"],
+  ["leisure", "stadium|sports_centre|park|sports_hall|bowling_alley|fitness_centre|marina|garden|beach_resort|ice_rink|track|dance|escape_game|adult_gaming_centre"], ["tourism", "museum|gallery|hotel|attraction|theme_park|artwork"], ["shop", "mall"], ["railway", "station"], ["natural", "beach"], ["club", ".*"], ["office", "coworking"], ["historic", "fort|monument|memorial"], ["man_made", "pier"],
+];
+const ask = (part) => `[out:json][timeout:60];(${part.map(([k, v]) => (v === ".*" ? `nwr["${k}"]["name"](${BOX});` : `nwr["${k}"~"^(${v})$"]["name"](${BOX});`)).join("")});out center tags;`;
+const hosts = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"]; const elements = [];
+for (const part of [KIND.slice(0, 1), KIND.slice(1, 3), KIND.slice(3)]) { const q = ask(part); let j = null; for (const h of hosts) { try { const r = await fetch(h, { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded", accept: "application/json", "user-agent": "personal-event-reader/0.1" }, body: `data=${encodeURIComponent(q)}`, signal: AbortSignal.timeout(65000) }); console.log(new URL(h).host, r.status); if (r.ok) { j = await r.json(); break; } } catch (e) { console.log(new URL(h).host, e.message); } }
+  if (!j) { console.error("No answer. Try again later; the old list still works."); process.exit(1); } elements.push(...j.elements); await new Promise((r) => setTimeout(r, 2500)); }
+const seen = new Map(); for (const e of elements) { const t = e.tags, lat = e.lat ?? e.center?.lat, lon = e.lon ?? e.center?.lon; if (!lat) continue; const kind = KIND.map(([k]) => (t[k] ? `${k}=${t[k]}` : null)).find(Boolean) ?? ""; for (const n of new Set([t["name:en"] ?? t.name, t.alt_name, t.short_name].filter((x) => x && /[a-z]/i.test(x) && x.length > 3 && x.length < 70))) { const key = `${n.toLowerCase()}|${lat.toFixed(2)}|${lon.toFixed(2)}`; if (!seen.has(key)) seen.set(key, [n, Number(lat.toFixed(5)), Number(lon.toFixed(5)), kind.split("=")[1] ?? ""]); } }
+const rows = [...seen.values()].sort((a, b) => a[0].localeCompare(b[0])); writeFileSync(new URL("../data/places.json", import.meta.url), "[\n" + rows.map((r) => JSON.stringify(r)).join(",\n") + "\n]\n"); console.log(rows.length, "places saved");

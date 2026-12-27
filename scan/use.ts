@@ -1,0 +1,13 @@
+// Counts what the free plans have been used for this month, and which keys are in place. Only yes or no is kept, never a key.
+import { existsSync, readFileSync, writeFileSync } from "node:fs"; import type { Keys, Use } from "../src/lib/control.ts";
+const here = import.meta.url, file = (n: string) => new URL(`../data/${n}`, here), read = <T>(n: string, or: T): T => { try { return existsSync(file(n)) ? (JSON.parse(readFileSync(file(n), "utf8")) as T) : or; } catch { return or; } };
+type Env = Record<string, string | undefined>;
+export const keysIn = (e: Env): Keys => ({ instagram: !!(e.INSTAGRAM_TOKEN && e.INSTAGRAM_USER_ID), gemini: !!e.GEMINI_API_KEY, tavily: !!e.TAVILY_API_KEY, youtube: !!e.YOUTUBE_API_KEY, database: !!(e.NEXT_PUBLIC_SUPABASE_URL && e.SUPABASE_SECRET_KEY), site: !!e.SITE_URL, ...(e.INSTAGRAM_TOKEN && e.INSTAGRAM_TOKEN_EXPIRES ? { expires: e.INSTAGRAM_TOKEN_EXPIRES } : {}) });
+/** Every job in this private project this month. GitHub counts each one up to a whole minute, so this does too. */
+export async function githubMinutes(e: Env, now: Date, fetcher: typeof fetch = fetch): Promise<Use["github"] | undefined> {
+  if (!e.GITHUB_TOKEN || !e.GITHUB_REPOSITORY) return undefined; const month = now.toISOString().slice(0, 7); let used = 0;
+  try { for (let page = 1; page <= 10; page++) { const r = await fetcher(`https://api.github.com/repos/${e.GITHUB_REPOSITORY}/actions/runs?created=%3E%3D${month}-01&per_page=100&page=${page}`, { headers: { authorization: `Bearer ${e.GITHUB_TOKEN}`, accept: "application/vnd.github+json" }, signal: AbortSignal.timeout(20000) }); if (!r.ok) return undefined; const j = (await r.json()) as { workflow_runs?: { run_started_at: string; updated_at: string; status: string }[] }, l = j.workflow_runs ?? []; for (const x of l) { const end = x.status === "completed" ? +new Date(x.updated_at) : +now; used += Math.max(1, Math.ceil((end - +new Date(x.run_started_at)) / 6e4)); } if (l.length < 100) break; } } catch { return undefined; }
+  return { month, used, limit: 2000 };
+}
+/** This Mac and GitHub may hold different keys, so a key counts as in place once either of them has used it. */
+export async function saveUse(e: Env, now: Date) { const old = read<Use>("use.json", {}), g = await githubMinutes(e, now); writeFileSync(file("use.json"), JSON.stringify({ ...old, ...(g ? { github: g } : {}) }, null, 1) + "\n"); const k = keysIn(e), was = read<Keys>("keys.json", {}); writeFileSync(file("keys.json"), JSON.stringify(e.GITHUB_ACTIONS ? k : { ...was, ...Object.fromEntries(Object.entries(k).filter(([, v]) => v)) }, null, 1) + "\n"); }

@@ -1,0 +1,20 @@
+// BNHS (Bombay Natural History Society) sets its walks and bird counts a year ahead. Its own website says "Coming soon" on every page since it was rebuilt in
+// 2026, so EVO reads the same programme from India Wildlife News, a guide that prints it as one table. The column with people's private phone numbers is never read.
+import type { Event } from "../../src/lib/types.ts"; import { daysTo, noon } from "../../src/lib/time.ts"; import type { Site } from "../site.ts"; import { build } from "../build.ts"; import { findDates, toIso } from "../dates.ts"; import { get } from "../net.ts"; import { cheerio, clean } from "../text.ts";
+const PAGE = "https://indiawildlifenews.com/wildlife-events/";
+/** The programme uses short names for its places. Rows outside Mumbai are trips of several days and stay out. */
+const PLACES: [RegExp, string, string][] = [[/\bSGNP\b/, "Sanjay Gandhi National Park", "Borivali East, Mumbai"], [/\bBPS\b/, "Bhandup Pumping Station", "Bhandup East, Mumbai"], [/sion fort/i, "Sion Fort", "Sion East, Mumbai"], [/malabar hill/i, "Malabar Hill", "Malabar Hill, Mumbai"], [/\bCEC\b/, "Conservation Education Centre", "Film City, Goregaon East, Mumbai"]];
+const WHAT = (t: string) => /bird count/i.test(t) ? "Count the park's birds with BNHS naturalists. Volunteers sign up first." : /workshop/i.test(t) && /trail|walk/i.test(t) ? "A guided nature walk, then a hands-on workshop, with BNHS." : /workshop/i.test(t) ? "A hands-on nature workshop with BNHS." : /tree/i.test(t) ? "Get to know the trees on a guided walk with BNHS." : /bird/i.test(t) ? "A guided bird walk with BNHS." : "A guided nature walk with BNHS.";
+const ABOUT = (t: string) => /bird count/i.test(t) ? "BNHS counts the birds of Sanjay Gandhi National Park on set Sundays through the year, with volunteers." : /kokedama/i.test(t) ? "Kokedama is the Japanese craft of growing a plant in a ball of moss. This one comes after a walk at Salim Ali Point." : /holi/i.test(t) ? "Make your own Holi colours from natural things." : undefined;
+export function programme(html: string, now: Date): Event[] {
+  const $ = cheerio.load(html), out: Event[] = [];
+  for (const r of $("tr").toArray()) {
+    const c = $(r).children("td").toArray().map((x) => clean($(x).text())); if (c.length !== 5 || !/^(free|paid)/i.test(c[4])) continue; const [when, name, town, , fee] = c;      // date, event, place, contact (skipped), fee
+    if (!/mumbai/i.test(town) || /members|schools|camp\b/i.test(name)) continue; const d = findDates(when, now)[0]; if (!d?.yearGiven || daysTo(noon(d.end ?? d.start), now) < 0) continue;
+    const at = PLACES.find(([re]) => re.test(`${name} ${town}`)), title = clean(name.replace(/\bSGNP\b/, "Sanjay Gandhi National Park").replace(/\bBPS\b/, "Bhandup Pumping Station").replace(/\bCEC\b/, "the Conservation Education Centre").replace(/\s*[+&]\s*/g, " and ")), free = /^free/i.test(fee);
+    const e = build({ title, start: toIso(d.start), end: d.end ? toIso(d.end, "23:59") : null, timeUnknown: true, url: PAGE, source: { name: "India Wildlife News", kind: "listing" }, venue: at?.[1] ?? "", address: at?.[2] ?? "Mumbai", text: "", line: WHAT(name), organiser: { name: "BNHS (Bombay Natural History Society)", url: "https://www.bnhs.org/" }, price: { min: free ? 0 : null, note: free ? undefined : "There's a fee, but the programme doesn't say how much" }, hint: "outdoors", confidence: .78, dateStatus: "Reported", solo: true, action: "See the programme", know: ["BNHS sets its dates a year ahead, so check with BNHS before you go", "BNHS takes bookings by email at programmes@bnhs.org"], details: { about: ABOUT(name), links: [{ label: "The BNHS website", url: "https://www.bnhs.org/" }] } }, now);
+    if (e) { e.section = "outdoors"; out.push(e); }
+  }
+  return out;
+}
+export const bnhs: Site = { id: "bnhs-programme", async read({ now }) { const p = await get(PAGE), events = p.ok ? programme(p.body, now) : []; return { events, note: events.length ? `${events.length} Mumbai walks and bird counts` : undefined, blocked: p.ok ? undefined : p.why }; } };

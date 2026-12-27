@@ -1,0 +1,1955 @@
+[
+ {
+  "id": "stock-and-roll",
+  "name": "Stock & Roll",
+  "inst": "iimk",
+  "fest": "Kaivalya 2027",
+  "kind": "Trading",
+  "line": "Shout bids on an old-school trading floor",
+  "url": "https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310",
+  "eligible": "yes",
+  "rule": "Open to undergraduate and postgraduate students from any recognised college or university across India.",
+  "matches": [
+   "stock markets",
+   "trading"
+  ],
+  "regClose": "2026-12-23T23:59:00+05:30",
+  "submit": null,
+  "final": {
+   "text": "Between 5 and 14 February 2027",
+   "start": "2027-02-05",
+   "exact": false
+  },
+  "team": {
+   "min": 2,
+   "max": 4,
+   "solo": false,
+   "cross": "Yes",
+   "note": "One line says 2 to 4 members, another says 1 to 4. Go as two to be safe."
+  },
+  "build": "Nothing to submit. You take a quiz, then trade by shouting bids and offers. Phones and laptops are banned on the floor.",
+  "steps": [
+   "Register your team on Unstop",
+   "Take the online quiz on 25 or 26 December",
+   "If you're picked, travel to the Kochi campus in February",
+   "Trade in the Pit. The best portfolios move on.",
+   "Play the Final Bell round"
+  ],
+  "rounds": [
+   {
+    "name": "The Screen",
+    "what": "Quiz on markets, derivatives and business news",
+    "when": "25 to 26 Dec",
+    "where": "Online"
+   },
+   {
+    "name": "The Pit",
+    "what": "Live trading by hand",
+    "when": "5 to 14 Feb",
+    "where": "Kochi campus"
+   },
+   {
+    "name": "Final Bell",
+    "what": "Last session, bigger shocks",
+    "when": "5 to 14 Feb",
+    "where": "Kochi campus"
+   }
+  ],
+  "draw": [
+   null,
+   null,
+   1
+  ],
+  "cost": "Free",
+  "prize": "₹50,000 pool, including vouchers",
+  "extras": "Travel and stay: Not stated",
+  "hard": {
+   "hours": "6 to 10 hours",
+   "skills": "Futures and options basics, market news, fast mental maths"
+  },
+  "ai": "The page has no AI rule. The trading rounds are phone-free.",
+  "plan": [
+   "Register now and message one friend who follows markets",
+   "Revise futures, options, margin and payoffs in one sitting",
+   "List the 20 biggest business stories of the last month and what each one moved",
+   "Take two timed market quizzes",
+   "Play a mock floor: one person reads news, the others quote a bid and an offer in five seconds"
+  ],
+  "ideas": [
+   "Always quote both sides, and earn the gap between them",
+   "Give one teammate a single job: tracking your net position on paper",
+   "Before each bell, write one line on what you'll do if prices jump"
+  ],
+  "unstop": "1837310"
+ },
+ {
+  "id": "masterplan",
+  "name": "Masterplan'27",
+  "inst": "iima",
+  "kind": "Startup pitch",
+  "line": "Three pages, then two minutes, then the jury",
+  "url": "https://unstop.com/competitions/masterplan27-business-plan-competition-iim-ahmedabad-1844885",
+  "eligible": "yes",
+  "rule": "Eligibility on the registration page: All. You don't need a registered company or a working product.",
+  "matches": [
+   "startups",
+   "building apps"
+  ],
+  "regClose": "2026-12-25T23:59:00+05:30",
+  "submit": {
+   "text": "Idea document, 25 December, 11:59 PM",
+   "iso": "2026-12-25T23:59:00+05:30"
+  },
+  "final": {
+   "text": "10 January 2027",
+   "start": "2027-01-10",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 3,
+   "solo": true,
+   "cross": "Not stated"
+  },
+  "build": "An idea document of up to 3 pages. If you're picked, a pitch video of up to 2 minutes, then a live pitch.",
+  "steps": [
+   "Register on Unstop",
+   "Upload your 3-page PDF by 25 December",
+   "Results come on 27 December",
+   "Send a 2-minute video by 31 December",
+   "The top 12 pitch live on 10 January"
+  ],
+  "rounds": [
+   {
+    "name": "Idea document",
+    "what": "Up to 3 pages, PDF",
+    "when": "By 25 Dec",
+    "where": "Online"
+   },
+   {
+    "name": "Pitch video",
+    "what": "Up to 2 minutes",
+    "when": "27 to 31 Dec",
+    "where": "Online"
+   },
+   {
+    "name": "Grand finale",
+    "what": "Live pitch to the jury",
+    "when": "10 Jan",
+    "where": "Ahmedabad or online"
+   }
+  ],
+  "draw": [
+   null,
+   12,
+   3
+  ],
+  "cost": "Free",
+  "prize": "₹50,000, ₹30,000 and ₹20,000",
+  "extras": "Finalists pitch to an investor who has committed ₹15 lakh for startups of his choice",
+  "hard": {
+   "hours": "12 to 18 hours",
+   "skills": "Talking to users, a simple revenue model, clear writing"
+  },
+  "ai": "AI is fine for formatting, proofreading and a first cut of the numbers. The idea and strategy must be your own.",
+  "plan": [
+   "Pick one problem you've seen yourself and talk to five people who have it",
+   "Write down what they do today and where it fails",
+   "Make a one-sheet model: price, cost, first 100 customers",
+   "Draft the three pages in the order the organisers suggest",
+   "Ask a friend to explain it back to you, fix what confused them, then upload"
+  ],
+  "ideas": [
+   "Show first-time options traders their worst-case loss before they place the trade",
+   "Late-night ride pools for Mumbai students, checked by college ID",
+   "Predict how much a hostel mess will waste tomorrow, and sell it to caterers"
+  ],
+  "unstop": "1844885"
+ },
+ {
+  "id": "prompted",
+  "name": "PromptEd 2026",
+  "inst": "iimb",
+  "kind": "AI build",
+  "line": "Build a teaching tool with generative AI",
+  "url": "https://unstop.com/competitions/prompted-2026-iim-bangalore-1805783",
+  "eligible": "check",
+  "rule": "Student Track: students in business, management or related disciplines.",
+  "ruleNote": "You study at an IIM, but it isn't clear that your BS counts as a related discipline. Ask before you build.",
+  "matches": [
+   "AI",
+   "building apps",
+   "storytelling"
+  ],
+  "regClose": "2026-12-25T23:59:00+05:30",
+  "submit": {
+   "text": "Google Form with all files, 25 December",
+   "iso": "2026-12-25T23:59:00+05:30"
+  },
+  "final": {
+   "text": "27 January 2027",
+   "start": "2027-01-27",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 3,
+   "solo": true,
+   "cross": "No, same institution only"
+  },
+  "build": "A teaching tool, game or simulation made with generative AI. Add a 3-minute demo, a concept note, a teaching note and a log of your prompts.",
+  "steps": [
+   "Ask if your degree counts",
+   "Register on Unstop",
+   "Fill in the Google Form too. Entries without it aren't judged.",
+   "Finalists are named on 1 January",
+   "Show your tool at IIM Bangalore on 27 January"
+  ],
+  "rounds": [
+   {
+    "name": "Submission",
+    "what": "Tool, demo and three documents",
+    "when": "By 25 Dec",
+    "where": "Online"
+   },
+   {
+    "name": "Finale",
+    "what": "Show it live",
+    "when": "27 Jan",
+    "where": "Bangalore campus"
+   }
+  ],
+  "draw": [
+   null,
+   3
+  ],
+  "cost": "Free. Finalists pay for their own travel and stay.",
+  "prize": "₹20,000, ₹10,000 and ₹5,000 in the student track",
+  "extras": "Certificates for finalists",
+  "hard": {
+   "hours": "20 to 30 hours",
+   "skills": "A small web app, prompt design, clear writing"
+  },
+  "ai": "Using generative AI is the point. You must hand in a log of your key prompts.",
+  "plan": [
+   "Email the organiser about your degree first",
+   "Choose one idea that students always find hard",
+   "Build the smallest version that teaches it",
+   "Test it on three classmates and note what confused them",
+   "Write the notes while the feedback is fresh"
+  ],
+  "ideas": [
+   "A dice-betting game that makes the law of large numbers obvious",
+   "A live order book where a class plays buyers and sellers",
+   "A chart that lies, and students must find out how"
+  ],
+  "unstop": "1805783"
+ },
+ {
+  "id": "dataforge",
+  "name": "DataForge",
+  "inst": "iitr",
+  "fest": "E-Summit'27",
+  "kind": "Data and AI",
+  "line": "A quiz, a proposal, then 24 hours on campus",
+  "url": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
+  "eligible": "yes",
+  "rule": "Open to students from all colleges across India. Participants from any discipline can join.",
+  "matches": [
+   "data science",
+   "Python",
+   "AI"
+  ],
+  "regClose": "2026-12-26T23:59:00+05:30",
+  "submit": {
+   "text": "Proposal PDF, 3 January, 11:59 PM",
+   "iso": "2027-01-03T23:59:00+05:30"
+  },
+  "final": {
+   "text": "29 to 31 January 2027",
+   "start": "2027-01-29",
+   "exact": true
+  },
+  "team": {
+   "min": 2,
+   "max": 5,
+   "solo": false,
+   "cross": "Yes"
+  },
+  "build": "A PDF with your approach, data and pipeline. At the final you clean data, train models, and demo an API or dashboard.",
+  "steps": [
+   "Register a team of 2 to 5 on Unstop",
+   "The team leader takes the quiz, 25 to 27 December. One attempt.",
+   "Upload your proposal by 3 January",
+   "Shortlisted teams go to Roorkee on 29 January",
+   "Build for 24 hours, then demo"
+  ],
+  "rounds": [
+   {
+    "name": "Quiz",
+    "what": "30 questions, team leader only",
+    "when": "25 to 27 Dec",
+    "where": "Online"
+   },
+   {
+    "name": "Proposal",
+    "what": "PDF of your approach",
+    "when": "29 Dec to 3 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "24-hour final",
+    "what": "Build and demo",
+    "when": "29 to 31 Jan",
+    "where": "Roorkee campus"
+   }
+  ],
+  "draw": [
+   null,
+   null,
+   3
+  ],
+  "cost": "Free",
+  "prize": "₹80,000 shared by the top three",
+  "extras": "Internship interviews for winners, certificates for finalists. Travel and stay: Not stated",
+  "hard": {
+   "hours": "25 to 35 hours",
+   "skills": "pandas, scikit-learn, one clean chart, a simple API"
+  },
+  "ai": "AI tools are allowed only within the organisers' guidelines.",
+  "plan": [
+   "Find one teammate who likes modelling and one who likes building",
+   "Revise metrics, overfitting and joins for the quiz",
+   "Practise one full project on public data, from cleaning to chart",
+   "Prepare a small dashboard you can reuse",
+   "Write the proposal around one number you'll improve"
+  ],
+  "ideas": [
+   "Predict which Mumbai local will be packed, using public weather and holidays",
+   "Flag odd trades in public market data and explain why",
+   "Show uncertainty clearly in every forecast. Judges notice."
+  ],
+  "unstop": "1832285"
+ },
+ {
+  "id": "quantathon",
+  "name": "Quantathon",
+  "inst": "iitm",
+  "kind": "Maths and stats",
+  "line": "Thirty minutes of probability, regression and game theory",
+  "url": "https://unstop.com/competitions/quantathon-iit-madras-1755816",
+  "eligible": "yes",
+  "rule": "Open to undergraduate and postgraduate students from any recognized Indian institution.",
+  "matches": [
+   "statistics",
+   "probability",
+   "calculus"
+  ],
+  "regClose": "2026-12-27T00:00:00+05:30",
+  "submit": null,
+  "final": {
+   "text": "29 December 2026, 10 AM",
+   "start": "2026-12-29",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 1,
+   "solo": true,
+   "cross": "Not needed"
+  },
+  "build": "Nothing to submit. Two timed tests. Three marks for a right answer, minus one for a wrong one.",
+  "steps": [
+   "Register and pay ₹100 on Unstop",
+   "Round 1 on 27 December, 10 to 10:30 AM",
+   "Top scorers go on to Round 2",
+   "Round 2 on 29 December, 10 to 10:45 AM",
+   "Round 2 decides the winners"
+  ],
+  "rounds": [
+   {
+    "name": "Qualifier",
+    "what": "20 to 25 questions in 30 minutes",
+    "when": "27 Dec, 10 AM",
+    "where": "Online"
+   },
+   {
+    "name": "Final",
+    "what": "Longer problems with numbers",
+    "when": "29 Dec, 10 AM",
+    "where": "Online"
+   }
+  ],
+  "draw": [
+   null,
+   null,
+   3
+  ],
+  "cost": "₹100 entry fee",
+  "prize": "₹10,000, ₹6,000 and ₹4,000",
+  "extras": "Certificate for everyone who takes part",
+  "hard": {
+   "hours": "15 to 20 hours",
+   "skills": "Distributions, hypothesis tests, optimisation, Nash equilibrium"
+  },
+  "ai": "No outside help. Switching tabs disqualifies you.",
+  "plan": [
+   "Solve 20 probability questions with a timer",
+   "Revise regression and hypothesis tests from your class notes",
+   "Learn to find a Nash equilibrium in a 2 by 2 game",
+   "Practise optimisation with one constraint",
+   "Sit one full mock with minus marks, and learn when to skip"
+  ],
+  "ideas": [
+   "Skip anything that takes over 90 seconds, then come back",
+   "Make a one-page formula sheet the night before, to memorise"
+  ],
+  "unstop": "1755816"
+ },
+ {
+  "id": "pmx",
+  "name": "PMx 2027",
+  "inst": "iitg",
+  "fest": "Udgam'27",
+  "kind": "Product case",
+  "line": "Solve an AI product problem, then defend it in Guwahati",
+  "url": "https://unstop.com/competitions/pmx-product-case-study-competition-udgam27-iit-guwahati-1840049",
+  "eligible": "yes",
+  "rule": "Open to undergraduate, postgraduate, MBA, engineering, design, and non-tech product enthusiasts.",
+  "matches": [
+   "building apps",
+   "AI",
+   "storytelling"
+  ],
+  "regClose": "2026-12-28T00:00:00+05:30",
+  "submit": {
+   "text": "Product case, 27 December, midnight",
+   "iso": "2026-12-28T00:00:00+05:30"
+  },
+  "final": {
+   "text": "During Udgam, 22 to 24 January 2027",
+   "start": "2027-01-22",
+   "exact": true
+  },
+  "team": {
+   "min": 2,
+   "max": 4,
+   "solo": false,
+   "cross": "Yes",
+   "note": "The rules say 2 to 4. The form also accepts one person, so ask if you want to go solo."
+  },
+  "build": "A short test, then a product case. The top 15 teams get a new problem and present it on campus.",
+  "steps": [
+   "Register on Unstop",
+   "Take the short product test",
+   "Submit your product case by the same deadline",
+   "The top 15 teams get a new problem",
+   "Present at IIT Guwahati during Udgam"
+  ],
+  "rounds": [
+   {
+    "name": "Product test",
+    "what": "Short quiz, no prerequisites",
+    "when": "By 27 Dec",
+    "where": "Online"
+   },
+   {
+    "name": "Product case",
+    "what": "Solve one real product problem",
+    "when": "By 27 Dec",
+    "where": "Online"
+   },
+   {
+    "name": "Final",
+    "what": "New problem, live judges",
+    "when": "22 to 24 Jan",
+    "where": "Guwahati campus"
+   }
+  ],
+  "draw": [
+   null,
+   15,
+   3
+  ],
+  "cost": "Free",
+  "prize": "₹50,000, ₹30,000 and ₹20,000",
+  "extras": "Internship opportunities and certificates. Travel and stay: Not stated",
+  "hard": {
+   "hours": "12 to 18 hours",
+   "skills": "User research, choosing what to build first, simple wireframes"
+  },
+  "ai": "Not stated. Ask before you rely on AI.",
+  "plan": [
+   "Take the test early so it's out of the way",
+   "Interview three people who'd use the product",
+   "Write one sentence: who has what problem, and when",
+   "Sketch only the three screens that matter",
+   "End with one metric and how you'd know it worked"
+  ],
+  "ideas": [
+   "Lead with a user's exact words, not a market size",
+   "Show one thing you decided not to build, and why"
+  ],
+  "unstop": "1840049"
+ },
+ {
+  "id": "decode",
+  "name": "Decode'27",
+  "inst": "iimr",
+  "fest": "Infusion 2027",
+  "kind": "Analytics",
+  "line": "Fix a loss-making delivery company with 18 lakh rows of data",
+  "url": "https://unstop.com/competitions/decode27-the-analytics-case-challenge-infusion-2027-iim-rohtak-1874216",
+  "eligible": "yes",
+  "rule": "2–3 members from the same institute. Open to students across India.",
+  "matches": [
+   "data visualisation",
+   "Python",
+   "statistics"
+  ],
+  "regClose": "2027-01-02T00:00:00+05:30",
+  "submit": {
+   "text": "Insight deck, model and dashboard, 6 January",
+   "iso": "2027-01-06T23:59:00+05:30"
+  },
+  "final": {
+   "text": "18 January 2027, not final",
+   "start": "2027-01-18",
+   "exact": false
+  },
+  "team": {
+   "min": 2,
+   "max": 3,
+   "solo": false,
+   "cross": "No, same institute only"
+  },
+  "build": "A deck, a model in Python, R or Excel, and a dashboard. Three result files are marked against hidden data.",
+  "flags": [
+   "The page disagrees with itself. The form is open until 1 January, but the text says the quiz was on 14 December. Ask the organiser before you spend time on it."
+  ],
+  "steps": [
+   "Ask the organiser which dates are right",
+   "Register with classmates from IIM Mumbai",
+   "Take the 30-minute quiz",
+   "The top 40 teams get the data",
+   "The top 6 present live online"
+  ],
+  "rounds": [
+   {
+    "name": "Diagnose",
+    "what": "30 questions in 30 minutes",
+    "when": "Dates disagree",
+    "where": "Online"
+   },
+   {
+    "name": "Model",
+    "what": "Deck, model and dashboard",
+    "when": "By 6 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Decide",
+    "what": "12-minute talk, new data the night before",
+    "when": "18 Jan",
+    "where": "Online"
+   }
+  ],
+  "draw": [
+   40,
+   6,
+   1
+  ],
+  "cost": "Free",
+  "prize": "Not stated",
+  "extras": "Not stated",
+  "hard": {
+   "hours": "30 to 40 hours",
+   "skills": "pandas on large files, forecasting, dashboards"
+  },
+  "ai": "Not stated. Ask before you rely on AI.",
+  "plan": [
+   "Get the date question answered first",
+   "Practise loading a file with a million rows",
+   "Revise margin, stockouts and simple forecasting",
+   "Build a dashboard template now",
+   "Agree who does the deck, the model and the dashboard"
+  ],
+  "ideas": [
+   "Find the few stores that cause most of the loss, and show them on one map",
+   "Turn every chart into one sentence a manager could act on"
+  ],
+  "unstop": "1874216"
+ },
+ {
+  "id": "codathon",
+  "name": "Codathon",
+  "inst": "iitb",
+  "fest": "Forge & Ship",
+  "kind": "Coding",
+  "line": "Aptitude, then algorithms, then ship something alone",
+  "url": "https://unstop.com/hackathons/codathon-1-global-coding-contest-iit-bombay-1811016",
+  "eligible": "yes",
+  "rule": "Open to all college students across 1st year, 2nd year, pre-final year, and final year.",
+  "matches": [
+   "DSA",
+   "Python",
+   "building apps"
+  ],
+  "regClose": "2027-01-03T00:00:00+05:30",
+  "submit": {
+   "text": "Working prototype, 23 January, 11:01 AM",
+   "iso": "2027-01-23T11:01:00+05:30"
+  },
+  "final": {
+   "text": "Prototype round, 16 to 23 January 2027",
+   "start": "2027-01-16",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 1,
+   "solo": true,
+   "cross": "Not needed"
+  },
+  "build": "Two online tests, then a working prototype that you build and deploy alone.",
+  "steps": [
+   "Register on Unstop",
+   "Take the aptitude test before 10 January",
+   "Coding round, 10 to 16 January",
+   "Get the final problem on 16 January",
+   "Submit code and a live link by 23 January"
+  ],
+  "rounds": [
+   {
+    "name": "Aptitude",
+    "what": "Multiple choice",
+    "when": "Until 10 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Algorithms",
+    "what": "Coding problems",
+    "when": "10 to 16 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Build and ship",
+    "what": "A deployed prototype",
+    "when": "16 to 23 Jan",
+    "where": "Online"
+   }
+  ],
+  "draw": [
+   null,
+   null,
+   3
+  ],
+  "cost": "Free",
+  "prize": "₹15,000, ₹10,000 and ₹5,000",
+  "extras": "Ranks 4 to 20 are also listed, reward not stated",
+  "hard": {
+   "hours": "25 to 40 hours",
+   "skills": "Arrays, hashing, graphs, and one web framework"
+  },
+  "ai": "AI coding help depends on the event guidelines. Read them before the last round.",
+  "plan": [
+   "Do two easy and one medium DSA problem a day",
+   "Revise time complexity until it's automatic",
+   "Pick one framework and deploy a hello-world today",
+   "Rebuild a tiny app from scratch in one evening",
+   "Prepare a clean README you can reuse"
+  ],
+  "ideas": [
+   "A backtester that shows fees eating the profit",
+   "A timetable clash finder for college fests"
+  ],
+  "unstop": "1811016"
+ },
+ {
+  "id": "progen",
+  "name": "PROGEN 2027",
+  "inst": "iitm",
+  "kind": "Product case",
+  "line": "Exactly three slides. Not two, not four.",
+  "url": "https://unstop.com/competitions/progen-2027-pan-india-product-competition-iit-madras-iit-madras-1865247",
+  "eligible": "yes",
+  "rule": "Undergraduate students of every stream are listed as eligible on the registration page.",
+  "matches": [
+   "building apps",
+   "storytelling"
+  ],
+  "regClose": "2027-01-05T23:59:00+05:30",
+  "submit": {
+   "text": "Three slides, 19 January, 11:59 PM",
+   "iso": "2027-01-19T23:59:00+05:30"
+  },
+  "final": {
+   "text": "6 February 2027",
+   "start": "2027-02-06",
+   "exact": true
+  },
+  "team": {
+   "min": 2,
+   "max": 4,
+   "solo": false,
+   "cross": "Not stated"
+  },
+  "build": "Exactly 3 slides on a real product problem. Finalists grow it to at most 8 slides.",
+  "steps": [
+   "Register a team of 2 to 4 on Unstop",
+   "Take the 20-question test, 4 to 6 January",
+   "Shortlisted teams get a problem on 8 January",
+   "Submit exactly three slides by 19 January",
+   "Present at IIT Madras on 6 February"
+  ],
+  "rounds": [
+   {
+    "name": "Test",
+    "what": "20 questions on business and product",
+    "when": "4 to 6 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Three slides",
+    "what": "Your solution",
+    "when": "8 to 19 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Finale",
+    "what": "Up to 8 slides, live jury",
+    "when": "6 Feb",
+    "where": "Madras campus"
+   }
+  ],
+  "draw": [
+   null,
+   null,
+   5
+  ],
+  "cost": "Free",
+  "prize": "₹1.15 lakh for the top three, ₹35,000 for 4th and 5th",
+  "extras": "Stay is provided for finalists. Travel: Not stated",
+  "hard": {
+   "hours": "15 to 20 hours",
+   "skills": "Structured thinking, slide design, user interviews"
+  },
+  "ai": "Not stated. Ask before you rely on AI.",
+  "plan": [
+   "Study three strong product decks and copy their structure",
+   "Practise fitting one idea on one slide",
+   "Take a practice reasoning test",
+   "Agree who researches, who designs and who presents",
+   "Rehearse jury questions with a stranger"
+  ],
+  "ideas": [
+   "Slide 1 the person, slide 2 the fix, slide 3 the proof",
+   "Use one honest chart instead of five bullets"
+  ],
+  "unstop": "1865247"
+ },
+ {
+  "id": "build-break",
+  "name": "Build & Break",
+  "inst": "iitr",
+  "fest": "E-Summit'27",
+  "kind": "AI hackathon",
+  "line": "Build an AI assistant, then attack everyone else's",
+  "url": "https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770",
+  "eligible": "yes",
+  "rule": "Open to college students and builders across India (Undergraduate & Postgraduate across all disciplines).",
+  "matches": [
+   "AI",
+   "building apps",
+   "Python"
+  ],
+  "regClose": "2027-01-06T12:00:00+05:30",
+  "submit": {
+   "text": "One-page PDF, 6 January, 12 noon",
+   "iso": "2027-01-06T12:00:00+05:30"
+  },
+  "final": {
+   "text": "29 to 31 January 2027",
+   "start": "2027-01-29",
+   "exact": true
+  },
+  "flags": [
+   "The form closes at 12 noon on 6 January, but the text says 11:59 PM. Go by noon."
+  ],
+  "team": {
+   "min": 2,
+   "max": 4,
+   "solo": false,
+   "cross": "Yes"
+  },
+  "build": "A one-page PDF about the AI assistant you'd build. On campus you build it, defend it and try to break the others.",
+  "steps": [
+   "Register a team of 2 to 4 on Unstop",
+   "Upload the one-page idea before noon on 6 January",
+   "The top 40 teams are named by 10 January",
+   "Practise in the free warm-up labs",
+   "Build, break and pitch in Roorkee"
+  ],
+  "rounds": [
+   {
+    "name": "One-page idea",
+    "what": "Useful, clear, buildable in a day",
+    "when": "By 6 Jan, noon",
+    "where": "Online"
+   },
+   {
+    "name": "Build",
+    "what": "Ship by 8 PM",
+    "when": "29 Jan",
+    "where": "Roorkee campus"
+   },
+   {
+    "name": "Break",
+    "what": "Attack and defend",
+    "when": "30 Jan",
+    "where": "Roorkee campus"
+   },
+   {
+    "name": "Final",
+    "what": "5-minute pitch",
+    "when": "31 Jan",
+    "where": "Roorkee campus"
+   }
+  ],
+  "draw": [
+   40,
+   40,
+   8,
+   3
+  ],
+  "cost": "Free",
+  "prize": "₹80,000 for the top three",
+  "extras": "Internship interviews for winners, security certificates for finalists. Travel and stay: Not stated",
+  "hard": {
+   "hours": "20 to 30 hours",
+   "skills": "Python, prompts, a simple web interface"
+  },
+  "ai": "It's an AI contest. You must use the model they provide.",
+  "plan": [
+   "Pick one small job an assistant could do for a real business",
+   "Write the one page: who, what, why it fits in a day",
+   "Read about prompt injection and try it on your own bot",
+   "Learn to add a filter and limit a tool's permissions",
+   "Rehearse a four-minute demo"
+  ],
+  "ideas": [
+   "A desk assistant that explains a broker's contract note",
+   "A hostel helpdesk that answers only from the rulebook",
+   "Give the bot fewer powers. It's the easiest defence."
+  ],
+  "unstop": "1866770"
+ },
+ {
+  "id": "byob",
+  "name": "BYOB 1.0",
+  "inst": "iimranchi",
+  "kind": "Business AI",
+  "line": "Take a business problem and build something that works",
+  "url": "https://unstop.com/competitions/byob-10-national-business-ai-case-competition-ctai-iim-ranchi-x-jigyaasa-ai-centre-for-teaching-with-artifi-1877450",
+  "eligible": "yes",
+  "rule": "UG and PG students from any college or university in India.",
+  "matches": [
+   "AI",
+   "building apps",
+   "storytelling"
+  ],
+  "regClose": "2027-01-08T23:59:00+05:30",
+  "submit": {
+   "text": "Deck, prototype and video, 24 January, 11:59 PM",
+   "iso": "2027-01-24T23:59:00+05:30"
+  },
+  "final": {
+   "text": "13 February 2027",
+   "start": "2027-02-13",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 2,
+   "solo": true,
+   "cross": "Yes"
+  },
+  "build": "Two slides, a working prototype, a demo of up to 3 minutes and your code if you have any. Then one public LinkedIn post.",
+  "steps": [
+   "Register alone or as a pair on Unstop",
+   "Take the quiz, 11 to 12 January",
+   "Pick one of two problems and build by 24 January",
+   "Post about it on LinkedIn, 25 to 26 January",
+   "The top 5 teams demo in Ranchi on 13 February"
+  ],
+  "rounds": [
+   {
+    "name": "Quiz",
+    "what": "Business sense and AI",
+    "when": "11 to 12 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Build",
+    "what": "Slides, prototype and video",
+    "when": "13 to 24 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Post",
+    "what": "Public LinkedIn post",
+    "when": "25 to 26 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Grand finale",
+    "what": "Live demo and pitch",
+    "when": "13 Feb",
+    "where": "Ranchi campus"
+   }
+  ],
+  "draw": [
+   null,
+   null,
+   5,
+   3
+  ],
+  "cost": "Free. For finalists, stay and meals are covered, and travel for one member.",
+  "prize": "₹1 lakh, ₹60,000 and ₹40,000",
+  "extras": "A job interview for every finalist",
+  "hard": {
+   "hours": "25 to 35 hours",
+   "skills": "A working prototype, a clear story, basic business sense"
+  },
+  "ai": "AI tools are welcome. Name the ones you used in your deck.",
+  "plan": [
+   "Choose a teammate who understands business if you'll do the building",
+   "Practise recording a clean 3-minute demo",
+   "Collect five small businesses you could ask for real problems",
+   "When problems drop, pick within a day",
+   "Keep every link public until 14 February"
+  ],
+  "ideas": [
+   "Build for one real shop, and show their before and after",
+   "Tell the LinkedIn post as a story about the person you helped"
+  ],
+  "unstop": "1877450"
+ },
+ {
+  "id": "kascade",
+  "name": "Kascade",
+  "inst": "iitkgp",
+  "fest": "Kshitij",
+  "kind": "Quiz",
+  "line": "Separate online quizzes in quant finance, code and maths",
+  "url": "https://unstop.com/quiz/kascade-kshitij-2026-27-iit-kharagpur-1827979",
+  "eligible": "yes",
+  "rule": "Eligibility on the registration page: All.",
+  "matches": [
+   "quant finance",
+   "maths",
+   "coding"
+  ],
+  "regClose": "2027-01-10T15:49:00+05:30",
+  "submit": null,
+  "final": {
+   "text": "Quizzes stay open until 12 or 13 January 2027",
+   "start": "2027-01-13",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 1,
+   "solo": true,
+   "cross": "Not needed"
+  },
+  "build": "Nothing to submit. You sit online quizzes that are watched by software.",
+  "steps": [
+   "Register on Unstop",
+   "Choose a quiet hour and a laptop with a stable connection",
+   "Sit the quant finance quiz",
+   "Then try source code and maths",
+   "Results: Not stated"
+  ],
+  "rounds": [
+   {
+    "name": "Quant finance",
+    "what": "Online quiz",
+    "when": "Until 12 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Source code",
+    "what": "Online quiz",
+    "when": "Until 12 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Mathematics",
+    "what": "Online quiz",
+    "when": "Until 13 Jan",
+    "where": "Online"
+   }
+  ],
+  "draw": [
+   null,
+   null,
+   null
+  ],
+  "cost": "Free",
+  "prize": "Not stated",
+  "extras": "Not stated",
+  "hard": {
+   "hours": "4 to 8 hours",
+   "skills": "Options pricing basics, code reading, quick maths"
+  },
+  "ai": "No outside help. Switching windows disqualifies you.",
+  "plan": [
+   "Revise expected value, variance and option payoffs",
+   "Read ten short code snippets and predict the output",
+   "Do 15 quick maths problems",
+   "Check full-screen mode works on your laptop",
+   "Sit the quant quiz while you're fresh"
+  ],
+  "ideas": [
+   "Start with quant finance. It's the closest to your course.",
+   "Treat it as a free warm-up for Quant Quiz in February"
+  ],
+  "unstop": "1827979"
+ },
+ {
+  "id": "tradecraft",
+  "name": "Tradecraft",
+  "inst": "iitbhu",
+  "fest": "E-Summit'27",
+  "kind": "Trading",
+  "line": "A week of virtual trading, then explain every trade",
+  "url": "https://unstop.com/competitions/tradecraft-e-summit27-iit-bhu-varanasi-iit-bhu-1798852",
+  "eligible": "yes",
+  "rule": "Open to all including undergraduate or postgraduate students, professionals, entrepreneurs and others interested.",
+  "matches": [
+   "trading",
+   "stock markets",
+   "storytelling"
+  ],
+  "regClose": "2027-01-11T23:59:00+05:30",
+  "submit": {
+   "text": "Seven slides for the final round",
+   "iso": null
+  },
+  "final": {
+   "text": "5 to 7 March 2027",
+   "start": "2027-03-05",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 4,
+   "solo": true,
+   "cross": "Yes"
+  },
+  "build": "First a quiz. Then trade virtual money for a week. The last 15 teams present 7 slides on their strategy and their mistakes.",
+  "steps": [
+   "Register on Unstop",
+   "Quiz window, 16 to 20 January",
+   "The top 50 teams trade virtual money, 29 January to 3 February",
+   "The top 15 build seven slides",
+   "Present for 5 minutes in March"
+  ],
+  "rounds": [
+   {
+    "name": "Quiz",
+    "what": "Trading and markets",
+    "when": "16 to 20 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Trading week",
+    "what": "Virtual money, same start for all",
+    "when": "29 Jan to 3 Feb",
+    "where": "Online"
+   },
+   {
+    "name": "Defence",
+    "what": "7 slides, 5 minutes, 3 minutes of questions",
+    "when": "5 to 7 Mar",
+    "where": "Varanasi campus"
+   }
+  ],
+  "draw": [
+   50,
+   15,
+   1
+  ],
+  "cost": "Free",
+  "prize": "Not stated",
+  "extras": "Not stated",
+  "hard": {
+   "hours": "15 to 25 hours",
+   "skills": "Position sizing, a trading journal, clear slides"
+  },
+  "ai": "Not stated. Your slides must match your real trade history.",
+  "plan": [
+   "Write three rules you'll follow before the week starts",
+   "Decide the most you'll lose on one trade",
+   "Keep a journal: reason, entry, exit, lesson",
+   "Practise on any free paper-trading tool",
+   "Draft slide 5, your worst trade, honestly"
+  ],
+  "ideas": [
+   "Ties are broken by smaller losses, so protect the account",
+   "Trade one simple rule you can explain in a sentence",
+   "Chart your equity curve with the news that moved it"
+  ],
+  "unstop": "1798852"
+ },
+ {
+  "id": "mlcodefest",
+  "name": "MLCodefest",
+  "inst": "iitj",
+  "fest": "Prometeo",
+  "kind": "Machine learning",
+  "line": "A machine learning build that ends on campus",
+  "url": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166",
+  "eligible": "yes",
+  "rule": "Eligibility on the registration page: All.",
+  "matches": [
+   "AI",
+   "Python",
+   "data science"
+  ],
+  "regClose": "2027-01-31T23:59:00+05:30",
+  "submit": {
+   "text": "ZIP with script and concept PDF, 6 February, noon",
+   "iso": "2027-02-06T12:00:00+05:30"
+  },
+  "final": {
+   "text": "26 February 2027",
+   "start": "2027-02-26",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 6,
+   "solo": true,
+   "cross": "Not stated"
+  },
+  "build": "First a ZIP with a script that runs and a PDF about your feature. Later the full project on GitHub with a README.",
+  "steps": [
+   "Register on Unstop",
+   "Submit the first ZIP, 1 to 6 February",
+   "Work on the full build",
+   "Send the GitHub project by 8 AM on 26 February",
+   "Finish on campus the same day"
+  ],
+  "rounds": [
+   {
+    "name": "Concept",
+    "what": "Script and PDF",
+    "when": "1 to 6 Feb",
+    "where": "Online"
+   },
+   {
+    "name": "Full project",
+    "what": "GitHub repository",
+    "when": "25 to 26 Feb",
+    "where": "Jodhpur campus"
+   },
+   {
+    "name": "Final files",
+    "what": "ZIP upload",
+    "when": "26 Feb",
+    "where": "Jodhpur campus"
+   }
+  ],
+  "draw": [
+   null,
+   null,
+   null
+  ],
+  "cost": "Free",
+  "prize": "Not stated",
+  "extras": "Not stated",
+  "hard": {
+   "hours": "30 to 40 hours",
+   "skills": "Training a model, clean code, a good README"
+  },
+  "ai": "Not stated. Ask before you rely on AI.",
+  "plan": [
+   "Finish one small ML project end to end this month",
+   "Learn to write a README someone else can follow",
+   "Set up a project template with requirements.txt",
+   "Pick teammates by the job they'll do",
+   "Read the problem twice before writing code"
+  ],
+  "ideas": [
+   "Get a simple model working first, then improve it",
+   "Record a one-minute demo in case the live one fails"
+  ],
+  "unstop": "1852166"
+ },
+ {
+  "id": "battle",
+  "name": "Battle of Traders",
+  "inst": "iitj",
+  "fest": "Prometeo",
+  "kind": "Trading",
+  "line": "Paper-trade India's top 200 stocks for a week",
+  "url": "https://unstop.com/competitions/battle-of-traders-indian-institute-of-technology-iit-jodhpur-1849992",
+  "eligible": "yes",
+  "rule": "Open to students from any recognized college/institute.",
+  "matches": [
+   "trading",
+   "stock markets"
+  ],
+  "regClose": "2027-02-14T23:59:00+05:30",
+  "submit": null,
+  "final": {
+   "text": "26 February 2027, tentative",
+   "start": "2027-02-26",
+   "exact": false
+  },
+  "team": {
+   "min": 1,
+   "max": 4,
+   "solo": true,
+   "cross": "Yes"
+  },
+  "build": "Nothing at first. You trade virtual money for a week. If you make the cut, you present your strategy on campus.",
+  "flags": [
+   "The organisers call these dates tentative. Don't book travel yet."
+  ],
+  "steps": [
+   "Register on Unstop",
+   "Paper-trade from 15 to 19 February",
+   "Every order costs 0.03%, so trade less",
+   "The highest profits go through",
+   "Present your strategy in Jodhpur"
+  ],
+  "rounds": [
+   {
+    "name": "Trading week",
+    "what": "Top 200 Indian stocks",
+    "when": "15 to 19 Feb, tentative",
+    "where": "Online"
+   },
+   {
+    "name": "Strategy talk",
+    "what": "Explain your trades",
+    "when": "26 Feb, tentative",
+    "where": "Jodhpur campus"
+   }
+  ],
+  "draw": [
+   null,
+   3
+  ],
+  "cost": "Free",
+  "prize": "Not stated",
+  "extras": "Three winners",
+  "hard": {
+   "hours": "10 to 15 hours",
+   "skills": "Basic charts, risk control, explaining a trade"
+  },
+  "ai": "Not stated.",
+  "plan": [
+   "Learn how 0.03% per order adds up over a week",
+   "Shortlist 15 stocks you'll actually follow",
+   "Write entry and exit rules before Monday",
+   "Test them on last month's prices",
+   "Save a screenshot of every trade for your talk"
+  ],
+  "ideas": [
+   "Fewer, larger, better-explained trades beat constant clicking",
+   "Compare yourself with simply holding the index"
+  ],
+  "unstop": "1849992"
+ },
+ {
+  "id": "quantalytics",
+  "name": "Quantalytics",
+  "inst": "iitj",
+  "fest": "Prometeo",
+  "kind": "Algo trading",
+  "line": "Write a strategy in Python and prove it works",
+  "url": "https://unstop.com/competitions/quantalytics-prometeo-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852804",
+  "eligible": "check",
+  "rule": "Team from any recognized engineering college/Institute is eligible to participate.",
+  "ruleNote": "It could mean engineering colleges only, or any institute. The form itself accepts commerce, arts and science students. Ask first.",
+  "matches": [
+   "algo trading",
+   "Python",
+   "statistics"
+  ],
+  "regClose": "2027-02-14T23:59:00+05:30",
+  "submit": {
+   "text": "Report and Python code, 21 February, 11:59 PM",
+   "iso": "2027-02-21T23:59:00+05:30"
+  },
+  "final": {
+   "text": "26 February 2027",
+   "start": "2027-02-26",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 3,
+   "solo": true,
+   "cross": "Yes"
+  },
+  "build": "A research report in PDF, and one Python file that reads a CSV and prints every result they ask for.",
+  "steps": [
+   "Ask if your institute counts",
+   "Register on Unstop",
+   "The problem comes by email",
+   "Submit your report and code, 15 to 21 February",
+   "Present your strategy on 26 February"
+  ],
+  "rounds": [
+   {
+    "name": "Report and code",
+    "what": "ZIP upload",
+    "when": "15 to 21 Feb",
+    "where": "Online"
+   },
+   {
+    "name": "Presentation",
+    "what": "Explain your strategy",
+    "when": "26 Feb",
+    "where": "Jodhpur campus"
+   }
+  ],
+  "draw": [
+   null,
+   null
+  ],
+  "cost": "Free",
+  "prize": "Not stated",
+  "extras": "Not stated",
+  "hard": {
+   "hours": "30 to 45 hours",
+   "skills": "pandas, backtesting, avoiding overfitting"
+  },
+  "ai": "Not stated. Ask before you rely on AI.",
+  "plan": [
+   "Send the eligibility question today",
+   "Write a backtest for a moving-average rule from scratch",
+   "Add fees and slippage, and watch the profit shrink",
+   "Learn to split data by time, never at random",
+   "Practise writing a two-page strategy report"
+  ],
+  "ideas": [
+   "Start with a clear claim you could prove wrong",
+   "Test on data the model has never seen, and show the bad months too"
+  ],
+  "unstop": "1852804"
+ },
+ {
+  "eligible": "yes",
+  "ruleNote": "The fest's page asks only for a valid college ID.",
+  "regClose": "2026-12-31T23:59:00+05:30",
+  "regDay": true,
+  "submit": null,
+  "cost": "No entry fee is shown on the page",
+  "extras": "Not stated",
+  "ai": "Original work only. Ask before you use an AI tool.",
+  "firstSeen": "2026-12-26T19:15:00+05:30",
+  "lastChecked": "2026-12-26T19:15:00+05:30",
+  "draw": [
+   null,
+   null
+  ],
+  "flags": [
+   "The page says the round details will be updated soon, so read it again before you book a train."
+  ],
+  "id": "ktj-source-code",
+  "name": "Source Code",
+  "inst": "iitkgp",
+  "fest": "Kshitij 2027",
+  "kind": "Coding",
+  "line": "Work out a program's hidden logic by testing what goes in and what comes out",
+  "url": "https://ktj.in/event/6b2456ba4c31ced3ce46d0b1",
+  "rule": "Valid institutional ID is mandatory.",
+  "matches": [
+   "algorithms",
+   "Python"
+  ],
+  "final": {
+   "text": "During Kshitij, 15 to 17 January 2027",
+   "start": "2027-01-15",
+   "exact": false
+  },
+  "team": {
+   "min": 1,
+   "max": 1,
+   "solo": true,
+   "cross": "You enter alone"
+  },
+  "build": "Code, judged by test cases.",
+  "steps": [
+   "Register on ktj.in by Thursday 31 December",
+   "A 15-minute multiple-choice round picks the best 50",
+   "A 90-minute final coding round"
+  ],
+  "rounds": [
+   {
+    "name": "First round",
+    "what": "15 minutes of multiple-choice questions",
+    "when": "Date not stated",
+    "where": "On campus"
+   },
+   {
+    "name": "Final",
+    "what": "90 minutes of coding for the best 50",
+    "when": "Between 15 and 17 Jan",
+    "where": "On campus"
+   }
+  ],
+  "prize": "₹60,000 in prizes",
+  "hard": {
+   "hours": "10 to 15 hours",
+   "skills": "Reading patterns fast, arrays, strings and simple maths in code"
+  },
+  "plan": [
+   "Register before 31 December",
+   "Practise ten 'guess the function' puzzles: try 0, 1, a negative number and a big number first",
+   "Solve easy problems against a clock",
+   "Read the round details when they come out",
+   "Compare the train fare with the prize before you book"
+  ],
+  "ideas": [
+   "Keep a list of small test inputs that reveal the rule quickly",
+   "Write down your guess in words before you code it"
+  ],
+  "sources": [
+   {
+    "name": "Kshitij, IIT Kharagpur",
+    "url": "https://ktj.in/event/6b2456ba4c31ced3ce46d0b1",
+    "kind": "official",
+    "checked": "2026-12-26T19:15:00+05:30"
+   }
+  ]
+ },
+ {
+  "eligible": "yes",
+  "ruleNote": "The fest's page asks only for a valid college ID.",
+  "regClose": "2026-12-31T23:59:00+05:30",
+  "regDay": true,
+  "submit": null,
+  "cost": "No entry fee is shown on the page",
+  "extras": "Not stated",
+  "ai": "Original work only. Ask before you use an AI tool.",
+  "firstSeen": "2026-12-26T19:15:00+05:30",
+  "lastChecked": "2026-12-26T19:15:00+05:30",
+  "draw": [
+   null,
+   null
+  ],
+  "flags": [
+   "The page says the round details will be updated soon, so read it again before you book a train."
+  ],
+  "id": "ktj-maths-olympiad",
+  "name": "Kshitij Maths Olympiad",
+  "inst": "iitkgp",
+  "fest": "Kshitij 2027",
+  "kind": "Maths and stats",
+  "line": "A solo maths contest over two days on campus",
+  "url": "https://ktj.in/event/6b26e45626aa7cfadeff7c06",
+  "rule": "Valid institutional ID is mandatory.",
+  "matches": [
+   "maths",
+   "statistics"
+  ],
+  "final": {
+   "text": "16 and 17 January 2027",
+   "start": "2027-01-17",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 1,
+   "solo": true,
+   "cross": "You enter alone"
+  },
+  "build": "Nothing to submit. You solve problems on paper.",
+  "steps": [
+   "Register on ktj.in by Thursday 31 December",
+   "The first round is on campus on 16 January",
+   "The best 40 go to the final on 17 January"
+  ],
+  "rounds": [
+   {
+    "name": "First round",
+    "what": "A written round for everyone",
+    "when": "16 Jan",
+    "where": "On campus"
+   },
+   {
+    "name": "Final",
+    "what": "For the best 40",
+    "when": "17 Jan",
+    "where": "On campus"
+   }
+  ],
+  "prize": "₹15,000 in prizes",
+  "hard": {
+   "hours": "10 to 20 hours",
+   "skills": "Number patterns, counting, probability, algebra"
+  },
+  "plan": [
+   "Register before 31 December",
+   "Solve one past olympiad paper a day for a week",
+   "Go back over counting and probability from Semester 1",
+   "Time yourself: three minutes a question",
+   "Compare the train fare with the prize before you book"
+  ],
+  "ideas": [
+   "Your probability class covers a good part of this",
+   "Skip a question after five minutes and return to it"
+  ],
+  "sources": [
+   {
+    "name": "Kshitij, IIT Kharagpur",
+    "url": "https://ktj.in/event/6b26e45626aa7cfadeff7c06",
+    "kind": "official",
+    "checked": "2026-12-26T19:15:00+05:30"
+   }
+  ]
+ },
+ {
+  "eligible": "yes",
+  "ruleNote": "The fest's page asks only for a valid college ID.",
+  "regClose": "2026-12-31T23:59:00+05:30",
+  "regDay": true,
+  "submit": null,
+  "cost": "No entry fee is shown on the page",
+  "extras": "Not stated",
+  "ai": "Original work only. Ask before you use an AI tool.",
+  "firstSeen": "2026-12-26T19:15:00+05:30",
+  "lastChecked": "2026-12-26T19:15:00+05:30",
+  "draw": [
+   null
+  ],
+  "flags": [
+   "The page says the round details will be updated soon, so read it again before you book a train."
+  ],
+  "id": "ktj-enigma",
+  "name": "Enigma: Biz and Tech Quiz",
+  "inst": "iitkgp",
+  "fest": "Kshitij 2027",
+  "kind": "Quiz",
+  "line": "A quiz on business, finance, startups and new technology",
+  "url": "https://ktj.in/event/6b26245e26aa7cfadeff7a0d",
+  "rule": "Valid institutional ID is mandatory. Teams from different colleges can take part.",
+  "matches": [
+   "business",
+   "startups",
+   "stock markets"
+  ],
+  "final": {
+   "text": "During Kshitij, 15 to 17 January 2027",
+   "start": "2027-01-15",
+   "exact": false
+  },
+  "team": {
+   "min": 1,
+   "max": 4,
+   "solo": true,
+   "cross": "Yes, teams from different colleges are allowed"
+  },
+  "build": "Nothing to submit. You answer questions in two rounds.",
+  "steps": [
+   "Register on ktj.in by Thursday 31 December",
+   "Play two rounds on campus"
+  ],
+  "rounds": [
+   {
+    "name": "Two rounds",
+    "what": "Questions on business, finance, startups and technology",
+    "when": "Between 15 and 17 Jan",
+    "where": "On campus"
+   }
+  ],
+  "prize": "₹40,000 in prizes",
+  "hard": {
+   "hours": "5 to 10 hours",
+   "skills": "Business news, company facts, quick recall"
+  },
+  "plan": [
+   "Register before 31 December",
+   "Read the last three months of business headlines",
+   "Make 50 question cards on founders, funding and market terms",
+   "Split topics with your team",
+   "Compare the train fare with the prize before you book"
+  ],
+  "ideas": [
+   "Pair a finance reader with a tech reader",
+   "Learn the companies listed in the last year"
+  ],
+  "sources": [
+   {
+    "name": "Kshitij, IIT Kharagpur",
+    "url": "https://ktj.in/event/6b26245e26aa7cfadeff7a0d",
+    "kind": "official",
+    "checked": "2026-12-26T19:15:00+05:30"
+   }
+  ]
+ },
+ {
+  "eligible": "yes",
+  "ruleNote": "The fest's page asks only for a valid college ID.",
+  "regClose": "2026-12-31T23:59:00+05:30",
+  "regDay": true,
+  "submit": null,
+  "cost": "No entry fee is shown on the page",
+  "extras": "Not stated",
+  "ai": "Original work only. Ask before you use an AI tool.",
+  "firstSeen": "2026-12-26T19:15:00+05:30",
+  "lastChecked": "2026-12-26T19:15:00+05:30",
+  "draw": [
+   null
+  ],
+  "flags": [
+   "The page says the round details will be updated soon, so read it again before you book a train."
+  ],
+  "id": "ktj-techtriad",
+  "name": "TechTriad Hackathon: ProcureAI Challenge",
+  "inst": "iitkgp",
+  "fest": "Kshitij 2027",
+  "kind": "AI hackathon",
+  "line": "Build a web app that turns factory needs into quotes and ranks the sellers",
+  "url": "https://ktj.in/event/6b2c51bd4c31ced3ce46e602",
+  "rule": "Valid institutional ID is mandatory. Teams from different colleges can take part.",
+  "matches": [
+   "AI",
+   "building apps",
+   "Python"
+  ],
+  "final": {
+   "text": "During Kshitij, 15 to 17 January 2027",
+   "start": "2027-01-15",
+   "exact": false
+  },
+  "team": {
+   "min": 1,
+   "max": 2,
+   "solo": true,
+   "cross": "Yes, teams from different colleges are allowed"
+  },
+  "build": "A working web platform that writes requests for quotes, reads the sellers' offers and ranks them with reasons.",
+  "steps": [
+   "Register on ktj.in by Thursday 31 December",
+   "Build for 36 hours",
+   "Show it to the judges"
+  ],
+  "rounds": [
+   {
+    "name": "Hackathon",
+    "what": "36 hours to build the platform",
+    "when": "Between 15 and 17 Jan",
+    "where": "On campus"
+   }
+  ],
+  "prize": "₹50,000 in prizes",
+  "hard": {
+   "hours": "36 hours, plus 10 to prepare",
+   "skills": "A simple web app, reading PDFs with AI, scoring and ranking"
+  },
+  "plan": [
+   "Register before 31 December",
+   "Find one teammate who can design the screens",
+   "Build a tiny page that reads a price list and sorts it",
+   "Decide how you'd explain a ranking in one sentence",
+   "Compare the train fare with the prize before you book"
+  ],
+  "ideas": [
+   "Show why a seller ranks first, not only that it does",
+   "Let the buyer change what matters most and watch the order move"
+  ],
+  "sources": [
+   {
+    "name": "Kshitij, IIT Kharagpur",
+    "url": "https://ktj.in/event/6b2c51bd4c31ced3ce46e602",
+    "kind": "official",
+    "checked": "2026-12-26T19:15:00+05:30"
+   }
+  ]
+ },
+ {
+  "eligible": "yes",
+  "ruleNote": "An idea is enough to apply",
+  "regClose": "2027-01-15T23:59:00+05:30",
+  "regDay": true,
+  "submit": null,
+  "cost": "No fee is shown on the page",
+  "extras": "Not stated",
+  "ai": "Original work only. Ask before you use an AI tool.",
+  "firstSeen": "2026-12-26T19:15:00+05:30",
+  "lastChecked": "2026-12-26T19:15:00+05:30",
+  "draw": [
+   null,
+   null
+  ],
+  "flags": [
+   "Only worth sending once you have an idea of your own. Ask about travel and stay before you accept."
+  ],
+  "id": "techkriti-tank",
+  "name": "Techkriti Tank",
+  "inst": "iitk",
+  "fest": "Techkriti'27",
+  "kind": "Startup pitch",
+  "line": "Pitch your startup live to investors at IIT Kanpur",
+  "url": "https://www.iitk.ac.in/techkriti-tank",
+  "rule": "For founders at the idea, prototype or early-revenue stage. Student teams from colleges across India are named.",
+  "matches": [
+   "startups",
+   "storytelling"
+  ],
+  "final": {
+   "text": "28 to 31 January 2027",
+   "start": "2027-01-28",
+   "exact": false
+  },
+  "team": {
+   "min": 1,
+   "max": 4,
+   "solo": true,
+   "cross": "Not stated"
+  },
+  "build": "A Google form about your startup, then a short live pitch.",
+  "steps": [
+   "Find the form through the poster on Techkriti's page or its Instagram",
+   "Send it by Friday 15 January",
+   "The organisers contact the teams they pick",
+   "Pitch for a few minutes and answer the investors"
+  ],
+  "rounds": [
+   {
+    "name": "Form",
+    "what": "Details about the startup",
+    "when": "By 15 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Live pitch",
+    "what": "A few minutes on stage, then questions",
+    "when": "Between 28 and 31 Jan",
+    "where": "On campus"
+   }
+  ],
+  "prize": "Not stated. Investors may offer funding",
+  "hard": {
+   "hours": "15 to 25 hours",
+   "skills": "A real problem, simple costs, speaking"
+  },
+  "plan": [
+   "Write the problem in one sentence",
+   "Talk to ten people who have it",
+   "Work out what one customer costs and pays",
+   "Make a ten-slide deck",
+   "Practise the pitch in three minutes"
+  ],
+  "ideas": [
+   "Something you'd use yourself in Powai: shared rides, study rooms, laundry",
+   "A small idea with ten paying users beats a big one with none"
+  ],
+  "sources": [
+   {
+    "name": "IIT Kanpur",
+    "url": "https://www.iitk.ac.in/techkriti-tank",
+    "kind": "official",
+    "checked": "2026-12-26T19:15:00+05:30"
+   }
+  ]
+ },
+ {
+  "eligible": "check",
+  "ruleNote": "Write and ask whether a first-year may send a paper",
+  "regClose": "2027-02-05T23:59:00+05:30",
+  "regDay": true,
+  "submit": {
+   "text": "Full paper, 5 February",
+   "at": "2027-02-05T23:59:00+05:30"
+  },
+  "cost": "Free, with no registration fee",
+  "extras": "Shared rooms from 18 to 20 March if there's space, and meals on both days",
+  "ai": "Original work only. Ask before you use an AI tool.",
+  "firstSeen": "2026-12-26T19:15:00+05:30",
+  "lastChecked": "2026-12-26T19:15:00+05:30",
+  "draw": [
+   null,
+   null
+  ],
+  "flags": [
+   "This is a serious research conference. Without a professor's help it's a long shot in the first year."
+  ],
+  "id": "icaef-2027",
+  "name": "ICAEF 2027: conference on economics and finance",
+  "inst": "bits",
+  "kind": "Finance",
+  "line": "Send a research paper and present it at BITS Pilani",
+  "url": "https://www.bits-pilani.ac.in/icaef2027/",
+  "rule": "Invites scholars, researchers, academicians, practitioners and doctoral researchers. Undergraduates aren't named.",
+  "matches": [
+   "data science",
+   "statistics",
+   "stock markets"
+  ],
+  "final": {
+   "text": "19 and 20 March 2027",
+   "start": "2027-03-19",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 4,
+   "solo": true,
+   "cross": "Yes, you can write with others"
+  },
+  "build": "A full research paper of up to 7,000 words.",
+  "steps": [
+   "Email the organisers and ask if first-years can send a paper",
+   "Send the full paper by Friday 5 February",
+   "They answer on 8 February",
+   "Present it at Pilani on 19 or 20 March"
+  ],
+  "rounds": [
+   {
+    "name": "Paper",
+    "what": "Up to 7,000 words",
+    "when": "By 5 Feb",
+    "where": "Online"
+   },
+   {
+    "name": "Conference",
+    "what": "Present your paper",
+    "when": "19 and 20 Mar",
+    "where": "On campus"
+   }
+  ],
+  "prize": "A best paper award in each of four tracks",
+  "hard": {
+   "hours": "60 hours or more",
+   "skills": "Reading research, a clean dataset, regression, careful writing"
+  },
+  "plan": [
+   "Email them first",
+   "Ask a professor to guide you or write with you",
+   "Pick one small question with public data",
+   "Get the result before you write a word",
+   "Send a draft to your professor a week early"
+  ],
+  "ideas": [
+   "Does a stock's news mood predict its next day? Test it honestly",
+   "Compare UPI use and cash across states with open data"
+  ],
+  "sources": [
+   {
+    "name": "BITS Pilani",
+    "url": "https://www.bits-pilani.ac.in/icaef2027/",
+    "kind": "official",
+    "checked": "2026-12-26T19:15:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "youthx-2027",
+  "name": "YouthX Global Campus Innovation Challenge 2027",
+  "inst": "nearby",
+  "by": "Unicorn Next, Mumbai",
+  "kind": "Startup pitch",
+  "line": "Pitch your own product idea, get mentors, and finish online or in London",
+  "url": "https://unicornnext.com/youthx/",
+  "eligible": "yes",
+  "rule": "Students aged 18 to 25 at any university, in teams of 1 to 5 from the same one.",
+  "matches": [
+   "startups",
+   "building apps",
+   "ai"
+  ],
+  "regClose": "2027-01-07T23:59:00+05:30",
+  "regDay": true,
+  "submit": {
+   "text": "Your problem, solution and plan, a pitch deck, a demo and a two-minute video"
+  },
+  "final": {
+   "text": "Friday 9 April 2027, online or in London",
+   "start": "2027-04-09",
+   "exact": true
+  },
+  "team": {
+   "min": 1,
+   "max": 5,
+   "solo": true,
+   "cross": "No",
+   "note": "Everyone must be from the same college."
+  },
+  "build": "A pitch deck, a working demo or mock-up, and a two-minute video of you explaining it.",
+  "steps": [
+   "Write the problem, your answer and how you'd reach customers",
+   "Make a short deck and a demo or mock-up",
+   "Record a two-minute video",
+   "Send the entry by 7 January"
+  ],
+  "rounds": [
+   {
+    "name": "Entry",
+    "what": "Deck, demo and video",
+    "when": "By 7 Jan",
+    "where": "Online"
+   },
+   {
+    "name": "Best 100",
+    "what": "Announced, then mentor sessions",
+    "when": "9 Jan to 19 Feb",
+    "where": "Online"
+   },
+   {
+    "name": "Pitch sprint",
+    "what": "Live pitches to the jury",
+    "when": "Date not given yet",
+    "where": "Online"
+   },
+   {
+    "name": "Finale",
+    "what": "The ten best teams pitch",
+    "when": "9 Apr",
+    "where": "Online or London"
+   }
+  ],
+  "draw": [
+   null,
+   100,
+   10,
+   1
+  ],
+  "cost": "Free",
+  "prize": "Not stated",
+  "extras": "One-to-one sessions with founders and industry mentors for the best 100 teams",
+  "hard": {
+   "hours": "15 to 25 hours",
+   "skills": "A clear idea, a simple demo, speaking on video"
+  },
+  "plan": [
+   "Pick one problem you know well",
+   "Show it to three people before you record"
+  ],
+  "ideas": [
+   "EVO itself: a radar that finds every event worth going to"
+  ],
+  "ai": "Not stated",
+  "flags": [
+   "It's run by a Mumbai company, not a university, and the page doesn't say it pays for the London trip. You can do the finale online."
+  ],
+  "sources": [
+   {
+    "name": "YouthX",
+    "url": "https://unicornnext.com/youthx/",
+    "kind": "official",
+    "checked": "2026-12-27T13:00:00+05:30"
+   }
+  ],
+  "firstSeen": "2026-12-27T13:00:00+05:30",
+  "lastChecked": "2026-12-27T13:00:00+05:30"
+ }
+]

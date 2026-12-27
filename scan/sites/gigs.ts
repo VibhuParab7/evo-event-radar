@@ -1,0 +1,34 @@
+// Two hand-kept guides that list big shows early, with a link to the real ticket page:
+// Rolling Stone India's gig calendar, and AltBollywood's posts about dated events in Mumbai.
+import type { Event } from "../../src/lib/types.ts"; import { daysTo, noon } from "../../src/lib/time.ts"; import type { Site } from "../site.ts"; import { build } from "../build.ts"; import { clock, findDates, isDeadline, toIso } from "../dates.ts"; import { get } from "../net.ts"; import { READER } from "../revisit.ts"; import { cheerio, clean, lines } from "../text.ts"; import { areaOf, venueOf } from "../places.ts"; import { sellerOf } from "./m2g.ts";
+const RS = "https://rollingstoneindia.com/gigscalendar/";
+/** "Lollapalooza India ft Limp Bizkit, Olivia Dean and more" is a name and a line-up. */
+export const split = (t: string) => { const [name, acts] = t.split(/\s+(?:ft\.?|feat\.?|featuring)\s+/i, 2), who = (acts ?? "").replace(/\s+and more$/i, "").split(/,\s*/).map((x) => x.trim()).filter(Boolean); return { name: name.replace(/\s+[–—-]\s+/g, ": ").trim(), who }; };
+export function gigs(html: string, now: Date): Event[] {
+  const $ = cheerio.load(html), out: Event[] = [];
+  $("tr.gigpress-row").each((_, tr) => {
+    const cell = (k: string) => clean($(tr).find(`.gigpress-${k}`).text()), city = cell("city"); if (!/mumbai|thane/i.test(city)) return; const d = findDates(cell("date"), now)[0]; if (!d) return;
+    const info = $(tr).next("tr.gigpress-info"), url = info.find("a").toArray().map((a) => $(a).attr("href") ?? "").find((u) => /^https?:/.test(u) && !/rollingstoneindia|google\.|facebook|twitter/.test(u)), { name, who } = split(cell("artist")), acts = who.length ? who : name.includes(",") ? name.split(/,\s*/) : [], solo = !who.length && acts.length > 1;
+    const e = build({ title: solo ? acts.slice(0, 2).join(" and ") : name, start: toIso(d.start), end: d.end ? toIso(d.end, "23:59") : null, timeUnknown: true, url: url ?? RS, source: { name: "Rolling Stone India", kind: "listing" }, venue: cell("venue"), address: city, text: "Live music.", line: acts.length > 1 ? `With ${acts.slice(solo ? 2 : 0, solo ? 6 : 4).join(", ") || acts.slice(0, 2).join(", ")}` : `Live at ${cell("venue")}`, hint: /bonobo|high note|antisocial|eight|social|fairmont|bar\b|club|lounge|tap/i.test(cell("venue")) ? "after-dark" : "culture", action: url ? `Tickets on ${sellerOf(url)}` : "See the listing", confidence: .76, dateStatus: "Reported", people: acts.slice(0, 14).map((n) => ({ name: n })), tags: ["concert"] }, now); if (e) out.push(e);
+  });
+  return out;
+}
+export const rolling: Site = { id: "rolling-stone", async read({ now }) { const p = await get(RS); if (!p.ok) return { events: [], blocked: p.why }; const events = gigs(p.body, now); return { events, blocked: events.length ? undefined : "read it, but found no Mumbai gigs" }; } };
+
+// AltBollywood writes one post per event and puts the place and year in the address, so only those posts are opened.
+const ALT = "https://www.altbollywood.com", PLACE = /mumbai|bandra|andheri|juhu|powai|bkc|worli|borivali|mehboob|ncpa|jio-world|royal-opera|prithvi|versova|colaba/, KIND = /fest|fringe|bazaar|flea|market|edition|concert|tour|show|exhibition|screening|expo|wineout|biennale|weekend|carnival|play|musical|premiere|mela/, NOT = /entries|submissions|deadline|casting|review|box-office|duplex|crore|trailer|teaser|ott/;
+/** "returns to the Seaside Carter Road Promenade Amphitheatre": a hall EVO doesn't know yet, named in the same line as the date. */
+const HALL = /\b(?:at|to|in)\s+(?:the\s+)?((?:[A-Z][\w'’&.-]*\s+){1,6}(?:Amphitheatre|Auditorium|Theatre|Hall|Grounds?|Centre|Center|Studios?|Gallery|Museum|Gardens?|Stadium|Club|Fort|Maidan|Plaza))\b/;
+export function fromPost(html: string, url: string, now: Date): Event | null {
+  const L = lines(html), title = clean(cheerio.load(html)('meta[property="og:title"]').attr("content") ?? "").replace(/\s*[|]\s*AltBollywood.*$/i, ""), i = L.findIndex((l) => l.includes(title.slice(0, 40))), body = L.slice(i + 1, i + 16).filter((l) => l.length > 50).join("\n"), all = `${title}\n${body}`; if (!title || !/mumbai|bandra|navi mumbai/i.test(all)) return null; if (/\b(pune|delhi|jaipur|goa|vadodara|bengaluru|hyderabad|kolkata|chennai)\b/i.test(title) && !/mumbai/i.test(title)) return null;
+  const d = findDates(all, now).filter((x) => !x.relative && x.yearGiven && !x.mismatch && !isDeadline(all, x) && daysTo(noon(x.end ?? x.start), now) >= 0 && daysTo(noon(x.start), now) < 200)[0]; if (!d) return null;
+  /** "from 11am to 9pm each day" in the line that gives the date */ const said = all.split("\n").find((l) => l.includes(d.text)) ?? "", hours = /\b(?:from\s+)?\d{1,2}(?:[:.]\d{2})?\s*(?:am|pm)?\s*(?:-|–|to|till|until)\s*\d{1,2}(?:[:.]\d{2})?\s*(?:am|pm)\b/i.exec(said), at = hours ? clock(hours[0]) : [], timed = at.length === 2 && at[0].t < at[1].t;
+  const v = venueOf(title) ?? venueOf(body.split("\n").find((l) => /20\d\d/.test(l)) ?? ""), where = v?.name ?? said.match(HALL)?.[1]?.trim() ?? "", name = title.replace(/\s*[:,]?\s*\b(?:returns?|moves?|sets?|announces?|turns?|adds?|runs?|leads?|dates announced|is back|comes?|brings?|lands?|heads?|opens?|is|gets|tickets?|early bird)\b.*$/i, "").replace(/:.*$/, "").trim(); if (name.split(" ").length < 2) return null;
+  return build({ title: name, start: timed ? toIso(d.start, at[0].t) : toIso(d.start), end: timed ? toIso(d.end ?? d.start, at[1].t) : d.end ? toIso(d.end, "23:59") : null, timeUnknown: !timed, url, source: { name: "AltBollywood", kind: "listing" }, venue: where, address: [areaOf(title) ?? areaOf(url.split("/post/")[1]?.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()) ?? ""), "Mumbai"].filter(Boolean).join(", "), text: body.slice(0, 1200), hint: "culture", action: "Read the announcement", confidence: where ? .7 : .62, dateStatus: "Reported" }, now);
+}
+export const altb: Site = { id: "altbollywood", async read({ now, mem }) {
+  const m = await get(`${ALT}/blog-posts-sitemap.xml`); if (!m.ok) return { events: [], blocked: m.why }; const y = now.getFullYear(), yr = new RegExp(`${y + (now.getMonth() > 8 ? 1 : 0)}`);
+  const urls = [...m.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map((x) => x[1]).filter((u) => { const s = u.split("/post/")[1] ?? ""; return (PLACE.test(s) || /festival|fest-|bazaar|biennale/.test(s)) && KIND.test(s) && !NOT.test(s) && yr.test(s); }).sort((a, b) => Number(PLACE.test(b)) - Number(PLACE.test(a))).slice(0, 26), events: Event[] = [];
+  for (const u of urls) { const k = mem.kept[`page:${u}`]; if (k?.hash === READER && +now - +new Date(k.at) < 5 * 864e5) { if (k.v) events.push(k.v as Event); continue; } const p = await get(u, { gap: 1500 }); if (!p.ok) continue; const e = fromPost(p.body, u, now); mem.kept[`page:${u}`] = { hash: READER, v: e, at: now.toISOString() }; if (e) events.push(e); }
+  return { events, note: `${urls.length} posts about Mumbai events` };
+} };

@@ -1,0 +1,11 @@
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "../ui/css/fonts.css";
+@import "../ui/css/base.css";
+@import "../ui/css/stocks.css";
+@import "../ui/css/event.css";
+@import "../ui/css/iit.css";
+@import "../ui/css/abroad.css";
+@import "../ui/css/worlds.css";
+@import "../ui/css/pages.css";

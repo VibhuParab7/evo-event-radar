@@ -1,0 +1,174 @@
+[
+{
+"sem": 1,
+"name": "Python"
+},
+{
+"sem": 1,
+"name": "Statistics and probability"
+},
+{
+"sem": 1,
+"name": "Data visualisation and storytelling"
+},
+{
+"sem": 1,
+"name": "Linear algebra and calculus"
+},
+{
+"sem": 1,
+"name": "Algorithms and data structures"
+},
+{
+"sem": 1,
+"name": "Business and management"
+},
+{
+"sem": 2,
+"name": "ICT in business"
+},
+{
+"sem": 2,
+"name": "Global digital business"
+},
+{
+"sem": 2,
+"name": "Cyber-physical systems and IoT"
+},
+{
+"sem": 2,
+"name": "Operations research"
+},
+{
+"sem": 2,
+"name": "Business uses of AI and ML"
+},
+{
+"sem": 2,
+"name": "Organisational behaviour"
+},
+{
+"sem": 3,
+"name": "Deep learning"
+},
+{
+"sem": 3,
+"name": "Business intelligence and decision analytics"
+},
+{
+"sem": 3,
+"name": "Operations management"
+},
+{
+"sem": 3,
+"name": "Financial accounting"
+},
+{
+"sem": 3,
+"name": "Marketing and digital strategy"
+},
+{
+"sem": 3,
+"name": "Microeconomics"
+},
+{
+"sem": 4,
+"name": "Generative AI"
+},
+{
+"sem": 4,
+"name": "Next-generation digital technologies"
+},
+{
+"sem": 4,
+"name": "Supply chain management"
+},
+{
+"sem": 4,
+"name": "Recommender systems"
+},
+{
+"sem": 4,
+"name": "Portfolio management and credit risk"
+},
+{
+"sem": 4,
+"name": "Professional communication"
+},
+{
+"sem": 5,
+"name": "Quantum computing in business"
+},
+{
+"sem": 5,
+"name": "Agentic AI"
+},
+{
+"sem": 5,
+"name": "Virtual reality"
+},
+{
+"sem": 5,
+"name": "Project management"
+},
+{
+"sem": 5,
+"name": "Market microstructure and trading algorithms"
+},
+{
+"sem": 5,
+"name": "Econometrics"
+},
+{
+"sem": 6,
+"name": "Rule-based intelligent systems"
+},
+{
+"sem": 6,
+"name": "Digital twins"
+},
+{
+"sem": 6,
+"name": "Conversational AI"
+},
+{
+"sem": 6,
+"name": "Large-scale optimisation"
+},
+{
+"sem": 6,
+"name": "International trade and economics"
+},
+{
+"sem": 6,
+"name": "Organisational structure"
+},
+{
+"sem": 7,
+"name": "Stochastic processes"
+},
+{
+"sem": 7,
+"name": "Robotics in operations"
+},
+{
+"sem": 7,
+"name": "Digital marketing and analytics"
+},
+{
+"sem": 7,
+"name": "Sustainability and digital responsibility"
+},
+{
+"sem": 7,
+"name": "High performance computing"
+},
+{
+"sem": 7,
+"name": "Entrepreneurship in digital technologies"
+},
+{
+"sem": 8,
+"name": "Capstone, internship or research"
+}
+]

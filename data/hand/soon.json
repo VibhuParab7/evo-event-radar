@@ -1,0 +1,102 @@
+[
+ {
+  "id": "quantile",
+  "name": "Quantile 2027",
+  "host": "IIT Kanpur's programming club and IQCS",
+  "when": "Online round on 17 January, then February at IIT centres, and the final at IIT Kanpur in March",
+  "line": "A free, solo contest in probability and quick decisions. Jane Street and Optiver sponsor it, and your 2030 batch is allowed",
+  "todo": "Leave your email on the page, and keep 17 January free",
+  "match": [
+   "probability",
+   "trading",
+   "python"
+  ],
+  "until": "2027-01-17",
+  "url": "https://quantile.iqcs.in/"
+ },
+ {
+  "id": "nflq",
+  "name": "NISM and SEBI's National Financial Literacy Quiz 2027",
+  "host": "The stock market regulator's institute",
+  "when": "The online round is live. No last date is given",
+  "line": "Free. Start alone, then your college sends a team of two. NISM paid travel and stay for the later rounds in past years",
+  "todo": "Ask a professor if IIM Mumbai is listed with NISM. This site doesn't allow automatic reading, so open it yourself now and then",
+  "match": [
+   "stock markets",
+   "finance"
+  ],
+  "until": "2027-03-31",
+  "url": "https://nflq.nism.ac.in/",
+  "look": false
+ },
+ {
+  "id": "convolve",
+  "name": "Convolve 5.0",
+  "host": "IIT Guwahati with eight other IITs",
+  "when": "Online rounds in January, finals in early February. The page calls these dates tentative",
+  "line": "An AI and machine learning hackathon on problems from real companies. It starts with a quiz on statistics and maths",
+  "todo": "Look at the page in the first week of January and find one or two teammates",
+  "match": [
+   "statistics",
+   "ai",
+   "python"
+  ],
+  "until": "2027-02-10",
+  "url": "https://www.caciitg.com/convolve/"
+ },
+ {
+  "id": "pravega",
+  "name": "Pravega 2027",
+  "host": "IISc Bengaluru",
+  "when": "Usually early February. The 2027 dates aren't out",
+  "line": "IISc's yearly science, tech and culture festival, with contests and workshops for college students. Each event has its own rules",
+  "todo": "Look again in January",
+  "match": [
+   "data science",
+   "dsa"
+  ],
+  "until": "2027-02-10",
+  "url": "https://www.pravega.in/"
+ },
+ {
+  "id": "redbull",
+  "name": "Red Bull Basement India 2027",
+  "host": "Red Bull",
+  "when": "Usually opens in spring. The 2027 dates aren't out",
+  "line": "An idea contest for people aged 18 or older, alone or in pairs. One team from each country goes to the world final",
+  "todo": "Look again in February",
+  "match": [
+   "startups",
+   "ai"
+  ],
+  "until": "2027-04-30",
+  "url": "https://www.redbull.com/in-en/event-series/basement"
+ },
+ {
+  "id": "mahakumbh",
+  "name": "Startup Mahakumbh 2027",
+  "host": "Bharat Mandapam, New Delhi",
+  "when": "12 and 13 March",
+  "line": "India's biggest startup gathering, with talks, an expo and thousands of founders. The visitor pass is free for students. Travel and stay are yours to pay",
+  "todo": "Get the free visitor pass, not a paid one, if you plan to be in Delhi",
+  "match": [
+   "startups"
+  ],
+  "until": "2027-03-13",
+  "url": "https://www.startupsmahakumbh.com/"
+ },
+ {
+  "id": "gsc-2027",
+  "name": "Global Scaling Challenge 2027",
+  "host": "University of New Mexico, USA",
+  "when": "Reserve a place by 15 January. Rounds on 11 March and 2 April",
+  "line": "Solve a real company's growth problem. Over $40,000 in awards, open to student teams from any country.",
+  "todo": "Ask one teacher to be your mentor. The page doesn't give a fee or say if the rounds are online, so ask that too.",
+  "match": [
+   "startups",
+   "strategy"
+  ],
+  "until": "2027-01-15",
+  "url": "https://business.unm.edu/global-scaling-challenge/team-registration.html"
+ }
+]

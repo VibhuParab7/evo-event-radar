@@ -1,0 +1,35 @@
+// Techsnap: an open list of tech events and hackathons in India, with many from KonfHub and Eventbrite, which don't let EVO read them.
+// It offers these two files to programs under CC BY 4.0 ("use it instead of scraping the pages", techsnap.in/llms.txt), and the files repeat the licence inside.
+// Its robots.txt only keeps the same files out of search engines, so EVO asks for them like any official data service, once per scan, and never opens the pages themselves.
+// The licence asks for a link back: every plan from here lists Techsnap, with its page, as a source.
+import type { Event } from "../../src/lib/types.ts"; import type { Site } from "../site.ts"; import { build, ist } from "../build.ts"; import { findDates, toIso } from "../dates.ts"; import { get, json } from "../net.ts"; import { sellerOf } from "./m2g.ts"; import { areaOf, venueOf } from "../places.ts"; import { keep, split } from "../revisit.ts"; import { lines } from "../text.ts";
+export type Item = {
+  title: string; url: string; register_url?: string | null; apply_url?: string | null; type?: string | null; start_date: string | null; end_date?: string | null; start_time_ist?: string | null; end_time_ist?: string | null; mode: string; city: string | null; venue?: string | null; address?: string | null;
+  organiser?: string | null; free?: boolean; fee_inr?: number | null; prize_text?: string | null; eligibility?: string | null; team_size?: { min: number; max: number } | null; application_deadline?: string | null; registration_status?: string | null; rounds?: { title: string; starts: string | null; ends: string | null }[] | null;
+};
+const HERE = /\b(mumbai|thane|panvel|kharghar|vashi|kalyan|dombivli|mira road)\b/i, TOWN = /^(?:mumbai|navi mumbai|thane)?(?:,?\s*(?:mumbai|maharashtra|india))*$/i;
+/** Some rows give the name of whoever typed them in. A person's name isn't an organiser, so only names that read like a group are kept. */
+const GROUP = /\b(club|college|institut\w*|universit\w*|communit\w*|events?|department|labs?|foundation|association|pvt|ltd|inc|chapter|council|society|meet-?ups?|start-?ups?|group|network|school|academy|ministry|team|committee|media|summit|user|developers?|aws|google|gdg|ieee|acm|nasscom|drupal|wordcamp)\b/i;
+export function fromItem(x: Item, now: Date): Event | null {
+  const link = x.register_url ?? x.apply_url ?? x.url, last = x.rounds?.filter((r) => r.starts).at(-1), day = last?.starts ? ist(last.starts).slice(0, 10) : x.start_date; if (!day || x.mode === "online" || /\(online\)|\bwebinar\b/i.test(x.title) || !HERE.test(`${x.city ?? ""} ${x.address ?? ""}`)) return null;
+  if (/unstop\.com/.test(link) || x.registration_status === "closed") return null;                                                       // EVO reads Unstop itself, with every round
+  const t = x.start_time_ist && x.start_time_ist !== "05:30" ? x.start_time_ist : undefined, until = x.end_time_ist && x.end_time_ist !== "23:59" ? x.end_time_ist : undefined, end = x.end_date && x.end_date > day ? toIso(x.end_date, until ?? "23:59") : until && t ? toIso(day, until) : null;   // 05:30 is midnight in London: the site has only a day
+  const venue = x.venue && !TOWN.test(x.venue.trim()) ? x.venue.split(",")[0].trim() : "", team = x.team_size?.max ? `Teams of ${x.team_size.min === x.team_size.max ? x.team_size.max : `${x.team_size.min} to ${x.team_size.max}`}.` : "", open = x.eligibility ? `Open to: ${x.eligibility}.` : "", prize = x.prize_text ? `${x.prize_text}.` : "";
+  const e = build({ title: x.title, start: toIso(day, t), end, timeUnknown: !t, url: link, source: { name: "Techsnap", kind: "listing" }, venue, address: x.address ?? undefined, text: [x.type && !/tech event/i.test(x.type) ? `${x.type}.` : "", team, open, prize].filter(Boolean).join("\n"), organiser: { name: x.organiser && GROUP.test(x.organiser) ? x.organiser : undefined },
+    price: { min: x.free ? 0 : x.fee_inr ?? null }, regClose: x.application_deadline ? ist(x.application_deadline) : null, action: `Open on ${sellerOf(link)}`, hint: "build", confidence: .74 }, now);
+  return e ? { ...e, sources: [{ ...e.sources[0], url: x.url }] } : null;
+}
+const PLATFORM = /(?:unstop|konfhub|eventbrite|meetup|luma|lu\.ma|internshala|devfolio|commudle|techsnap|townscript|bookmyshow|district|allevents|linkedin|instagram|google)\b/i;
+/** The organiser's page counts only when it shows the same day. The name and the time from the list stay if the page is vague about them. */
+export function ownPage(html: string, url: string, e: Event, now: Date): Event | null {
+  const day = e.start.slice(0, 10), text = lines(html).slice(0, 220).join("\n"), says = findDates(text, now).some((d) => d.start === day || (!!d.end && d.start <= day && d.end >= day)); if (!says) return null;
+  const spot = venueOf(text), area = areaOf(text), own = build({ title: e.title, start: e.start, end: e.end, timeUnknown: e.timeUnknown, url, source: { name: new URL(url).hostname.replace(/^www\./, ""), kind: "official" }, venue: /^not stated/i.test(e.venue) ? spot?.name ?? (/\biit[- ]?b(?:ombay)?\b|indian institute of technology,? bombay/i.test(text) ? "IIT Bombay" : area ?? "") : e.venue, address: e.address ?? area, lines: lines(html).slice(0, 160), text, organiser: { name: e.organiser.name }, price: { min: e.price.min }, hint: "build", confidence: .86 }, now); return own;
+}
+export const techsnap: Site = { id: "techsnap", light: true, async read({ now, mem, kind, until }) {
+  const got = await Promise.all(["https://techsnap.in/events/feed.json?city=mumbai", "https://techsnap.in/hackathons/feed.json"].map((u) => get(u, { api: true, ms: 30000 }))), items = got.flatMap((p) => json<{ items?: Item[] }>(p)?.items ?? []); if (!items.length) return { events: [], failed: got.find((p) => !p.ok)?.why ?? "its open data had nothing in it" };
+  const near = items.filter((x) => x.mode !== "online" && HERE.test(`${x.city ?? ""} ${x.address ?? ""}`)), slugs = near.map((x) => x.register_url ?? x.apply_url ?? "").filter((u) => /\/\/(?:lu\.ma|luma\.com)\/[\w-]+$/.test(u)); if (slugs.length) mem.kept["leads:luma:techsnap"] = { hash: "", v: slugs.slice(0, 30), at: now.toISOString() };
+  // The organiser's own page usually names the hall and the price, which the list often leaves out. Sellers and platforms have their own readers or say no.
+  const events = near.map((x) => fromItem(x, now)).filter((e) => !!e), { due, kept } = split(events.filter((e) => !PLATFORM.test(e.action.url)).map((e) => ({ url: e.action.url, date: new Date(e.start) })), mem, now, kind === "light" ? 3 : 12); let opened = 0;
+  for (const { url } of due) { if (Date.now() > (until ?? Infinity) - 20000) break; const e = events.find((x) => x.action.url === url)!, p = await get(url, { gap: 900, ms: 12000 }); if (!p.ok) continue; opened++; const own = ownPage(p.body, url, e, now); keep(mem, url, own, now); if (own) kept.push(own); }
+  return { events: [...events, ...kept], note: `${items.length} listings, ${near.length} to attend near Mumbai, ${opened} organisers' pages opened` };
+} };

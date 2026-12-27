@@ -1,0 +1,3665 @@
+[
+ {
+  "id": "endorfin",
+  "name": "Endorfin club pages",
+  "url": "https://endorfin.run/",
+  "sections": [
+   "run"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "runningcrews",
+  "name": "Running Crews",
+  "url": "https://www.runningcrews.com/crews/bombay-running-crew",
+  "sections": [
+   "run"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "marathonmitra",
+  "name": "Marathon Mitra",
+  "url": "https://marathonmitra.com/",
+  "sections": [
+   "run"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "event-flo",
+  "name": "Event-Flo",
+  "url": "https://event-flo.com/",
+  "sections": [
+   "run"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "powairun",
+  "name": "Powai Run",
+  "url": "https://powairun.com/",
+  "sections": [
+   "run"
+  ],
+  "kind": "organiser",
+  "area": "powai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "one": true
+ },
+ {
+  "id": "tmm",
+  "name": "Tata Mumbai Marathon",
+  "url": "https://tatamumbaimarathon.procam.in/",
+  "sections": [
+   "run"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)",
+  "one": true
+ },
+ {
+  "id": "indiarunning",
+  "name": "India Running",
+  "url": "https://www.indiarunning.com/",
+  "sections": [
+   "run",
+   "ride"
+  ],
+  "kind": "ticketing",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (seller)",
+  "skip": true,
+  "own": true,
+  "note": "Its text is never sent to AI, because it blocks AI bots"
+ },
+ {
+  "id": "hdor",
+  "name": "HDOR",
+  "url": "https://hdor.com/",
+  "sections": [
+   "run",
+   "ride"
+  ],
+  "kind": "organiser",
+  "area": "india",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "greatruns",
+  "name": "Great Runs Mumbai",
+  "url": "https://greatruns.com/location/mumbai-india/",
+  "sections": [
+   "run"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "founders-running",
+  "name": "Founders Running Club",
+  "url": "https://foundersrc.com/",
+  "sections": [
+   "run",
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "nike-adt",
+  "name": "Nike After Dark Tour Mumbai",
+  "url": "https://afterdarktour.nike.com/mumbai",
+  "sections": [
+   "run"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "one": true
+ },
+ {
+  "id": "adidas-runners",
+  "name": "adidas Runners Mumbai",
+  "url": "https://www.adidas.co.in/adidasrunners/community/mumbai",
+  "sections": [
+   "run"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "ahotu",
+  "name": "World's Marathons / ahotu",
+  "url": "https://www.ahotu.com/calendar/running/india",
+  "sections": [
+   "run"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "youtoocanrun",
+  "name": "You Too Can Run",
+  "url": "https://www.youtoocanrun.com/",
+  "sections": [
+   "run"
+  ],
+  "kind": "ticketing",
+  "area": "india",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "ifinish",
+  "name": "iFinish",
+  "url": "https://www.ifinish.in/",
+  "sections": [
+   "run",
+   "ride"
+  ],
+  "kind": "ticketing",
+  "area": "india",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "audax",
+  "name": "Audax India Randonneurs",
+  "url": "https://www.audaxindia.in/events-ec-2027",
+  "sections": [
+   "ride"
+  ],
+  "kind": "organiser",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)",
+  "skip": false
+ },
+ {
+  "id": "bycs-india",
+  "name": "BYCS India Foundation",
+  "url": "https://bycs.org/",
+  "sections": [
+   "ride"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "smartcommute",
+  "name": "Smart Commute Foundation",
+  "url": "https://smartcommutefoundation.org/",
+  "sections": [
+   "ride"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "redbull-events",
+  "name": "Red Bull events India",
+  "url": "https://www.redbull.com/in-en/events",
+  "sections": [
+   "skate",
+   "play",
+   "after-dark"
+  ],
+  "kind": "organiser",
+  "area": "india",
+  "access": "data",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "startindia",
+  "name": "St+art India Foundation",
+  "url": "https://st-artindia.org/",
+  "sections": [
+   "skate",
+   "culture"
+  ],
+  "kind": "organiser",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "playo",
+  "name": "Playo",
+  "url": "https://playo.co/",
+  "sections": [
+   "play"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "hudle",
+  "name": "Hudle",
+  "url": "https://hudle.in/",
+  "sections": [
+   "play"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "khelomore",
+  "name": "KheloMore",
+  "url": "https://www.khelomore.com/",
+  "sections": [
+   "play"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "reliability": "High (seller)",
+  "note": "Its terms forbid robots and data mining"
+ },
+ {
+  "id": "hyrox",
+  "name": "HYROX India",
+  "url": "https://hyrox.com/find-my-race/",
+  "sections": [
+   "play"
+  ],
+  "kind": "organiser",
+  "area": "india",
+  "access": "search",
+  "terms": "bans automated reading",
+  "reliability": "High (official)",
+  "also": [
+   "https://hyrox.com/event/hyrox-mumbai/"
+  ],
+  "note": "Its terms forbid web scraping"
+ },
+ {
+  "id": "misfits",
+  "name": "Misfits",
+  "url": "https://www.misfits.net.in/",
+  "sections": [
+   "play",
+   "wild"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans scraping",
+  "note": "Terms allow crawling by robots.txt but ban scraping without consent",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "moodi",
+  "name": "Mood Indigo",
+  "url": "https://moodi.org/events",
+  "sections": [
+   "campus",
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "powai",
+  "mustMention": [
+   "Mood",
+   "Indigo"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "techfest",
+  "name": "Techfest IIT Bombay",
+  "url": "https://techfest.org/",
+  "sections": [
+   "campus",
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "powai",
+  "access": "browser",
+  "terms": "no terms page found",
+  "mustMention": [
+   "Techfest",
+   "Bombay",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "ecell-iitb",
+  "name": "E-Cell IIT Bombay",
+  "url": "https://www.ecell.in/",
+  "sections": [
+   "campus",
+   "iit-iim",
+   "build"
+  ],
+  "kind": "fest",
+  "area": "powai",
+  "access": "browser",
+  "terms": "no ban found",
+  "mustMention": [
+   "Bombay",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "iitb-events",
+  "name": "IIT Bombay events and lectures",
+  "url": "https://www.iitb.ac.in/",
+  "sections": [
+   "campus",
+   "iit-iim"
+  ],
+  "kind": "institute",
+  "area": "powai",
+  "mustMention": [
+   "Bombay",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)",
+  "also": [],
+  "venue": "IIT Bombay"
+ },
+ {
+  "id": "iimmumbai",
+  "name": "IIM Mumbai",
+  "url": "https://iimmumbai.ac.in/",
+  "sections": [
+   "campus",
+   "iit-iim"
+  ],
+  "kind": "institute",
+  "area": "powai",
+  "mustMention": [
+   "Mumbai",
+   "IIM",
+   "Indian Institute of Management"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "malhar",
+  "name": "Malhar, St. Xavier's",
+  "url": "https://malharfest.in/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "fest",
+  "area": "mumbai",
+  "mustMention": [
+   "Malhar"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "xaviers",
+  "name": "St. Xavier's College",
+  "url": "https://xaviers.ac/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "mustMention": [
+   "Xavier's",
+   "College"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "mithibai-kshitij",
+  "name": "Mithibai Kshitij",
+  "url": "https://www.mithibaikshitij.com/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "fest",
+  "area": "mumbai",
+  "mustMention": [
+   "Mithibai",
+   "Kshitij"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "one": true
+ },
+ {
+  "id": "tiss",
+  "name": "TISS Mumbai",
+  "url": "https://www.tiss.ac.in/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "mustMention": [
+   "TISS",
+   "Mumbai"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "vjti-technovanza",
+  "name": "VJTI, home of Technovanza",
+  "url": "https://vjti.ac.in/activity-and-events/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "mustMention": [
+   "VJTI"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "venue": "VJTI, Matunga",
+  "note": "The old technovanza.org site stopped in 2011, so EVO reads the college page"
+ },
+ {
+  "id": "djsce",
+  "name": "D.J. Sanghvi",
+  "url": "https://www.djsce.ac.in/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "mustMention": [
+   "D.J.",
+   "Sanghvi"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "spit",
+  "name": "SPIT",
+  "url": "https://www.spit.ac.in/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "mustMention": [
+   "SPIT"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "spjimr",
+  "name": "SPJIMR",
+  "url": "https://www.spjimr.org/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "mustMention": [
+   "SPJIMR"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "venue": "SPJIMR, Andheri"
+ },
+ {
+  "id": "whistlingwoods",
+  "name": "Whistling Woods",
+  "url": "https://www.whistlingwoods.net/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "mustMention": [
+   "Whistling",
+   "Woods"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "shaastra",
+  "name": "Shaastra, IIT Madras",
+  "url": "https://shaastra.org/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no terms page found",
+  "mustMention": [
+   "Shaastra",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "saarang",
+  "name": "Saarang, IIT Madras",
+  "url": "https://saarang.org/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no terms page found",
+  "mustMention": [
+   "Saarang",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "esummit-iitm",
+  "name": "E-Cell IIT Madras",
+  "url": "https://ecell.iitm.ac.in/",
+  "sections": [
+   "iit-iim",
+   "build"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no terms page found",
+  "mustMention": [
+   "Madras",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "kashiyatra",
+  "name": "Kashiyatra, IIT BHU",
+  "url": "https://www.kashiyatra.org/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "data",
+  "terms": "no terms page found",
+  "mustMention": [
+   "Kashiyatra",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "technex",
+  "name": "Technex, IIT BHU",
+  "url": "https://technex.co.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "mustMention": [
+   "Technex",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "ktj",
+  "name": "Kshitij, IIT Kharagpur",
+  "url": "https://ktj.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no ban found",
+  "mustMention": [
+   "Kshitij",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "techkriti",
+  "name": "Techkriti, IIT Kanpur",
+  "url": "https://techkriti.org/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no ban found",
+  "mustMention": [
+   "Techkriti",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "antaragni",
+  "name": "Antaragni, IIT Kanpur",
+  "url": "https://antaragni.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "mustMention": [
+   "Antaragni",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "udghosh",
+  "name": "Udghosh, IIT Kanpur",
+  "url": "https://udghosh.org.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "mustMention": [
+   "Udghosh",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "tryst",
+  "name": "Tryst, IIT Delhi",
+  "url": "https://trystiitd.org/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "mustMention": [
+   "Tryst",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "rendezvous",
+  "name": "Rendezvous, IIT Delhi",
+  "url": "https://www.rdv-iitd.org/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "mustMention": [
+   "Rendezvous",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "becon",
+  "name": "BECon, IIT Delhi",
+  "url": "https://becon27.edciitd.in/",
+  "sections": [
+   "iit-iim",
+   "build"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no terms page found",
+  "mustMention": [
+   "BECon",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "alcheringa",
+  "name": "Alcheringa, IIT Guwahati",
+  "url": "https://alcheringa.co.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "mustMention": [
+   "Alcheringa",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "techniche",
+  "name": "Techniche, IIT Guwahati",
+  "url": "https://www.techniche.org.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "page",
+  "terms": "no terms page linked",
+  "note": "Its old address, techniche.org, is a betting guide now",
+  "mustMention": [
+   "Techniche",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "cognizance",
+  "name": "Cognizance, IIT Roorkee",
+  "url": "https://cognizance.org.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no terms page found",
+  "mustMention": [
+   "Cognizance",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "thomso",
+  "name": "Thomso, IIT Roorkee",
+  "url": "https://thomso.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "mustMention": [
+   "Thomso",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "elan",
+  "name": "Elan & nVision, IIT Hyderabad",
+  "url": "https://elannvision.org/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no terms page found",
+  "mustMention": [
+   "Elan",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "ignus",
+  "name": "Ignus, IIT Jodhpur",
+  "url": "https://ignus.co.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "search",
+  "terms": "domain expired",
+  "note": "The listed address is an expired domain. Find the official 2027 address first",
+  "mustMention": [
+   "Ignus",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "exodia",
+  "name": "Exodia, IIT Mandi",
+  "url": "https://iitmandi.co.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "mustMention": [
+   "Exodia",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "advitiya",
+  "name": "Advitiya, IIT Ropar",
+  "url": "https://advitiya.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no terms page found",
+  "mustMention": [
+   "Advitiya",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "amalthea",
+  "name": "Amalthea, IIT Gandhinagar",
+  "url": "https://amalthea.iitgn.ac.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "mustMention": [
+   "Amalthea",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "refused",
+  "reliability": "High (official)",
+  "skip": true,
+  "note": "Refuses programs (403), so EVO links to it and checks the news for dates. Its old address, amalthea.in, is a consulting firm now"
+ },
+ {
+  "id": "manfest",
+  "name": "Manfest-Varchasva, IIM Lucknow",
+  "url": "https://iiml-manfestvarchasva.com/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "data",
+  "terms": "no ban found",
+  "mustMention": [
+   "Manfest-Varchasva",
+   "IIM",
+   "Indian Institute of Management"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "nirvana",
+  "name": "Nirvana, IIM Shillong",
+  "url": "https://nirvana-iims.org/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no terms page found",
+  "mustMention": [
+   "Nirvana",
+   "IIM",
+   "Indian Institute of Management"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "unstop",
+  "name": "Unstop",
+  "url": "https://unstop.com/api/public/opportunity/search-result?opportunity=competitions&per_page=5&oppstatus=open",
+  "sections": [
+   "iit-iim",
+   "campus",
+   "build"
+  ],
+  "kind": "platform",
+  "area": "india",
+  "access": "feed",
+  "terms": "allowed",
+  "note": "robots.txt allows /api/public. Its text is never sent to AI, because it blocks AI bots",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "devfolio",
+  "name": "Devfolio",
+  "url": "https://devfolio.co/hackathons",
+  "sections": [
+   "iit-iim",
+   "build"
+  ],
+  "kind": "platform",
+  "area": "india",
+  "access": "data",
+  "terms": "no ban found",
+  "note": "Its text is never sent to AI, because it blocks AI bots",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "mlh",
+  "name": "Major League Hacking",
+  "url": "https://mlh.io/seasons/2027/events",
+  "sections": [
+   "build"
+  ],
+  "kind": "platform",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "hackerearth",
+  "name": "HackerEarth challenges",
+  "url": "https://www.hackerearth.com/challenges/",
+  "sections": [
+   "build",
+   "iit-iim"
+  ],
+  "kind": "platform",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "hasgeek",
+  "name": "Hasgeek",
+  "url": "https://hasgeek.com/",
+  "sections": [
+   "build"
+  ],
+  "kind": "ticketing",
+  "area": "india",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "dare2compete-konfhub",
+  "name": "KonfHub",
+  "url": "https://konfhub.com/",
+  "sections": [
+   "build",
+   "iit-iim"
+  ],
+  "kind": "ticketing",
+  "area": "india",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "luma",
+  "name": "Luma Mumbai",
+  "url": "https://luma.com/mumbai",
+  "sections": [
+   "build",
+   "run",
+   "wild",
+   "play",
+   "culture"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "feed",
+  "terms": "feeds only",
+  "note": "Terms allow only its published interfaces, so EVO reads the calendar feed and nothing else",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "meetup",
+  "name": "Meetup Mumbai",
+  "url": "https://www.meetup.com/find/in--mumbai/",
+  "sections": [
+   "build",
+   "run",
+   "outdoors",
+   "culture"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "not verified",
+  "note": "robots.txt blocks search pages; EVO uses each group's calendar feed instead",
+  "reliability": "High (seller)",
+  "skip": true
+ },
+ {
+  "id": "eventbrite",
+  "name": "Eventbrite Mumbai",
+  "url": "https://www.eventbrite.com/d/india--mumbai/events/",
+  "sections": [
+   "build",
+   "culture",
+   "after-dark"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "gdg",
+  "name": "Google Developer Groups",
+  "url": "https://gdg.community.dev/gdg-cloud-mumbai/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "tie-mumbai",
+  "name": "TiE Mumbai",
+  "url": "https://mumbai.tie.org/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "headstart",
+  "name": "Headstart Network",
+  "url": "https://headstart.in/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "nse-india",
+  "name": "NSE India events",
+  "url": "https://www.nseindia.com/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "browser",
+  "terms": "no ban found",
+  "note": "Little text without JavaScript",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "district",
+  "name": "District by Zomato",
+  "url": "https://www.district.in/events/fitness-events-in-mumbai-book-tickets",
+  "sections": [
+   "after-dark",
+   "culture",
+   "play",
+   "run"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "data",
+  "terms": "mixed",
+  "note": "General terms say no crawling; its file for AI agents welcomes them to read and cite with a link. See PLAN.md",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "bookmyshow",
+  "name": "BookMyShow",
+  "url": "https://in.bookmyshow.com/explore/events-mumbai",
+  "sections": [
+   "after-dark",
+   "culture",
+   "run"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "skillbox",
+  "name": "Skillbox",
+  "url": "https://www.skillboxes.com/events-mumbai",
+  "sections": [
+   "after-dark",
+   "culture"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "browser",
+  "terms": "no ban found",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "sortmyscene",
+  "name": "SortMyScene",
+  "url": "https://sortmyscene.com/",
+  "sections": [
+   "after-dark"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "highape",
+  "name": "HighApe",
+  "url": "https://highape.com/mumbai",
+  "sections": [
+   "after-dark"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "ra",
+  "name": "Resident Advisor",
+  "url": "https://ra.co/events/in/mumbai",
+  "sections": [
+   "after-dark"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "songkick",
+  "name": "Songkick Mumbai",
+  "url": "https://www.songkick.com/metro-areas/60989-india-mumbai",
+  "sections": [
+   "after-dark",
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "bandsintown",
+  "name": "Bandsintown Mumbai",
+  "url": "https://www.bandsintown.com/c/mumbai-india",
+  "sections": [
+   "after-dark",
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "allevents",
+  "name": "AllEvents Mumbai",
+  "url": "https://allevents.in/mumbai/all",
+  "sections": [
+   "culture",
+   "after-dark",
+   "outdoors",
+   "run"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "ncpa",
+  "name": "NCPA Mumbai",
+  "url": "https://www.ncpamumbai.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "prithvi",
+  "name": "Prithvi Theatre",
+  "url": "https://www.prithvitheatre.org/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Its own schedule, with prices, ages and seats. The story is cut short there"
+ },
+ {
+  "id": "nmacc",
+  "name": "NMACC",
+  "url": "https://nmacc.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "robots.txt allows its pages; its terms page can't be opened by programs",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "g5a",
+  "name": "G5A Foundation",
+  "url": "https://g5afoundation.org/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "habitat",
+  "name": "The Habitat",
+  "url": "https://www.indiehabitat.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "harkat",
+  "name": "Harkat Studios",
+  "url": "https://www.harkat.in/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "csmvs",
+  "name": "CSMVS museum",
+  "url": "https://csmvs.in/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "kalaghoda",
+  "name": "Kala Ghoda Arts Festival",
+  "url": "https://kalaghodaassociation.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "one": true
+ },
+ {
+  "id": "mumbaigallery",
+  "name": "Mumbai Gallery Weekend",
+  "url": "https://www.mumbaigalleryassociation.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "one": true
+ },
+ {
+  "id": "comiccon",
+  "name": "Comic Con India",
+  "url": "https://www.comicconindia.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "lilflea",
+  "name": "The Lil Flea",
+  "url": "https://www.thelilflea.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "timeout",
+  "name": "Time Out Mumbai",
+  "url": "https://www.timeout.com/mumbai",
+  "sections": [
+   "culture",
+   "after-dark",
+   "wild"
+  ],
+  "kind": "press",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "lbb",
+  "name": "LBB Mumbai",
+  "url": "https://lbb.in/mumbai/",
+  "sections": [
+   "culture",
+   "wild"
+  ],
+  "kind": "press",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "whatshot",
+  "name": "What's Hot Mumbai",
+  "url": "https://www.whatshot.in/mumbai",
+  "sections": [
+   "culture",
+   "after-dark"
+  ],
+  "kind": "press",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "goethe",
+  "name": "Goethe-Institut Mumbai",
+  "url": "https://www.goethe.de/ins/in/en/sta/mum.html",
+  "sections": [
+   "culture"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "afmumbai",
+  "name": "Alliance Francaise Bombay",
+  "url": "https://bombay.afindia.org/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "mami",
+  "name": "MAMI",
+  "url": "https://www.mumbaifilmfestival.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "data",
+  "terms": "no ban found",
+  "reliability": "High (official)",
+  "one": true
+ },
+ {
+  "id": "royaloperahouse",
+  "name": "Royal Opera House Mumbai",
+  "url": "https://royaloperahouse.in/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "kommune",
+  "name": "Kommune (Spoken Fest)",
+  "url": "https://www.district.in/events/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "their own site wasn't found; kommune.in is a different company",
+  "reliability": "High (official)",
+  "skip": true
+ },
+ {
+  "id": "museumofsolutions",
+  "name": "Museum of Solutions",
+  "url": "https://www.museumofsolutions.in/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "treksandtrails",
+  "name": "Treks and Trails India",
+  "url": "https://www.treksandtrails.org/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "bhatakna",
+  "name": "Bhatakna",
+  "url": "https://www.bhatakna.com/",
+  "sections": [
+   "outdoors",
+   "ride"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "bnhs",
+  "name": "Bombay Natural History Society",
+  "url": "https://bnhs.org/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "not verified",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "bnhs-programme",
+  "name": "BNHS yearly programme, on India Wildlife News",
+  "url": "https://indiawildlifenews.com/wildlife-events/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "press",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "Good (checked against the dates BNHS published)"
+ },
+ {
+  "id": "sgnp",
+  "name": "Sanjay Gandhi National Park",
+  "url": "https://sgnp.maharashtra.gov.in/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "venue",
+  "area": "borivali",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "beachplease",
+  "name": "Beach Please India",
+  "url": "https://beachpleaseindia.com/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "projectmumbai",
+  "name": "Project Mumbai",
+  "url": "https://projectmumbai.org/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "aquasail",
+  "name": "Aquasail",
+  "url": "https://www.aquasailindia.com/",
+  "sections": [
+   "outdoors",
+   "wild"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "khakitours",
+  "name": "Khaki Tours",
+  "url": "https://khakitours.com/",
+  "sections": [
+   "outdoors",
+   "culture"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "indiahikes",
+  "name": "Indiahikes",
+  "url": "https://indiahikes.com/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "india",
+  "access": "search",
+  "terms": "refused",
+  "note": "Refused or failed for the reader, so it is not opened again",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "marinelife",
+  "name": "Marine Life of Mumbai",
+  "url": "https://www.marinelifeofmumbai.in/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "trekshitiz",
+  "name": "Trekshitiz",
+  "url": "https://trekshitiz.com/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "somewhr",
+  "name": "Somewhr",
+  "url": "https://somewhr.in/",
+  "sections": [
+   "wild"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "urbanaut",
+  "name": "Urbanaut",
+  "url": "https://urbanaut.app/city/mumbai",
+  "sections": [
+   "wild",
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "reliability": "Medium (second-hand)",
+  "note": "Its terms forbid robots and page-scraping"
+ },
+ {
+  "id": "trove",
+  "name": "Trove Experiences",
+  "url": "https://troveexperiences.com/",
+  "sections": [
+   "wild"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "timeleft",
+  "name": "Timeleft Mumbai",
+  "url": "https://timeleft.com/mumbai/",
+  "sections": [
+   "wild"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "data",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "frc-meetup",
+  "name": "Founders Running Club Mumbai (Meetup calendar)",
+  "url": "https://www.meetup.com/founders-running-club-mumbai/events/ical/",
+  "sections": [
+   "run",
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "feed",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "note": "Calendar feed allowed by robots.txt; the terms page refused to open",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "weekend-cyclists",
+  "name": "Cycling Weekenders (Meetup calendar)",
+  "url": "https://www.meetup.com/weekend-cyclists/events/ical/",
+  "sections": [
+   "ride"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "note": "This group's feed refused the reader",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "mumbai-weekend-events",
+  "name": "Mumbai Weekend Events (Meetup calendar)",
+  "url": "https://www.meetup.com/mumbai-weekend-events/events/ical/",
+  "sections": [
+   "ride",
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "feed",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "note": "Calendar feed allowed by robots.txt; the terms page refused to open",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "rambler",
+  "name": "Ramblers India (Meetup calendar)",
+  "url": "https://www.meetup.com/rambler/events/ical/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "feed",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "note": "Calendar feed allowed by robots.txt; the terms page refused to open",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "bitshala",
+  "name": "Bitshala (Meetup calendar)",
+  "url": "https://www.meetup.com/bitshala/events/ical/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "feed",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "note": "Calendar feed allowed by robots.txt; the terms page refused to open",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "wheresmyvibe-powai",
+  "name": "Where's My Vibe, Powai",
+  "url": "https://wheresmyvibe.com/mumbai/area/powai",
+  "sections": [
+   "after-dark",
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "powai",
+  "access": "search",
+  "terms": "bans bulk copying",
+  "note": "Good for discovering Powai events, then EVO links to the organiser",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "iitianvibes",
+  "name": "IITian Vibes fest guides",
+  "url": "https://iitianvibes.com/blog/mood-indigo-2026-iit-bombay-complete-guide/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "press",
+  "area": "india",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "eventfaqs",
+  "name": "EventFAQs",
+  "url": "https://in.eventfaqs.com/",
+  "sections": [
+   "after-dark",
+   "campus"
+  ],
+  "kind": "press",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "velocrush",
+  "name": "Velocrush India",
+  "url": "https://www.velocrushindia.com/",
+  "sections": [
+   "ride"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "bombaysb",
+  "name": "Bombay SB / Skate Supply India",
+  "url": "https://www.skatesupplyindia.com/blogs/news/skateparks-in-mumbai",
+  "sections": [
+   "skate"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "homegrown",
+  "name": "Homegrown",
+  "url": "https://homegrown.co.in/",
+  "sections": [
+   "culture",
+   "skate"
+  ],
+  "kind": "press",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "aitinkerers",
+  "name": "AI Tinkerers Mumbai",
+  "url": "https://mumbai.aitinkerers.org/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "data",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "iimb",
+  "name": "IIM Bangalore",
+  "url": "https://www.iimb.ac.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "institute",
+  "area": "india",
+  "mustMention": [
+   "Bangalore",
+   "IIM",
+   "Indian Institute of Management"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "iimcal",
+  "name": "IIM Calcutta",
+  "url": "https://www.iimcal.ac.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "institute",
+  "area": "india",
+  "mustMention": [
+   "Calcutta",
+   "IIM",
+   "Indian Institute of Management"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "surge-iitk",
+  "name": "SURGE, IIT Kanpur",
+  "url": "https://surge.iitk.ac.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "institute",
+  "area": "india",
+  "mustMention": [
+   "SURGE",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "nptel",
+  "name": "NPTEL and SWAYAM",
+  "url": "https://nptel.ac.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "institute",
+  "area": "india",
+  "mustMention": [
+   "NPTEL",
+   "SWAYAM"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "jioworld",
+  "name": "Jio World Drive",
+  "url": "https://www.jioworlddrive.com/",
+  "sections": [
+   "culture",
+   "wild"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "sine",
+  "name": "SINE, IIT Bombay startup incubator",
+  "url": "https://www.sineiitb.org/",
+  "sections": [
+   "build",
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "powai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "mustMention": [
+   "SINE",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)",
+  "note": "Its terms forbid scraping and automated data collection"
+ },
+ {
+  "id": "iitb-lists",
+  "name": "IIT Bombay's AI and data talks, and its short courses",
+  "url": "https://www.cep.iitb.ac.in/calendar27.html",
+  "sections": [
+   "campus",
+   "iit-iim"
+  ],
+  "kind": "institute",
+  "area": "powai",
+  "access": "page",
+  "terms": "no ban found",
+  "note": "Talks come from www.minds.iitb.ac.in. The course pages on portal.iitb.ac.in don't allow reading, so EVO only links to them",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true
+ },
+ {
+  "id": "iitb-som",
+  "name": "IIT Bombay's management school",
+  "url": "https://www.som.iitb.ac.in/events/",
+  "sections": [
+   "build",
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "powai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)",
+  "also": [
+   "https://www.som.iitb.ac.in/citadel/"
+  ]
+ },
+ {
+  "id": "dsse",
+  "name": "Desai Sethi School of Entrepreneurship, IIT Bombay",
+  "url": "https://www.dsse.iitb.ac.in/",
+  "sections": [
+   "build",
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "powai",
+  "mustMention": [
+   "Desai",
+   "Sethi",
+   "School",
+   "Entrepreneurship",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "social-offline",
+  "name": "SOCIAL (Powai, Malad, Khar and others)",
+  "url": "https://socialoffline.in/",
+  "sections": [
+   "after-dark",
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "powai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "reliability": "High (official)",
+  "note": "Its terms forbid data mining and robots"
+ },
+ {
+  "id": "skycity",
+  "name": "Sky City Mall, Borivali",
+  "url": "https://www.skycitymall.in/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "borivali",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "infiniti",
+  "name": "Infiniti Mall, Malad",
+  "url": "https://www.infinitimall.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "borivali",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "sfit",
+  "name": "St. Francis Institute of Technology, Borivali",
+  "url": "https://www.sfit.ac.in/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "borivali",
+  "mustMention": [
+   "Francis",
+   "Institute",
+   "Technology"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "tcet",
+  "name": "Thakur College of Engineering, Kandivali",
+  "url": "https://www.tcetmumbai.in/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "borivali",
+  "mustMention": [
+   "Thakur",
+   "College",
+   "Engineering"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "pagoda",
+  "name": "Global Vipassana Pagoda, Gorai",
+  "url": "https://www.globalpagoda.org/",
+  "sections": [
+   "outdoors",
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "borivali",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "allevents-borivali",
+  "name": "AllEvents: Borivali",
+  "url": "https://allevents.in/mumbai/borivali",
+  "sections": [
+   "culture",
+   "after-dark"
+  ],
+  "kind": "directory",
+  "area": "borivali",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "racesindia",
+  "name": "Races India: Mumbai",
+  "url": "https://www.racesindia.com/races/india/maharashtra/mumbai",
+  "sections": [
+   "run",
+   "ride",
+   "play"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "asiaruncalendar",
+  "name": "Asia Run Calendar",
+  "url": "https://www.asiaruncalendar.com/events/india",
+  "sections": [
+   "run"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "Medium (second-hand)",
+  "max": 30
+ },
+ {
+  "id": "joinrunclub",
+  "name": "Join Run Club",
+  "url": "https://joinrunclub.com/",
+  "sections": [
+   "run"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "reliability": "Medium (second-hand)",
+  "note": "Its terms forbid scraping outside its own API"
+ },
+ {
+  "id": "mumbaihikers",
+  "name": "Mumbai Hikers",
+  "url": "https://mumbaihikers.org/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "3arthouse",
+  "name": "3 Art House",
+  "url": "https://www.3arthouse.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "venue",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "thrillvana",
+  "name": "Thrillvana (Mumbai cycle rides)",
+  "url": "https://www.thrillvana.com/",
+  "sections": [
+   "ride",
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "tnt-ride",
+  "name": "Treks and Trails: midnight cycling",
+  "url": "https://www.treksandtrails.org/tours/mumbai-midnight-cycling-sobo-circuit",
+  "sections": [
+   "ride"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "tnt-sgnp",
+  "name": "Treks and Trails: cycling in Sanjay Gandhi National Park",
+  "url": "https://www.treksandtrails.org/tours/sanjay-gandhi-national-park-cycling",
+  "sections": [
+   "ride",
+   "outdoors"
+  ],
+  "kind": "organiser",
+  "area": "borivali",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "esummit-iitr",
+  "name": "E-Summit, IIT Roorkee",
+  "url": "https://esummit.in/",
+  "sections": [
+   "iit-iim",
+   "build"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "data",
+  "terms": "no ban found",
+  "mustMention": [
+   "E-Summit",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "udgam",
+  "name": "Udgam, IIT Guwahati",
+  "url": "https://www.udgamiitg.com/",
+  "sections": [
+   "iit-iim",
+   "build"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "mustMention": [
+   "Udgam",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "prometeo",
+  "name": "Prometeo, IIT Jodhpur",
+  "url": "https://www.prometeo.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "fest",
+  "area": "india",
+  "access": "browser",
+  "terms": "no terms page found",
+  "note": "Little text without JavaScript",
+  "mustMention": [
+   "Prometeo",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "spm-iimr",
+  "name": "Summer Programme in Management, IIM Ranchi",
+  "url": "https://iimranchi.ac.in/summer-program-in-management/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "institute",
+  "area": "india",
+  "mustMention": [
+   "Summer",
+   "Programme",
+   "Management",
+   "IIM",
+   "Indian Institute of Management"
+  ],
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "sfp-iitm",
+  "name": "Summer Fellowship, IIT Madras",
+  "url": "https://ssp.iitm.ac.in/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "institute",
+  "area": "india",
+  "access": "browser",
+  "terms": "no terms page found",
+  "note": "Little text without JavaScript",
+  "mustMention": [
+   "Summer",
+   "Fellowship",
+   "IIT",
+   "Indian Institute of Technology"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (first-hand)",
+  "id": "fossunited",
+  "name": "FOSS United",
+  "url": "https://fossunited.org/c/mumbai",
+  "sections": [
+   "build"
+  ],
+  "note": "Mumbai's own page. The group meets once a month, usually on a Saturday"
+ },
+ {
+  "kind": "fest",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (first-hand)",
+  "id": "fest-sites",
+  "name": "Official fest websites (49 fests)",
+  "url": "https://unstop.com/festivals",
+  "sections": [
+   "iit-iim",
+   "campus"
+  ],
+  "skip": true
+ },
+ {
+  "kind": "organiser",
+  "area": "india",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (first-hand)",
+  "id": "rollersurf",
+  "name": "Roller Surf India",
+  "url": "https://rollersurfindia.com/events/",
+  "sections": [
+   "skate"
+  ]
+ },
+ {
+  "kind": "fest",
+  "area": "mumbai",
+  "access": "browser",
+  "terms": "no terms page found",
+  "reliability": "High (first-hand)",
+  "id": "genvision",
+  "name": "Genvision, IIT Bombay",
+  "url": "https://www.bio.iitb.ac.in/genvision/",
+  "sections": [
+   "campus"
+  ],
+  "one": true
+ },
+ {
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "reliability": "High (first-hand)",
+  "id": "avid",
+  "name": "Avid Learning",
+  "url": "https://avidlearning.in/events-in-mumbai",
+  "sections": [
+   "culture"
+  ],
+  "note": "Its terms forbid spiders and robots"
+ },
+ {
+  "kind": "directory",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "Medium (second-hand)",
+  "id": "festivals-from-india",
+  "name": "Festivals From India",
+  "url": "https://www.festivalsfromindia.com/",
+  "sections": [
+   "culture"
+  ],
+  "note": "Each page gives the city and dates, but not the venue. Its 423 pages were read once on 26 December 2026. EVO now watches the 46 Mumbai festivals held lately, and opens every new page",
+  "skip": true,
+  "own": true
+ },
+ {
+  "kind": "press",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "reliability": "Medium (second-hand)",
+  "id": "discography",
+  "name": "Discography India, Mumbai concerts",
+  "url": "https://discography.in/articles/concerts-in-mumbai-2026",
+  "sections": [
+   "after-dark"
+  ],
+  "note": "Its terms forbid automated access and scraping"
+ },
+ {
+  "terms": "no terms page found",
+  "access": "page",
+  "id": "collegeevent",
+  "name": "CollegeEvent",
+  "url": "https://collegeevent.in/",
+  "sections": [
+   "campus",
+   "build"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "terms": "no ban found",
+  "access": "page",
+  "id": "altbollywood",
+  "name": "AltBollywood",
+  "url": "https://www.altbollywood.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "terms": "no ban found",
+  "access": "page",
+  "id": "fpj-education",
+  "name": "Free Press Journal, Education",
+  "url": "https://www.freepressjournal.in/education",
+  "sections": [
+   "campus"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "terms": "no ban found",
+  "access": "page",
+  "id": "codefest",
+  "name": "IICPC Global CodeFest",
+  "url": "https://codefest.iicpc.com/",
+  "sections": [
+   "iit-iim"
+  ],
+  "kind": "organiser",
+  "area": "india",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "nmims",
+  "name": "NMIMS",
+  "url": "https://www.nmims.edu/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "nmcollege",
+  "name": "Narsee Monjee College (NM)",
+  "url": "https://nmcollege.in/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "also": [
+   "https://nmcollege.in/college-festivals/umang"
+  ]
+ },
+ {
+  "id": "jaihind",
+  "name": "Jai Hind College",
+  "url": "https://www.jaihindcollege.com/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "hrcollege",
+  "name": "H.R. College",
+  "url": "https://www.hrcollege.edu/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "kccollege",
+  "name": "K.C. College",
+  "url": "https://kccollege.edu.in/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "sophia",
+  "name": "Sophia College",
+  "url": "https://www.sophiacollegemumbai.com/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "jbims",
+  "name": "JBIMS",
+  "url": "https://www.jbims.edu/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "ict",
+  "name": "ICT Mumbai",
+  "url": "https://www.ictmumbai.edu.in/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "nism",
+  "name": "NISM, the stock market regulator's institute",
+  "url": "https://www.nism.ac.in/",
+  "sections": [
+   "build"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "mustMention": [
+   "NISM",
+   "Securities Markets"
+  ],
+  "reliability": "High (official)"
+ },
+ {
+  "id": "mychess",
+  "name": "MyChess Events",
+  "url": "https://mychess.events/",
+  "sections": [
+   "play"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "access": "search",
+  "terms": "bans scraping",
+  "mustMention": [
+   "chess"
+  ],
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "nift",
+  "name": "NIFT Mumbai",
+  "url": "https://www.nift.ac.in/mumbai/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "reliability": "High (official)",
+  "note": "Its terms forbid spiders and robots"
+ },
+ {
+  "id": "mithibai",
+  "name": "Mithibai College",
+  "url": "https://mithibai.ac.in/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "somaiya",
+  "name": "K.J. Somaiya School of Engineering",
+  "url": "https://kjsce.somaiya.edu/en",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "ruia",
+  "name": "Ruia College",
+  "url": "https://www.ruiacollege.edu/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "tsec",
+  "name": "Thadomal Shahani Engineering College",
+  "url": "https://tsec.edu/",
+  "sections": [
+   "campus"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "college-calendars",
+  "name": "College yearly calendars (10 Mumbai colleges)",
+  "url": "https://kccollege.edu.in/academic-calendar/",
+  "sections": [
+   "campus",
+   "run"
+  ],
+  "kind": "institute",
+  "area": "mumbai",
+  "access": "page and PDF",
+  "terms": "no ban found",
+  "note": "Reads the calendar each college publishes once or twice a year. Four colleges upload a scanned picture, which has to be read by eye",
+  "reliability": "High (official)",
+  "skip": true
+ },
+ {
+  "id": "festradar",
+  "name": "FestRadar",
+  "url": "https://festradar-india.github.io/",
+  "sections": [
+   "campus",
+   "culture",
+   "build"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "access": "public data file",
+  "terms": "robots.txt allows everything",
+  "note": "A volunteer list, so its dates are shown as Reported",
+  "reliability": "Medium (second-hand)",
+  "skip": true
+ },
+ {
+  "id": "eventopia",
+  "name": "Eventopia, Mumbai colleges",
+  "url": "https://eventopia.in/events/city/mumbai",
+  "sections": [
+   "campus"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "cyphly",
+  "name": "Cyphly",
+  "url": "https://cyphly.com/en/events/city/mumbai",
+  "sections": [
+   "skate"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "note": "Breaking battles, cyphers and street dance sessions. robots.txt keeps AI training bots out, not readers like EVO",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "fatmarathoner",
+  "name": "FatMarathoner",
+  "url": "https://fatmarathoner.com/upcoming-marathons-mumbai/",
+  "sections": [
+   "run"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "note": "Its content is for private, non-commercial use, which this is. A second way to the races on sites that refuse EVO",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "striders",
+  "name": "Striders",
+  "url": "https://stridersevents.in/",
+  "sections": [
+   "run"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true
+ },
+ {
+  "id": "fyers",
+  "name": "FYERS events",
+  "url": "https://fyers.in/events",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "note": "Trading and investing meet-ups: Trade IQ, Algo Circle, options summits",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "devevents",
+  "name": "dev.events, Mumbai",
+  "url": "https://dev.events/AS/IN/Mumbai/tech",
+  "sections": [
+   "build"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "note": "Developer conferences",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "commudle",
+  "name": "Commudle",
+  "url": "https://www.commudle.com/events",
+  "sections": [
+   "build"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "access": "browser",
+  "terms": "no ban found",
+  "note": "Google developer groups and student tech communities",
+  "reliability": "Medium (organisers post their own events)"
+ },
+ {
+  "id": "wordcamp-mumbai",
+  "name": "WordCamp Mumbai 2027",
+  "url": "https://mumbai.wordcamp.org/2027/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "one": true
+ },
+ {
+  "id": "mcw",
+  "name": "Mumbai Climate Week 2027",
+  "url": "https://www.mumbaiclimateweek.com/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "one": true,
+  "venue": "Jio World Convention Centre, BKC"
+ },
+ {
+  "id": "mumbaitechweek",
+  "name": "Mumbai Tech Week",
+  "url": "https://mumbaitechweek.com/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "note": "No 2027 dates yet; read every night so they show up the day they are announced",
+  "reliability": "High (official)",
+  "one": true
+ },
+ {
+  "id": "internshala",
+  "name": "Internshala competitions",
+  "url": "https://internshala.com/competitions/",
+  "sections": [
+   "build"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "access": "search",
+  "terms": "bans automated reading",
+  "note": "Found through web search only, then linked",
+  "reliability": "Medium (second-hand)",
+  "skip": true
+ },
+ {
+  "id": "passly",
+  "name": "Passly",
+  "url": "https://www.passly.in/concerts-in-mumbai",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "note": "A ticket resale site, so EVO wouldn't send you there to buy anyway",
+  "reliability": "Low (resale)",
+  "skip": true
+ },
+ {
+  "id": "secretmumbai",
+  "name": "Secret Mumbai",
+  "url": "https://secretmumbai.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "press",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "note": "Run by Fever, whose terms forbid programs",
+  "reliability": "Medium (second-hand)",
+  "skip": true
+ },
+ {
+  "id": "ongoing",
+  "name": "Ongoing",
+  "url": "https://ongoing.in/mumbai",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refuses programs (429)",
+  "reliability": "Medium (second-hand)",
+  "skip": true
+ },
+ {
+  "id": "oazis",
+  "name": "Oazis",
+  "url": "https://oazis.app/en",
+  "sections": [
+   "after-dark"
+  ],
+  "kind": "directory",
+  "area": "india",
+  "access": "search",
+  "terms": "refuses programs (403)",
+  "reliability": "Medium (second-hand)",
+  "skip": true
+ },
+ {
+  "id": "mumbaifeed",
+  "name": "MumbaiFeed",
+  "url": "https://mumbaifeed.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "not known yet",
+  "note": "Didn't answer on 25 December 2026. EVO tries again every night",
+  "reliability": "Medium (second-hand)"
+ },
+ {
+  "id": "hackathonradar",
+  "name": "HackathonRadar",
+  "url": "https://www.hackathonradar.com/discover/mumbai",
+  "sections": [
+   "build"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading without permission",
+  "reliability": "Medium (second-hand)",
+  "skip": true
+ },
+ {
+  "id": "mumbaibuilds",
+  "name": "Mumbai Builds 2027",
+  "url": "https://www.mumbaibuilds.tech/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "High (official)",
+  "one": true,
+  "skip": true,
+  "note": "Typed in from its own page with every date. EVO checks the page again each night"
+ },
+ {
+  "id": "techsnap",
+  "name": "Techsnap Events",
+  "url": "https://techsnap.in/events/city/mumbai",
+  "sections": [
+   "build"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "public data file",
+  "terms": "offers its data to programs under CC BY 4.0, with a link back",
+  "note": "Also carries KonfHub and Eventbrite listings, which don't let EVO read them. Its pages are never opened, only the two data files it offers",
+  "reliability": "Medium (second-hand)",
+  "skip": true,
+  "own": true
+ },
+ {
+  "id": "tedx",
+  "name": "TED's list of TEDx events",
+  "url": "https://www.ted.com/tedx/events",
+  "sections": [
+   "campus",
+   "iit-iim"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "note": "The official list of every licensed TEDx event, with its day and whether the public may come. It covers Mumbai's colleges, and the IITs and IIMs elsewhere",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true
+ },
+ {
+  "id": "cfa",
+  "name": "CFA Society India",
+  "url": "https://cfasocietyindia.org/events/",
+  "sections": [
+   "build"
+  ],
+  "kind": "organiser",
+  "area": "india",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)"
+ },
+ {
+  "id": "circlechess",
+  "name": "CircleChess",
+  "url": "https://circlechess.com/events/tournaments/Maharashtra",
+  "sections": [
+   "play"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "note": "Chess tournaments you can enter alone. Age groups and women-only draws are left out",
+  "reliability": "Medium (second-hand)",
+  "skip": true,
+  "own": true
+ },
+ {
+  "id": "allai",
+  "name": "AllAI Events",
+  "url": "https://allai.events/events/india/mumbai",
+  "sections": [
+   "build"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "note": "A directory of AI events. It allows reading, but its text is written by a machine and it shows a price of 0 when it doesn't know the price, so its events aren't copied into EVO",
+  "reliability": "Medium (second-hand)",
+  "skip": true
+ },
+ {
+  "id": "alldaymusic",
+  "name": "All Day Music Club",
+  "url": "https://www.alldaymusic.club/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "note": "Its terms don't allow copying by programs without written permission. The same concerts come in through District, Mumbai2Go and Rolling Stone",
+  "reliability": "Low (resale)",
+  "skip": true
+ },
+ {
+  "id": "hypebot",
+  "name": "Hypebot concerts",
+  "url": "https://concerts.hypebot.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "note": "It runs on Bandsintown, whose terms don't allow programs",
+  "reliability": "Low (resale)",
+  "skip": true
+ },
+ {
+  "id": "tripsapien",
+  "name": "TripSapien",
+  "url": "https://www.tripsapien.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "note": "Its terms don't allow automated visits",
+  "reliability": "Low (resale)",
+  "skip": true
+ },
+ {
+  "id": "eventsaroundme",
+  "name": "Events Around Me",
+  "url": "https://eventsaroundme.in/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "note": "Its terms don't allow copying by programs without permission",
+  "reliability": "Low (resale)",
+  "skip": true
+ },
+ {
+  "id": "eventworld",
+  "name": "EventWorld",
+  "url": "https://www.eventworld.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "note": "It refuses programs (403)",
+  "reliability": "Low (resale)",
+  "skip": true
+ },
+ {
+  "id": "thumpn",
+  "name": "Thumpn",
+  "url": "https://thumpn.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automated reading",
+  "note": "Its terms page refuses programs (403), so EVO leaves the site alone",
+  "reliability": "Low (resale)",
+  "skip": true
+ },
+ {
+  "id": "mumbai2go",
+  "name": "Mumbai2Go",
+  "url": "https://mumbai2go.in/",
+  "sections": [
+   "culture",
+   "after-dark",
+   "build",
+   "run",
+   "outdoors",
+   "wild"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "robots.txt allows its listings, with credit",
+  "reliability": "Medium (second-hand)",
+  "skip": true,
+  "own": true,
+  "note": "Also carries BookMyShow, SortMyScene and AllEvents listings, which don't let EVO read them"
+ },
+ {
+  "id": "theatreguide",
+  "name": "India Theatre Guide",
+  "url": "https://indiatheatreguide.com/dramas/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "Medium (second-hand)",
+  "skip": true,
+  "own": true,
+  "note": "Plays with their story, writer, director, cast and every show"
+ },
+ {
+  "id": "rolling-stone",
+  "name": "Rolling Stone India",
+  "url": "https://rollingstoneindia.com/",
+  "sections": [
+   "culture",
+   "after-dark"
+  ],
+  "kind": "press",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no terms page found",
+  "reliability": "Medium (second-hand)",
+  "skip": true,
+  "own": true,
+  "note": "Tour and festival news. EVO keeps the facts and links back"
+ },
+ {
+  "id": "mumbai-hikers",
+  "name": "Mumbai Hikers (Meetup)",
+  "url": "https://www.meetup.com/mumbai-hikers/",
+  "sections": [
+   "outdoors"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "producttank",
+  "name": "ProductTank Mumbai (Meetup)",
+  "url": "https://www.meetup.com/producttank-mumbai/",
+  "sections": [
+   "build"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "mumbai-business",
+  "name": "Mumbai Business Meetup (Meetup)",
+  "url": "https://www.meetup.com/mumbai-business-meetup-business-network/",
+  "sections": [
+   "build"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "mumbai-genai",
+  "name": "Mumbai AI and GenAI developers (Meetup)",
+  "url": "https://www.meetup.com/mumbai-ai-genai-llms-developer-group/",
+  "sections": [
+   "build"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "mumbai-python",
+  "name": "Mumbai Python Meetup (Meetup)",
+  "url": "https://www.meetup.com/mumbai-python-meetup/",
+  "sections": [
+   "build"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "gittogether",
+  "name": "GitTogether Mumbai (Meetup)",
+  "url": "https://www.meetup.com/gittogether-mumbai/",
+  "sections": [
+   "build"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "mumbai-startups",
+  "name": "Mumbai High Tech Startups (Meetup)",
+  "url": "https://www.meetup.com/mumbai-high-tech-startups-meetup/",
+  "sections": [
+   "build"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "algo-quant",
+  "name": "Algo and Quant Trading (Meetup)",
+  "url": "https://www.meetup.com/algo-and-quant-trading/",
+  "sections": [
+   "build"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "board-gamers",
+  "name": "Mumbai Board Gamers on Meetup",
+  "url": "https://www.meetup.com/MumbaiBoardGamers/",
+  "sections": [
+   "play"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "primewise",
+  "name": "Primewise Founders Club on Meetup",
+  "url": "https://www.meetup.com/primewise-founders-club-mumbai/",
+  "sections": [
+   "build"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "music-jammin",
+  "name": "Music Jammin Mumbai on Meetup",
+  "url": "https://www.meetup.com/musicjamminmumbai/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "afterthat",
+  "name": "AfterThat Events on Meetup",
+  "url": "https://www.meetup.com/afterthatevents/",
+  "sections": [
+   "wild"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "claude-code-mumbai",
+  "name": "Claude Code Community Mumbai on Meetup",
+  "url": "https://www.meetup.com/claude-code-community-meetup-mumbai/",
+  "sections": [
+   "build"
+  ],
+  "kind": "community",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "bans only commercial copying; robots.txt allows the calendar feed",
+  "reliability": "High (official)",
+  "skip": true,
+  "own": true,
+  "note": "Read through the group's public calendar feed"
+ },
+ {
+  "id": "meraevents",
+  "name": "MeraEvents",
+  "url": "https://www.meraevents.com/mumbai-events",
+  "sections": [
+   "build",
+   "culture"
+  ],
+  "kind": "ticketing",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (seller)"
+ },
+ {
+  "id": "happeningnext",
+  "name": "HappeningNext",
+  "url": "https://happeningnext.com/mumbai",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "Medium (second-hand)",
+  "note": "Its listings come from AllEvents, whose terms ban programs"
+ },
+ {
+  "id": "10times",
+  "name": "10times",
+  "url": "https://10times.com/mumbai-in",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "reliability": "Medium (second-hand)",
+  "note": "Blocks automated reading"
+ },
+ {
+  "id": "explara",
+  "name": "Explara",
+  "url": "https://in.explara.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "Medium (second-hand)",
+  "note": "Its terms ban robots"
+ },
+ {
+  "id": "ticketnew",
+  "name": "TicketNew",
+  "url": "https://www.ticketnew.com/",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "bans automation",
+  "reliability": "Medium (second-hand)",
+  "note": "Mostly films. Its terms ban robots"
+ },
+ {
+  "id": "posh",
+  "name": "Posh",
+  "url": "https://posh.vip/c/mumbai",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "reliability": "Medium (second-hand)",
+  "note": "Answers with a block"
+ },
+ {
+  "id": "jambase",
+  "name": "JamBase",
+  "url": "https://www.jambase.com/concerts/in-mumbai",
+  "sections": [
+   "culture"
+  ],
+  "kind": "directory",
+  "area": "mumbai",
+  "access": "search",
+  "terms": "refused",
+  "reliability": "Medium (second-hand)",
+  "note": "Answers with a block"
+ },
+ {
+  "id": "hyfit",
+  "name": "HyFit Games Mumbai",
+  "url": "https://www.hyfitgames.com/find-your-race/mumbai-mar-2027",
+  "sections": [
+   "play"
+  ],
+  "kind": "organiser",
+  "area": "mumbai",
+  "access": "page",
+  "terms": "no ban found",
+  "reliability": "High (official)",
+  "one": true
+ }
+]

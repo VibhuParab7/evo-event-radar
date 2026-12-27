@@ -1,0 +1,429 @@
+{
+ "iitb": {
+  "name": "IIT Bombay",
+  "city": "Mumbai",
+  "tier": 1,
+  "at": [
+   19.1334,
+   72.9133
+  ]
+ },
+ "iitd": {
+  "name": "IIT Delhi",
+  "city": "New Delhi",
+  "tier": 1,
+  "at": [
+   28.545,
+   77.1926
+  ],
+  "hindi": "नई दिल्ली"
+ },
+ "iitm": {
+  "name": "IIT Madras",
+  "city": "Chennai",
+  "tier": 1,
+  "at": [
+   12.9915,
+   80.2337
+  ],
+  "script": "சென்னை",
+  "hindi": "चेन्नई"
+ },
+ "iitk": {
+  "name": "IIT Kanpur",
+  "city": "Kanpur",
+  "tier": 1,
+  "at": [
+   26.5123,
+   80.2329
+  ],
+  "hindi": "कानपुर"
+ },
+ "iitkgp": {
+  "name": "IIT Kharagpur",
+  "city": "Kharagpur",
+  "tier": 1,
+  "at": [
+   22.3149,
+   87.3105
+  ],
+  "script": "খড়্গপুর",
+  "hindi": "खड़गपुर"
+ },
+ "iitr": {
+  "name": "IIT Roorkee",
+  "city": "Roorkee",
+  "tier": 1,
+  "at": [
+   29.8649,
+   77.8966
+  ],
+  "hindi": "रुड़की"
+ },
+ "iitg": {
+  "name": "IIT Guwahati",
+  "city": "Guwahati",
+  "tier": 1,
+  "at": [
+   26.1878,
+   91.6916
+  ],
+  "script": "গুৱাহাটী",
+  "hindi": "गुवाहाटी"
+ },
+ "iitbhu": {
+  "name": "IIT BHU",
+  "city": "Varanasi",
+  "tier": 1,
+  "at": [
+   25.2623,
+   82.9894
+  ],
+  "hindi": "वाराणसी"
+ },
+ "iima": {
+  "name": "IIM Ahmedabad",
+  "city": "Ahmedabad",
+  "tier": 1,
+  "at": [
+   23.0317,
+   72.5373
+  ],
+  "script": "અમદાવાદ",
+  "hindi": "अहमदाबाद"
+ },
+ "iimb": {
+  "name": "IIM Bangalore",
+  "city": "Bengaluru",
+  "tier": 1,
+  "at": [
+   12.8955,
+   77.601
+  ],
+  "script": "ಬೆಂಗಳೂರು",
+  "hindi": "बेंगलूरु"
+ },
+ "iimc": {
+  "name": "IIM Calcutta",
+  "city": "Kolkata",
+  "tier": 1,
+  "at": [
+   22.4446,
+   88.3042
+  ]
+ },
+ "iiml": {
+  "name": "IIM Lucknow",
+  "city": "Lucknow",
+  "tier": 1,
+  "at": [
+   26.939,
+   80.889
+  ],
+  "hindi": "लखनऊ"
+ },
+ "iimk": {
+  "name": "IIM Kozhikode",
+  "city": "Kozhikode",
+  "tier": 1,
+  "at": [
+   11.2948,
+   75.874
+  ],
+  "script": "കൊച്ചി",
+  "hindi": "कोच्चि"
+ },
+ "iimi": {
+  "name": "IIM Indore",
+  "city": "Indore",
+  "tier": 1,
+  "at": [
+   22.6229,
+   75.7978
+  ]
+ },
+ "iith": {
+  "name": "IIT Hyderabad",
+  "city": "Hyderabad",
+  "tier": 2,
+  "at": [
+   17.5946,
+   78.123
+  ],
+  "script": "హైదరాబాద్",
+  "hindi": "हैदराबाद"
+ },
+ "iitgn": {
+  "name": "IIT Gandhinagar",
+  "city": "Gandhinagar",
+  "tier": 2,
+  "at": [
+   23.2156,
+   72.685
+  ]
+ },
+ "iiti": {
+  "name": "IIT Indore",
+  "city": "Indore",
+  "tier": 2,
+  "at": [
+   22.5204,
+   75.9207
+  ]
+ },
+ "iitrpr": {
+  "name": "IIT Ropar",
+  "city": "Rupnagar",
+  "tier": 2,
+  "at": [
+   30.9686,
+   76.4733
+  ]
+ },
+ "iitp": {
+  "name": "IIT Patna",
+  "city": "Patna",
+  "tier": 2,
+  "at": [
+   25.5356,
+   84.8513
+  ]
+ },
+ "iitbbs": {
+  "name": "IIT Bhubaneswar",
+  "city": "Bhubaneswar",
+  "tier": 2,
+  "at": [
+   20.1487,
+   85.6713
+  ]
+ },
+ "iitmandi": {
+  "name": "IIT Mandi",
+  "city": "Mandi",
+  "tier": 2,
+  "at": [
+   31.7754,
+   76.9861
+  ]
+ },
+ "iitj": {
+  "name": "IIT Jodhpur",
+  "city": "Jodhpur",
+  "tier": 2,
+  "at": [
+   26.471,
+   73.1134
+  ],
+  "hindi": "जोधपुर"
+ },
+ "iitism": {
+  "name": "IIT (ISM) Dhanbad",
+  "city": "Dhanbad",
+  "tier": 2,
+  "at": [
+   23.8143,
+   86.4412
+  ]
+ },
+ "iittp": {
+  "name": "IIT Tirupati",
+  "city": "Tirupati",
+  "tier": 2,
+  "at": [
+   13.7167,
+   79.5966
+  ]
+ },
+ "iitpkd": {
+  "name": "IIT Palakkad",
+  "city": "Palakkad",
+  "tier": 2,
+  "at": [
+   10.8075,
+   76.7277
+  ]
+ },
+ "iitgoa": {
+  "name": "IIT Goa",
+  "city": "Ponda",
+  "tier": 2,
+  "at": [
+   15.4226,
+   73.98
+  ]
+ },
+ "iitbhilai": {
+  "name": "IIT Bhilai",
+  "city": "Bhilai",
+  "tier": 2,
+  "at": [
+   21.248,
+   81.319
+  ]
+ },
+ "iitjammu": {
+  "name": "IIT Jammu",
+  "city": "Jammu",
+  "tier": 2,
+  "at": [
+   32.803,
+   74.893
+  ]
+ },
+ "iitdh": {
+  "name": "IIT Dharwad",
+  "city": "Dharwad",
+  "tier": 2,
+  "at": [
+   15.488,
+   74.934
+  ]
+ },
+ "iimm": {
+  "name": "IIM Mumbai",
+  "city": "Mumbai",
+  "tier": 2,
+  "at": [
+   19.1339,
+   72.8986
+  ]
+ },
+ "iims": {
+  "name": "IIM Shillong",
+  "city": "Shillong",
+  "tier": 2,
+  "at": [
+   25.541,
+   91.929
+  ]
+ },
+ "iimr": {
+  "name": "IIM Rohtak",
+  "city": "Rohtak",
+  "tier": 2,
+  "at": [
+   28.86,
+   76.62
+  ],
+  "hindi": "रोहतक"
+ },
+ "iimranchi": {
+  "name": "IIM Ranchi",
+  "city": "Ranchi",
+  "tier": 2,
+  "at": [
+   23.33,
+   85.3
+  ],
+  "hindi": "राँची"
+ },
+ "iimraipur": {
+  "name": "IIM Raipur",
+  "city": "Raipur",
+  "tier": 2,
+  "at": [
+   21.128,
+   81.766
+  ]
+ },
+ "iimt": {
+  "name": "IIM Tiruchirappalli",
+  "city": "Tiruchirappalli",
+  "tier": 2,
+  "at": [
+   10.663,
+   78.744
+  ]
+ },
+ "iimkashipur": {
+  "name": "IIM Kashipur",
+  "city": "Kashipur",
+  "tier": 2,
+  "at": [
+   29.21,
+   78.962
+  ]
+ },
+ "iimu": {
+  "name": "IIM Udaipur",
+  "city": "Udaipur",
+  "tier": 2,
+  "at": [
+   24.544,
+   73.647
+  ]
+ },
+ "iimn": {
+  "name": "IIM Nagpur",
+  "city": "Nagpur",
+  "tier": 2,
+  "at": [
+   21.066,
+   79.024
+  ]
+ },
+ "iimv": {
+  "name": "IIM Visakhapatnam",
+  "city": "Visakhapatnam",
+  "tier": 2,
+  "at": [
+   17.884,
+   83.374
+  ]
+ },
+ "iimamritsar": {
+  "name": "IIM Amritsar",
+  "city": "Amritsar",
+  "tier": 2,
+  "at": [
+   31.634,
+   74.872
+  ]
+ },
+ "iimbg": {
+  "name": "IIM Bodh Gaya",
+  "city": "Bodh Gaya",
+  "tier": 2,
+  "at": [
+   24.696,
+   84.991
+  ]
+ },
+ "iimsirmaur": {
+  "name": "IIM Sirmaur",
+  "city": "Paonta Sahib",
+  "tier": 2,
+  "at": [
+   30.44,
+   77.624
+  ]
+ },
+ "iimsambalpur": {
+  "name": "IIM Sambalpur",
+  "city": "Sambalpur",
+  "tier": 2,
+  "at": [
+   21.42,
+   83.9
+  ]
+ },
+ "iimjammu": {
+  "name": "IIM Jammu",
+  "city": "Jammu",
+  "tier": 2,
+  "at": [
+   32.8,
+   74.89
+  ]
+ },
+ "iimg": {
+  "name": "IIM Guwahati",
+  "city": "Guwahati",
+  "tier": 2,
+  "at": [
+   26.144,
+   91.736
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+# A list written by a scan is taken whole. Mixing lines from two scans would break it.
+data/*.json -merge
+# This one is edited by hand, so changes from both sides are kept.
+data/sources.json merge

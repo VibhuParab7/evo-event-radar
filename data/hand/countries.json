@@ -1,0 +1,3587 @@
+[
+ {
+  "country": "Switzerland",
+  "code": "CH",
+  "region": "Europe",
+  "currency": "CHF",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 3100,
+    "currency": "INR",
+    "text": "about ₹3,100 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 48000,
+   "usual": 58000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.lufthansa.com/lhg/in/en/o-d/cy-cy/mumbai-zurich",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 59,
+   "currency": "CHF",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 42,
+   "currency": "CHF",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 6,
+   "currency": "CHF",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Germany",
+  "code": "DE",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts. A stay over 90 days needs a German national visa.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 45000,
+   "usual": 60000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.lufthansa.com/xx/en/flights/flight-mumbai-munich",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 27,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 24,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 6,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Austria",
+  "code": "AT",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 45000,
+   "usual": 60000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.airindia.com/en-in/book-flights/mumbai-to-austria-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 29,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 28,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 5,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "France",
+  "code": "FR",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 45000,
+   "usual": 58000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://etihad.com/en/flights/flights-from-mumbai-to-paris",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 40,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 27,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 4,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Italy",
+  "code": "IT",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 40000,
+   "usual": 55000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.etihad.com/en-in/flights/flights-from-mumbai-to-rome",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 42,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 27,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 3,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Netherlands",
+  "code": "NL",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 44000,
+   "usual": 56000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.etihad.com/en/flights/flights-from-mumbai-to-amsterdam",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 23,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 26,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 6,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "United Kingdom",
+  "code": "GB",
+  "region": "UK and Ireland",
+  "currency": "GBP",
+  "visa": {
+   "need": "visa",
+   "name": "Standard Visitor visa",
+   "fee": {
+    "amount": 135,
+    "currency": "GBP",
+    "text": "135 pounds"
+   },
+   "takes": "Usually 3 weeks. You can apply up to 3 months before travel.",
+   "line": "Apply online before you travel. Study of up to 6 months is allowed on this visa; work and most internships are not.",
+   "url": "https://www.gov.uk/standard-visitor",
+   "days": 28
+  },
+  "flight": {
+   "low": 55000,
+   "usual": 68000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.lufthansa.com/lhg/gb/en/o-d/cy-cy/mumbai-london",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 26,
+   "currency": "GBP",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 29,
+   "currency": "GBP",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 5,
+   "currency": "GBP",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://www.gov.uk/standard-visitor",
+    "official": true
+   },
+   {
+    "name": "UK visa processing times",
+    "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+    "official": true
+   },
+   {
+    "name": "Immigration Rules: visitor permitted activities",
+    "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-permitted-activities",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "United States",
+  "code": "US",
+  "region": "North America",
+  "currency": "USD",
+  "visa": {
+   "need": "visa",
+   "name": "Visitor visa (B1/B2)",
+   "fee": {
+    "amount": 185,
+    "currency": "USD",
+    "text": "185 US dollars"
+   },
+   "takes": "About 7 months for a visitor interview in Mumbai, and about 3 months for a student or exchange visa (State Department table of 18 December 2026).",
+   "line": "You need an interview, and the queue is long. If you want trips to the US next year, ask for the visitor visa early: it does not need an invitation. A course for credit or a paid placement needs a student or exchange visa, which needs papers from the host.",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+   "days": 230,
+   "studyDays": 100,
+   "asOf": "2026-12-18"
+  },
+  "flight": {
+   "low": 75000,
+   "usual": 95000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.lufthansa.com/lhg/in/en/o-d/cy-cy/mumbai-new-york",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 55,
+   "currency": "USD",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 30,
+   "currency": "USD",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 6,
+   "currency": "USD",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+    "official": true
+   },
+   {
+    "name": "US visa appointment wait times",
+    "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+    "official": true
+   }
+  ],
+  "sure": "medium"
+ },
+ {
+  "country": "Canada",
+  "code": "CA",
+  "region": "North America",
+  "currency": "CAD",
+  "visa": {
+   "need": "visa",
+   "name": "Visitor visa (temporary resident visa)",
+   "fee": {
+    "amount": 185,
+    "currency": "CAD",
+    "text": "185 Canadian dollars"
+   },
+   "takes": "About 5 weeks from India (34 to 36 days in December 2026), plus time to give biometrics.",
+   "line": "Apply online, then give fingerprints and a photo at a visa centre. The CAD 185 is a CAD 100 fee plus CAD 85 biometrics.",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html",
+   "days": 45
+  },
+  "flight": {
+   "low": 80000,
+   "usual": 100000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.expedia.co.in/lp/flights/bom/yyz/mumbai-to-toronto",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 46,
+   "currency": "CAD",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 38,
+   "currency": "CAD",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 7,
+   "currency": "CAD",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Hong Kong",
+  "code": "HK",
+  "region": "East Asia",
+  "currency": "HKD",
+  "visa": {
+   "need": "register",
+   "name": "Pre-arrival registration for Indians",
+   "fee": {
+    "amount": 0,
+    "text": "Free"
+   },
+   "takes": "Online, usually at once.",
+   "line": "Free online registration, valid 6 months, stays up to 14 days. A longer stay, study, training or work needs a visa.",
+   "url": "https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_indian_nationals.html",
+   "days": 3
+  },
+  "flight": {
+   "low": 30000,
+   "usual": 42000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://flights.cathaypacific.com/destinations/en_NL/flights-from-mumbai-to-hong-kong-sar",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 216,
+   "currency": "HKD",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 171,
+   "currency": "HKD",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 5,
+   "currency": "HKD",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_indian_nationals.html",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "China",
+  "code": "CN",
+  "region": "East Asia",
+  "currency": "CNY",
+  "visa": {
+   "need": "visa",
+   "name": "China visa (F for academic visits, X2 for study up to 180 days)",
+   "fee": {
+    "amount": 2900,
+    "currency": "INR",
+    "text": "₹2,900"
+   },
+   "takes": "About 4 working days or more; check the Mumbai office. Apply a month before.",
+   "line": "Fill the online form first. You need an invitation letter. Reduced fee runs until 31 December 2027; short visas need no fingerprints.",
+   "url": "https://in.china-embassy.gov.cn/eng/lsfw/qz/",
+   "days": 20
+  },
+  "flight": {
+   "low": 32000,
+   "usual": 45000,
+   "text": "Return, economy; rough estimate, no published Mumbai to Shanghai fare found",
+   "url": "https://www.airindia.com/en-in/book-flights/mumbai-to-shanghai-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 128,
+   "currency": "CNY",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 98,
+   "currency": "CNY",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 10,
+   "currency": "CNY",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://in.china-embassy.gov.cn/eng/lsfw/qz/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Taiwan",
+  "code": "TW",
+  "region": "East Asia",
+  "currency": "TWD",
+  "perRupee": 2.815,
+  "visa": {
+   "need": "visa",
+   "name": "Visitor visa from the Taipei office (TECC)",
+   "fee": {
+    "amount": 3800,
+    "currency": "INR",
+    "text": "₹3,800 for one entry, from the Taipei office's page for India"
+   },
+   "takes": "About 1 to 2 weeks; apply a month before.",
+   "line": "Indians can use the eVisa only in narrow cases, such as a government-backed event with an E-code. Otherwise apply for a visitor visa; ask the Taipei Economic and Cultural Center for the fee.",
+   "url": "https://www.roc-taiwan.org/in_en/post/2136.html",
+   "days": 21
+  },
+  "flight": {
+   "low": 35000,
+   "usual": 48000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.singaporeair.com/in/en/plan-travel/destinations/flights-from-mumbai-to-taipei/",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 463,
+   "currency": "TWD",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 244,
+   "currency": "TWD",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 40,
+   "currency": "TWD",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://www.roc-taiwan.org/in_en/post/2136.html",
+    "official": true
+   },
+   {
+    "name": "Bureau of Consular Affairs: eVisa",
+    "url": "https://www.boca.gov.tw/fp-181-8051-69fbd-2.html",
+    "official": true
+   }
+  ],
+  "sure": "low"
+ },
+ {
+  "country": "Japan",
+  "code": "JP",
+  "region": "East Asia",
+  "currency": "JPY",
+  "visa": {
+   "need": "visa",
+   "name": "Short-term stay visa",
+   "fee": {
+    "amount": 500,
+    "currency": "INR",
+    "text": "₹500"
+   },
+   "service": {
+    "amount": 800,
+    "currency": "INR",
+    "text": "about ₹800 for the visa centre"
+   },
+   "takes": "About 1 week; apply 3 to 4 weeks before.",
+   "line": "From 1 July 2026 the fee for Indians is INR 500 plus the VFS charge. Since 20 April 2026 Mumbai applications go through VFS.",
+   "url": "https://www.in.emb-japan.go.jp/itpr_en/visa.html",
+   "days": 14
+  },
+  "flight": {
+   "low": 45000,
+   "usual": 75000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.ana.co.jp/plan-book/en-in/flights-from-mumbai-to-tokyo",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 4392,
+   "currency": "JPY",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 2772,
+   "currency": "JPY",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 400,
+   "currency": "JPY",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://www.in.emb-japan.go.jp/itpr_en/visa.html",
+    "official": true
+   },
+   {
+    "name": "Consulate General of Japan in Mumbai",
+    "url": "https://www.mumbai.in.emb-japan.go.jp/itpr_en/visa_information.html",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "South Korea",
+  "code": "KR",
+  "region": "East Asia",
+  "currency": "KRW",
+  "visa": {
+   "need": "visa",
+   "name": "C-3 short-term visa",
+   "fee": {
+    "amount": 3400,
+    "currency": "INR",
+    "text": "₹3,400"
+   },
+   "takes": "About 10 days; apply at least a month before.",
+   "line": "Since 1 October 2026 Mumbai applications go through a designated agency. Fees went up on 3 August 2026, so check the current table.",
+   "url": "https://overseas.mofa.go.kr/in-mumbai-en/brd/m_1978/list.do",
+   "days": 25
+  },
+  "flight": {
+   "low": 40000,
+   "usual": 60000,
+   "text": "Return, economy; rough estimate",
+   "url": "https://www.airindia.com/en-in/book-flights/mumbai-to-seoul-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 31172,
+   "currency": "KRW",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 19440,
+   "currency": "KRW",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 2500,
+   "currency": "KRW",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://overseas.mofa.go.kr/in-mumbai-en/brd/m_1978/list.do",
+    "official": true
+   }
+  ],
+  "sure": "low"
+ },
+ {
+  "country": "Singapore",
+  "code": "SG",
+  "region": "South East Asia",
+  "currency": "SGD",
+  "visa": {
+   "need": "e-visa",
+   "name": "Entry visa through an authorised agent",
+   "fee": {
+    "amount": 2100,
+    "currency": "INR",
+    "text": "₹2,100"
+   },
+   "service": {
+    "amount": 1300,
+    "currency": "INR",
+    "text": "up to ₹1,300 for the agent"
+   },
+   "takes": "3 to 5 working days. Apply within 30 days before arrival.",
+   "line": "Apply through an authorised visa agent. You need a letter of introduction from a local contact, or one your own embassy issues.",
+   "url": "https://new-delhi.mfa.gov.sg/consular-services/visa-information/",
+   "days": 10
+  },
+  "flight": {
+   "low": 20000,
+   "usual": 30000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.singaporeair.com/en-in/flights-from-mumbai-to-singapore-sg",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 41,
+   "currency": "SGD",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 29,
+   "currency": "SGD",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 3,
+   "currency": "SGD",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://new-delhi.mfa.gov.sg/consular-services/visa-information/",
+    "official": true
+   }
+  ],
+  "sure": "medium"
+ },
+ {
+  "country": "Malaysia",
+  "code": "MY",
+  "region": "South East Asia",
+  "currency": "MYR",
+  "visa": {
+   "need": "e-visa",
+   "name": "Malaysia eVISA (visa-free entry ends on 31 December 2026)",
+   "fee": {
+    "amount": 155,
+    "currency": "MYR",
+    "text": "RM 50 for the visa and RM 105 for processing, as news and travel sites report it"
+   },
+   "takes": "About 2 to 7 working days, as reported. Apply 3 to 4 weeks before.",
+   "line": "New from 1 January 2027: Indians need a visa before they arrive. Apply on the MyVISA site, which the immigration department says is the only official one.",
+   "url": "https://malaysiavisa.imi.gov.my/",
+   "days": 14
+  },
+  "flight": {
+   "low": 21000,
+   "usual": 28000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.singaporeair.com/en-in/flights-to-kuala-lumpur",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 25,
+   "currency": "MYR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 52,
+   "currency": "MYR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 4,
+   "currency": "MYR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://malaysiavisa.imi.gov.my/",
+    "official": true
+   }
+  ],
+  "sure": "medium"
+ },
+ {
+  "country": "Thailand",
+  "code": "TH",
+  "region": "South East Asia",
+  "currency": "THB",
+  "visa": {
+   "need": "free",
+   "name": "30-day visa exemption for tourism",
+   "fee": {
+    "amount": 0,
+    "text": "Free"
+   },
+   "takes": "No application before travel.",
+   "line": "Changed: since 15 September 2026 the free stay is 30 days (not 60) and is for tourism only. Fill the online arrival card. Study needs an e-visa.",
+   "url": "https://newdelhi.thaiembassy.org/en/content/the-revision-of-thailand-s-visa-exemption-and-voa",
+   "days": 0
+  },
+  "flight": {
+   "low": 22000,
+   "usual": 30000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.singaporeair.com/en-sg/flights-from-mumbai-to-bangkok",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 280,
+   "currency": "THB",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 192,
+   "currency": "THB",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 40,
+   "currency": "THB",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://newdelhi.thaiembassy.org/en/content/the-revision-of-thailand-s-visa-exemption-and-voa",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Russia",
+  "code": "RU",
+  "region": "Russia and Central Asia",
+  "currency": "RUB",
+  "perRupee": 1.126,
+  "visa": {
+   "need": "e-visa",
+   "name": "Unified e-visa",
+   "fee": {
+    "amount": 52,
+    "currency": "USD",
+    "text": "52 US dollars"
+   },
+   "takes": "Up to 4 days. Apply 4 to 86 days before entry.",
+   "line": "The e-visa is for one entry, stay up to 30 days. Check the fee when paying, as it changed in late 2026. Indian bank cards may fail for payments inside Russia; carry cash.",
+   "url": "https://evisa.kdmid.ru/",
+   "days": 7
+  },
+  "flight": {
+   "low": 50000,
+   "usual": 62000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.etihad.com/en-in/flights/flights-from-mumbai-to-moscow",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 1200,
+   "currency": "RUB",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 2400,
+   "currency": "RUB",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 90,
+   "currency": "RUB",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://evisa.kdmid.ru/",
+    "official": true
+   }
+  ],
+  "sure": "medium"
+ },
+ {
+  "country": "United Arab Emirates",
+  "code": "AE",
+  "region": "The Gulf",
+  "currency": "AED",
+  "visa": {
+   "need": "e-visa",
+   "name": "Visit visa arranged online by an airline, travel agent or hotel",
+   "fee": {
+    "amount": 300,
+    "currency": "AED",
+    "text": "300 dirhams"
+   },
+   "takes": "A few working days; apply 2 weeks before.",
+   "line": "Without a visa or residence permit from the US, EU, UK or a few other countries you cannot get a visa on arrival. A sponsored 30-day visa costs about AED 200 plus VAT and agent charges.",
+   "url": "https://www.gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8",
+   "days": 14
+  },
+  "flight": {
+   "low": 18000,
+   "usual": 25000,
+   "text": "Return, economy; rough estimate",
+   "url": "https://www.airindia.com/en-in/book-flights/mumbai-to-dubai-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 80,
+   "currency": "AED",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 80,
+   "currency": "AED",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 6,
+   "currency": "AED",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://www.gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8",
+    "official": true
+   },
+   {
+    "name": "ICP: visa on arrival eligibility",
+    "url": "https://icp.gov.ae/en/media-center/icp-expands-eligibility-for-uae-entry-visa-for-nationals-of-certain-countries/",
+    "official": true
+   }
+  ],
+  "sure": "medium"
+ },
+ {
+  "country": "Australia",
+  "code": "AU",
+  "region": "Australia and New Zealand",
+  "currency": "AUD",
+  "visa": {
+   "need": "visa",
+   "name": "Visitor visa (subclass 600)",
+   "fee": {
+    "amount": 250,
+    "currency": "AUD",
+    "text": "250 Australian dollars"
+   },
+   "takes": "Often 2 to 5 weeks; apply 2 months before.",
+   "line": "Apply online; you may be asked for biometrics. Fee went up from AUD 200 on 1 July 2026. Study of up to 3 months is allowed; a course for credit that is the main reason may need a student visa.",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+   "days": 40
+  },
+  "flight": {
+   "low": 55000,
+   "usual": 75000,
+   "text": "Return, economy; rough estimate",
+   "url": "https://www.airindia.com/en-in/book-flights/mumbai-to-sydney-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 23,
+   "currency": "USD",
+   "text": "bed in a cheap hostel dorm; likely higher now"
+  },
+  "food": {
+   "amount": 36,
+   "currency": "AUD",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 8,
+   "currency": "AUD",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+    "official": true
+   }
+  ],
+  "sure": "medium"
+ },
+ {
+  "country": "Spain",
+  "code": "ES",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 45000,
+   "usual": 65000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.lufthansa.com/lhg/es/en/o-d/cy-cy/mumbai-madrid",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 22,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 25,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 3,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Portugal",
+  "code": "PT",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 50000,
+   "usual": 70000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.airindia.com/en-nl/book-flights/mumbai-to-lisbon-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 22,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 23,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 3,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Belgium",
+  "code": "BE",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 48000,
+   "usual": 65000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.airindia.com/en/book-flights/mumbai-to-amsterdam-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 31,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 27,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 5,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Luxembourg",
+  "code": "LU",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 55000,
+   "usual": 72000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.lufthansa.com/xx/en/flights/flight-mumbai-munich",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 36,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 26,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 4,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Denmark",
+  "code": "DK",
+  "region": "Europe",
+  "currency": "DKK",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 50000,
+   "usual": 70000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.turkishairlines.com/en-in/flight-deals",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 126,
+   "currency": "DKK",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 204,
+   "currency": "DKK",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 74,
+   "currency": "DKK",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Sweden",
+  "code": "SE",
+  "region": "Europe",
+  "currency": "SEK",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 50000,
+   "usual": 70000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.secretflying.com/posts/european-cities-to-mumbai-india-from-only-e371-roundtrip/",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 147,
+   "currency": "SEK",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 312,
+   "currency": "SEK",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 76,
+   "currency": "SEK",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Norway",
+  "code": "NO",
+  "region": "Europe",
+  "currency": "NOK",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 55000,
+   "usual": 75000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.secretflying.com/posts/european-cities-to-mumbai-india-from-only-e371-roundtrip/",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 460,
+   "currency": "NOK",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 360,
+   "currency": "NOK",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 68,
+   "currency": "NOK",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Finland",
+  "code": "FI",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 50000,
+   "usual": 70000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.turkishairlines.com/en-in/flight-deals",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 24,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 27,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 5,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Iceland",
+  "code": "IS",
+  "region": "Europe",
+  "currency": "ISK",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 75000,
+   "usual": 100000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.turkishairlines.com/en-in/flight-deals",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 5663,
+   "currency": "ISK",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 5304,
+   "currency": "ISK",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 900,
+   "currency": "ISK",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Estonia",
+  "code": "EE",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 50000,
+   "usual": 68000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/routes/bom/wars/mumbai-to-warsaw.html",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 16,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 21,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 2,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Latvia",
+  "code": "LV",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 48000,
+   "usual": 65000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/routes/bom/wars/mumbai-to-warsaw.html",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 18,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 19,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 3,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Lithuania",
+  "code": "LT",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 48000,
+   "usual": 65000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/routes/bom/wars/mumbai-to-warsaw.html",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 21,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 22,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 2,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Poland",
+  "code": "PL",
+  "region": "Europe",
+  "currency": "PLN",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 46000,
+   "usual": 62000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.skyscanner.co.in/routes/bom/wars/mumbai-to-warsaw.html",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 74,
+   "currency": "PLN",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 72,
+   "currency": "PLN",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 7,
+   "currency": "PLN",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Czechia",
+  "code": "CZ",
+  "region": "Europe",
+  "currency": "CZK",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 48000,
+   "usual": 65000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/routes/bom/wars/mumbai-to-warsaw.html",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 383,
+   "currency": "CZK",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 558,
+   "currency": "CZK",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 48,
+   "currency": "CZK",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Slovakia",
+  "code": "SK",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 46000,
+   "usual": 62000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.airindia.com/en-in/book-flights/mumbai-to-austria-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 19,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 19,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 2,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Hungary",
+  "code": "HU",
+  "region": "Europe",
+  "currency": "HUF",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 45000,
+   "usual": 62000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/routes/bom/wars/mumbai-to-warsaw.html",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 6200,
+   "currency": "HUF",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 5460,
+   "currency": "HUF",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 700,
+   "currency": "HUF",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Slovenia",
+  "code": "SI",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 52000,
+   "usual": 70000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.airindia.com/en-in/book-flights/mumbai-to-austria-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 21,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 21,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 3,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Croatia",
+  "code": "HR",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 50000,
+   "usual": 70000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.airindia.com/en-in/book-flights/mumbai-to-austria-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 15,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 18,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 2,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Romania",
+  "code": "RO",
+  "region": "Europe",
+  "currency": "RON",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 42000,
+   "usual": 60000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/routes/bom/wars/mumbai-to-warsaw.html",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 71,
+   "currency": "RON",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 68,
+   "currency": "RON",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 5,
+   "currency": "RON",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Bulgaria",
+  "code": "BG",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 42000,
+   "usual": 60000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/routes/bom/wars/mumbai-to-warsaw.html",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 10,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more (converted from leva)"
+  },
+  "food": {
+   "amount": 14,
+   "currency": "EUR",
+   "text": "a day, three budget meals (converted from leva)"
+  },
+  "local": {
+   "amount": 2,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport (converted from leva)"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Greece",
+  "code": "GR",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 40000,
+   "usual": 55000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.etihad.com/en-in/flights/flights-from-mumbai-to-rome",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 14,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 28,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 3,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Malta",
+  "code": "MT",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Schengen short-stay visa",
+   "fee": {
+    "amount": 90,
+    "currency": "EUR",
+    "text": "90 euros"
+   },
+   "service": {
+    "amount": 2000,
+    "currency": "INR",
+    "text": "about ₹2,000 for the visa centre"
+   },
+   "takes": "Usually 15 days after you apply, up to 45. Apply at least 15 days and at most 6 months before; 8 weeks before is safer.",
+   "line": "You need medical travel insurance. The fee is waived for students on study or training trips; ask the consulate if your event counts.",
+   "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "days": 45
+  },
+  "flight": {
+   "low": 50000,
+   "usual": 70000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.etihad.com/en-in/flights/flights-from-mumbai-to-rome",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 21,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 22,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 4,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "European Commission: applying for a Schengen visa",
+    "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+    "official": true
+   },
+   {
+    "name": "Embassy of Sweden in India: visa fees and exemptions",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Cyprus",
+  "code": "CY",
+  "region": "Europe",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Cyprus national visa (a used multiple-entry Schengen visa may be enough)",
+   "fee": {
+    "amount": null,
+    "text": "Not found. Look on the official page"
+   },
+   "takes": "Apply 4 to 6 weeks before.",
+   "line": "Cyprus is not in Schengen. Ask the High Commission if your Schengen visa is accepted and what the fee is.",
+   "url": "https://visa.vfsglobal.com/one-pager/cyprus/india/english/",
+   "days": 42
+  },
+  "flight": {
+   "low": 45000,
+   "usual": 60000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.etihad.com/en-in/flights/flights-from-mumbai-to-rome",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 22,
+   "currency": "EUR",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 45,
+   "currency": "EUR",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 4,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://visa.vfsglobal.com/one-pager/cyprus/india/english/",
+    "official": true
+   }
+  ],
+  "sure": "low"
+ },
+ {
+  "country": "Serbia",
+  "code": "RS",
+  "region": "Europe",
+  "currency": "RSD",
+  "perRupee": 0.8439,
+  "visa": {
+   "need": "visa",
+   "name": "Serbian visa (some holders of Schengen, UK or US visas are exempt)",
+   "fee": {
+    "amount": null,
+    "text": "Not found. Look on the official page"
+   },
+   "takes": "Apply 4 to 6 weeks before.",
+   "line": "Indians generally need a visa. Confirm with the Serbian embassy in New Delhi.",
+   "url": "https://mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/india",
+   "days": 42
+  },
+  "flight": {
+   "low": 45000,
+   "usual": 62000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/routes/bom/wars/mumbai-to-warsaw.html",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 16,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 19,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 2,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Ireland",
+  "code": "IE",
+  "region": "UK and Ireland",
+  "currency": "EUR",
+  "visa": {
+   "need": "visa",
+   "name": "Short stay 'C' visa",
+   "fee": {
+    "amount": 5300,
+    "currency": "INR",
+    "text": "₹5,300"
+   },
+   "takes": "Often 4 to 8 weeks; apply up to 3 months before.",
+   "line": "A UK or Schengen visa does not normally cover Ireland. Apply online (AVATS), then give documents and biometrics at VFS.",
+   "url": "https://api.ireland.ie/en/india/newdelhi/services/visas/visas-for-ireland/",
+   "days": 60
+  },
+  "flight": {
+   "low": 55000,
+   "usual": 70000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.lufthansa.com/lhg/gb/en/o-d/cy-cy/mumbai-london",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 29,
+   "currency": "EUR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 25,
+   "currency": "EUR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 3,
+   "currency": "EUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://api.ireland.ie/en/india/newdelhi/services/visas/visas-for-ireland/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Macau",
+  "code": "MO",
+  "region": "East Asia",
+  "currency": "MOP",
+  "perRupee": 11.5,
+  "visa": {
+   "need": "free",
+   "name": "Visa-free entry",
+   "fee": {
+    "amount": 0,
+    "text": "Free"
+   },
+   "takes": "No application before travel.",
+   "line": "Reported as visa-free for up to 30 days; carry a return ticket. Not checked on an official page.",
+   "url": "https://gulfnews.com/world/asia/india/visa-free-travel-for-indian-passport-holders-in-2026-complete-list-of-55-destinations-1.500407454",
+   "days": 0
+  },
+  "flight": {
+   "low": 32000,
+   "usual": 45000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://flights.cathaypacific.com/destinations/en_NL/flights-from-mumbai-to-hong-kong-sar",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 92,
+   "currency": "MOP",
+   "text": "bed or cheap shared room, 2023 price"
+  },
+  "food": {
+   "amount": 147,
+   "currency": "MOP",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 8,
+   "currency": "MOP",
+   "text": "a day, two bus rides"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Indonesia",
+  "code": "ID",
+  "region": "South East Asia",
+  "currency": "IDR",
+  "visa": {
+   "need": "on-arrival",
+   "name": "Visa on arrival or e-VOA",
+   "fee": {
+    "amount": 500000,
+    "currency": "IDR",
+    "text": "500,000 rupiah"
+   },
+   "takes": "At the airport, or online before travel.",
+   "line": "30 days, can be extended once. Not for study or internships. Fill the arrival card online; Bali has a separate tourist levy.",
+   "url": "https://evisa.imigrasi.go.id/",
+   "days": 3
+  },
+  "flight": {
+   "low": 30000,
+   "usual": 42000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.singaporeair.com/sg/en/plan-travel/destinations/flights-from-mumbai-to-jakarta/",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 114000,
+   "currency": "IDR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 144000,
+   "currency": "IDR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 7000,
+   "currency": "IDR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "medium"
+ },
+ {
+  "country": "Vietnam",
+  "code": "VN",
+  "region": "South East Asia",
+  "currency": "VND",
+  "perRupee": 0.003598,
+  "visa": {
+   "need": "e-visa",
+   "name": "Vietnam e-visa",
+   "fee": {
+    "amount": 25,
+    "currency": "USD",
+    "text": "25 US dollars"
+   },
+   "takes": "About 3 working days; apply 2 weeks before.",
+   "line": "Apply only on the government e-visa site. Single entry, up to 90 days.",
+   "url": "https://evisa.gov.vn/",
+   "days": 10
+  },
+  "flight": {
+   "low": 22000,
+   "usual": 32000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.vietnamairlines.com/en-in/flights-from-mumbai",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 99140,
+   "currency": "VND",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 254400,
+   "currency": "VND",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 50000,
+   "currency": "VND",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "medium"
+ },
+ {
+  "country": "Philippines",
+  "code": "PH",
+  "region": "South East Asia",
+  "currency": "PHP",
+  "visa": {
+   "need": "free",
+   "name": "Visa-free tourist entry (since June 2025)",
+   "fee": {
+    "amount": 0,
+    "text": "Free"
+   },
+   "takes": "No application before travel.",
+   "line": "14 days for tourism, with a return ticket and hotel booking. Study or longer stays need a visa.",
+   "url": "https://newdelhipe.dfa.gov.ph/index.php/newsroom/embassy-news/1144-visa-free-privileges-for-indian-nationals-entering-the-philippines",
+   "days": 0
+  },
+  "flight": {
+   "low": 35000,
+   "usual": 48000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.vietnamairlines.com/en-in/flights-from-mumbai",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 520,
+   "currency": "PHP",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 516,
+   "currency": "PHP",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 40,
+   "currency": "PHP",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://newdelhipe.dfa.gov.ph/index.php/newsroom/embassy-news/1144-visa-free-privileges-for-indian-nationals-entering-the-philippines",
+    "official": true
+   }
+  ],
+  "sure": "medium"
+ },
+ {
+  "country": "Saudi Arabia",
+  "code": "SA",
+  "region": "The Gulf",
+  "currency": "SAR",
+  "visa": {
+   "need": "e-visa",
+   "name": "Visit visa (e-visa only if you already hold a US, UK or Schengen visa or a Gulf residence)",
+   "fee": {
+    "amount": 535,
+    "currency": "SAR",
+    "text": "535 riyals"
+   },
+   "takes": "Apply 3 to 4 weeks before.",
+   "line": "Most first-time travellers apply through VFS Tasheer with an invitation. The fee shown is the e-visa price with insurance.",
+   "url": "https://visa.visitsaudi.com/",
+   "days": 28
+  },
+  "flight": {
+   "low": 30000,
+   "usual": 45000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://flights.airarabia.com/en-in/flights-from-mumbai",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 90,
+   "currency": "SAR",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 75,
+   "currency": "SAR",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 8,
+   "currency": "SAR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Qatar",
+  "code": "QA",
+  "region": "The Gulf",
+  "currency": "QAR",
+  "visa": {
+   "need": "free",
+   "name": "Visa-free on arrival, with conditions",
+   "fee": {
+    "amount": 0,
+    "text": "Free"
+   },
+   "takes": "No application, if you meet the conditions.",
+   "line": "Up to 30 days with a return ticket and a hotel booked through Discover Qatar; otherwise apply on Hayya.",
+   "url": "https://visitqatar.com/intl-en/practical-info/visas",
+   "days": 0
+  },
+  "flight": {
+   "low": 25000,
+   "usual": 35000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://flights.airarabia.com/en-in/flights-from-mumbai",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 100,
+   "currency": "QAR",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 90,
+   "currency": "QAR",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 4,
+   "currency": "QAR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Oman",
+  "code": "OM",
+  "region": "The Gulf",
+  "currency": "OMR",
+  "visa": {
+   "need": "e-visa",
+   "name": "Oman e-visa",
+   "fee": {
+    "amount": null,
+    "text": "Not found. Look on the official page"
+   },
+   "takes": "A few working days.",
+   "line": "Apply on the Royal Oman Police e-visa site and check the fee and conditions there; not checked.",
+   "url": "https://evisa.rop.gov.om/",
+   "days": 10
+  },
+  "flight": {
+   "low": 20000,
+   "usual": 30000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://flights.airarabia.com/en-in/flights-from-mumbai",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 10,
+   "currency": "OMR",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 7,
+   "currency": "OMR",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 1,
+   "currency": "OMR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://evisa.rop.gov.om/",
+    "official": true
+   }
+  ],
+  "sure": "low"
+ },
+ {
+  "country": "Turkey",
+  "code": "TR",
+  "region": "Europe",
+  "currency": "TRY",
+  "visa": {
+   "need": "visa",
+   "name": "Sticker visa, or e-visa if you hold a valid Schengen, US, UK or Irish visa",
+   "fee": {
+    "amount": 14000,
+    "currency": "INR",
+    "text": "₹14,000 about, with the agent's charge, as travel agents list it. No official figure was found"
+   },
+   "takes": "About 3 to 4 weeks through the visa centre.",
+   "line": "e-visa is only for tourism or business and only with one of those visas. Study needs a normal visa.",
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "days": 28
+  },
+  "flight": {
+   "low": 35000,
+   "usual": 48000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.turkishairlines.com/en-in/flight-deals",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 333,
+   "currency": "TRY",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 588,
+   "currency": "TRY",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 30,
+   "currency": "TRY",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Georgia",
+  "code": "GE",
+  "region": "Russia and Central Asia",
+  "currency": "GEL",
+  "perRupee": 35.91,
+  "visa": {
+   "need": "e-visa",
+   "name": "Georgia e-visa",
+   "fee": {
+    "amount": 20,
+    "currency": "USD",
+    "text": "20 US dollars"
+   },
+   "takes": "At least 5 working days; apply 3 weeks before.",
+   "line": "Extra verification fees may apply. Holders of US, UK or Schengen visas may not need it.",
+   "url": "https://www.evisa.gov.ge/",
+   "days": 14
+  },
+  "flight": {
+   "low": 30000,
+   "usual": 48000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://flights.airarabia.com/en-in/flights-from-mumbai-to-tbilisi",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 35,
+   "currency": "GEL",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 86,
+   "currency": "GEL",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 2,
+   "currency": "GEL",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Armenia",
+  "code": "AM",
+  "region": "Russia and Central Asia",
+  "currency": "AMD",
+  "perRupee": 0.2593,
+  "visa": {
+   "need": "e-visa",
+   "name": "Armenia e-visa or visa on arrival",
+   "fee": {
+    "amount": null,
+    "text": "Not found. Look on the official page"
+   },
+   "takes": "About 3 working days.",
+   "line": "Check the fee and rules on the official e-visa site; not checked.",
+   "url": "https://evisa.mfa.am/",
+   "days": 7
+  },
+  "flight": {
+   "low": 30000,
+   "usual": 45000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://flights.airarabia.com/en-in/flights-from-mumbai-to-tbilisi",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 6000,
+   "currency": "AMD",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 12000,
+   "currency": "AMD",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 300,
+   "currency": "AMD",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Azerbaijan",
+  "code": "AZ",
+  "region": "Russia and Central Asia",
+  "currency": "AZN",
+  "perRupee": 54.67,
+  "visa": {
+   "need": "e-visa",
+   "name": "ASAN e-visa",
+   "fee": {
+    "amount": 26,
+    "currency": "USD",
+    "text": "26 US dollars"
+   },
+   "takes": "About 3 working days.",
+   "line": "Apply only on evisa.gov.az; agents charge more.",
+   "url": "https://evisa.gov.az/",
+   "days": 7
+  },
+  "flight": {
+   "low": 32000,
+   "usual": 45000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://flights.airarabia.com/en-in/flights-from-mumbai-to-tbilisi",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 20,
+   "currency": "AZN",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 44,
+   "currency": "AZN",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 2,
+   "currency": "AZN",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Kazakhstan",
+  "code": "KZ",
+  "region": "Russia and Central Asia",
+  "currency": "KZT",
+  "perRupee": 0.2029,
+  "visa": {
+   "need": "free",
+   "name": "Visa-free entry",
+   "fee": {
+    "amount": 0,
+    "text": "Free"
+   },
+   "takes": "No application before travel.",
+   "line": "Reported as visa-free for up to 14 days. Not checked on an official page.",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+   "days": 0
+  },
+  "flight": {
+   "low": 35000,
+   "usual": 50000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://flights.airarabia.com/en-in/flights-from-mumbai",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 7000,
+   "currency": "KZT",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 15000,
+   "currency": "KZT",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 220,
+   "currency": "KZT",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Uzbekistan",
+  "code": "UZ",
+  "region": "Russia and Central Asia",
+  "currency": "UZS",
+  "perRupee": 0.00771,
+  "visa": {
+   "need": "e-visa",
+   "name": "Uzbekistan e-visa",
+   "fee": {
+    "amount": 20,
+    "currency": "USD",
+    "text": "20 US dollars"
+   },
+   "takes": "About 3 working days.",
+   "line": "A 30-day visa-free scheme for Indians was announced in August 2026, but it may apply only to some travellers. Check before booking.",
+   "url": "https://e-visa.gov.uz/",
+   "days": 7
+  },
+  "flight": {
+   "low": 28000,
+   "usual": 40000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://flights.airarabia.com/en-in/flights-from-mumbai",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 130000,
+   "currency": "UZS",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 217500,
+   "currency": "UZS",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 5000,
+   "currency": "UZS",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "New Zealand",
+  "code": "NZ",
+  "region": "Australia and New Zealand",
+  "currency": "NZD",
+  "visa": {
+   "need": "visa",
+   "name": "Visitor visa",
+   "fee": {
+    "amount": 441,
+    "currency": "NZD",
+    "text": "441 New Zealand dollars"
+   },
+   "takes": "Most are done within 2.5 weeks; apply 6 weeks before.",
+   "line": "Study of up to 3 months is allowed, work is not. Show NZD 1,000 a month, or NZD 400 if stay is prepaid.",
+   "url": "https://www.immigration.govt.nz/visas/visitor-visa/",
+   "days": 35
+  },
+  "flight": {
+   "low": 70000,
+   "usual": 95000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.airindia.com/en-in/book-flights/mumbai-to-sydney-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 30,
+   "currency": "USD",
+   "text": "bed in a cheap hostel dorm; likely higher now"
+  },
+  "food": {
+   "amount": 37,
+   "currency": "NZD",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 3,
+   "currency": "NZD",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://www.immigration.govt.nz/visas/visitor-visa/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Sri Lanka",
+  "code": "LK",
+  "region": "South Asia",
+  "currency": "LKR",
+  "perRupee": 0.2785,
+  "visa": {
+   "need": "register",
+   "name": "Free online ETA",
+   "fee": {
+    "amount": 0,
+    "text": "Free"
+   },
+   "takes": "Online, usually within a day or two.",
+   "line": "Indians get a free 30-day tourist ETA; get it before you fly.",
+   "url": "https://eta.gov.lk/slvisa/",
+   "days": 3
+  },
+  "flight": {
+   "low": 12000,
+   "usual": 20000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/flights/advice/cheap-international-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 2900,
+   "currency": "LKR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 3444,
+   "currency": "LKR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 300,
+   "currency": "LKR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [
+   {
+    "name": "Official visa page",
+    "url": "https://eta.gov.lk/slvisa/",
+    "official": true
+   }
+  ],
+  "sure": "high"
+ },
+ {
+  "country": "Nepal",
+  "code": "NP",
+  "region": "South Asia",
+  "currency": "NPR",
+  "perRupee": 0.625,
+  "visa": {
+   "need": "free",
+   "name": "No visa needed",
+   "fee": {
+    "amount": 0,
+    "text": "Free"
+   },
+   "takes": "No application.",
+   "line": "Carry your passport or voter ID card.",
+   "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Nepal",
+   "days": 0
+  },
+  "flight": {
+   "low": 14000,
+   "usual": 22000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/flights/advice/cheap-international-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 497,
+   "currency": "NPR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 1188,
+   "currency": "NPR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 70,
+   "currency": "NPR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "medium"
+ },
+ {
+  "country": "Bhutan",
+  "code": "BT",
+  "region": "South Asia",
+  "currency": "BTN",
+  "perRupee": 1.0,
+  "visa": {
+   "need": "on-arrival",
+   "name": "Entry permit (no visa)",
+   "fee": {
+    "amount": 0,
+    "text": "Free"
+   },
+   "takes": "At the border or online.",
+   "line": "Indians need an entry permit and pay a daily Sustainable Development Fee, reported as ₹1,200 a night. Check before travel.",
+   "url": "https://immi.gov.bt/",
+   "days": 3
+  },
+  "flight": {
+   "low": 25000,
+   "usual": 40000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.skyscanner.co.in/flights/advice/cheap-international-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 1200,
+   "currency": "BTN",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 750,
+   "currency": "BTN",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 150,
+   "currency": "BTN",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Mauritius",
+  "code": "MU",
+  "region": "Africa",
+  "currency": "MUR",
+  "perRupee": 1.943,
+  "visa": {
+   "need": "on-arrival",
+   "name": "Free tourist entry on arrival",
+   "fee": {
+    "amount": 0,
+    "text": "Free"
+   },
+   "takes": "At the airport.",
+   "line": "Reported as visa-free with a return ticket and hotel booking. Not checked on an official page.",
+   "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+   "days": 3
+  },
+  "flight": {
+   "low": 36000,
+   "usual": 50000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.kayak.co.in/flight-routes/Mumbai-Chhatrapati-Shivaji-BOM/Africa-AF0",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 800,
+   "currency": "MUR",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 840,
+   "currency": "MUR",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 88,
+   "currency": "MUR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Egypt",
+  "code": "EG",
+  "region": "Africa",
+  "currency": "EGP",
+  "perRupee": 1.723,
+  "visa": {
+   "need": "e-visa",
+   "name": "e-visa or embassy visa",
+   "fee": {
+    "amount": null,
+    "text": "Not found. Look on the official page"
+   },
+   "takes": "Apply 3 to 4 weeks before.",
+   "line": "Rules for solo Indian travellers are unclear (some need a guarantee letter). Ask the Egyptian embassy.",
+   "url": "https://visa2egypt.gov.eg/",
+   "days": 28
+  },
+  "flight": {
+   "low": 36000,
+   "usual": 48000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.airindia.com/en/book-flights/mumbai-to-cairo-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 560,
+   "currency": "EGP",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 600,
+   "currency": "EGP",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 6,
+   "currency": "EGP",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Morocco",
+  "code": "MA",
+  "region": "Africa",
+  "currency": "MAD",
+  "perRupee": 9.027,
+  "visa": {
+   "need": "e-visa",
+   "name": "Morocco e-visa",
+   "fee": {
+    "amount": null,
+    "text": "Not found. Look on the official page"
+   },
+   "takes": "A few working days; apply 2 weeks before.",
+   "line": "Apply on acces-maroc.ma; check the fee there. Single entry, stay up to 30 days.",
+   "url": "https://www.acces-maroc.ma/",
+   "days": 14
+  },
+  "flight": {
+   "low": 50000,
+   "usual": 70000,
+   "text": "Return, economy; rough estimate from nearby routes, no published Mumbai fare checked",
+   "url": "https://www.airindia.com/en/book-flights/mumbai-to-cairo-flights",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 112,
+   "currency": "MAD",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 180,
+   "currency": "MAD",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 8,
+   "currency": "MAD",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "South Africa",
+  "code": "ZA",
+  "region": "Africa",
+  "currency": "ZAR",
+  "visa": {
+   "need": "e-visa",
+   "name": "Electronic Travel Authorisation (ETA), or visitor visa",
+   "fee": {
+    "amount": 500,
+    "currency": "ZAR",
+    "text": "500 rand"
+   },
+   "takes": "Apply 3 weeks before.",
+   "line": "The ETA costs about ZAR 500 from August 2026 (reported). The old e-visa closed in December 2026.",
+   "url": "https://eta.dha.gov.za/",
+   "days": 21
+  },
+  "flight": {
+   "low": 50000,
+   "usual": 70000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.airmauritius.com/flights/en-in/flights-from-mumbai-to-south-africa",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 242,
+   "currency": "ZAR",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 264,
+   "currency": "ZAR",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 12,
+   "currency": "ZAR",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Kenya",
+  "code": "KE",
+  "region": "Africa",
+  "currency": "KES",
+  "perRupee": 0.7146,
+  "visa": {
+   "need": "e-visa",
+   "name": "Electronic Travel Authorisation (eTA)",
+   "fee": {
+    "amount": 30,
+    "currency": "USD",
+    "text": "30 US dollars"
+   },
+   "takes": "About 3 working days.",
+   "line": "Apply on the government eTA site before you fly.",
+   "url": "https://www.etakenya.go.ke/",
+   "days": 7
+  },
+  "flight": {
+   "low": 40000,
+   "usual": 55000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.kayak.co.in/flight-routes/Mumbai-Chhatrapati-Shivaji-BOM/Africa-AF0",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 1362,
+   "currency": "KES",
+   "text": "bed in a cheap hostel dorm; summer can cost more"
+  },
+  "food": {
+   "amount": 1932,
+   "currency": "KES",
+   "text": "a day, three budget meals"
+  },
+  "local": {
+   "amount": 100,
+   "currency": "KES",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Rwanda",
+  "code": "RW",
+  "region": "Africa",
+  "currency": "RWF",
+  "perRupee": 0.06255,
+  "visa": {
+   "need": "on-arrival",
+   "name": "Visa on arrival",
+   "fee": {
+    "amount": 50,
+    "currency": "USD",
+    "text": "50 US dollars"
+   },
+   "takes": "At the airport, or online before travel.",
+   "line": "Sources disagree: the 30-day fee may be waived for Commonwealth citizens. Check the immigration site.",
+   "url": "https://www.migration.gov.rw/",
+   "days": 3
+  },
+  "flight": {
+   "low": 55000,
+   "usual": 75000,
+   "text": "Return, economy, booked one to two months ahead",
+   "url": "https://www.kayak.co.in/flight-routes/Mumbai-Chhatrapati-Shivaji-BOM/Africa-AF0",
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 20000,
+   "currency": "RWF",
+   "text": "bed in a hostel dorm, rough estimate, not from a published source"
+  },
+  "food": {
+   "amount": 15000,
+   "currency": "RWF",
+   "text": "a day, three cheap restaurant meals (Numbeo); cooking costs less"
+  },
+  "local": {
+   "amount": 1000,
+   "currency": "RWF",
+   "text": "a day, two rides on public transport"
+  },
+  "sources": [],
+  "sure": "low"
+ },
+ {
+  "country": "Zambia",
+  "code": "ZM",
+  "region": "Africa",
+  "currency": "USD",
+  "visa": {
+   "need": "e-visa",
+   "name": "Zambia e-visa",
+   "fee": {
+    "amount": 50,
+    "currency": "USD",
+    "text": "50 US dollars as travel sites report it. Check the official site"
+   },
+   "takes": "About 3 to 5 working days, as reported. Apply a month before.",
+   "line": "Indians need a visa. Apply online on the immigration department's site. Carry a yellow fever certificate if you come through a country that has it.",
+   "url": "https://evisa.zambiaimmigration.gov.zm/",
+   "days": 14
+  },
+  "flight": {
+   "low": 55000,
+   "usual": 72000,
+   "text": "Return, economy, with one stop; rough estimate",
+   "url": null,
+   "checked": "2026-12-26"
+  },
+  "night": {
+   "amount": 18,
+   "currency": "USD",
+   "text": "bed in a hostel, rough estimate"
+  },
+  "food": {
+   "amount": 18,
+   "currency": "USD",
+   "text": "a day, three simple meals, rough estimate"
+  },
+  "local": {
+   "amount": 5,
+   "currency": "USD",
+   "text": "a day, shared taxis and buses"
+  },
+  "sources": [],
+  "sure": "low"
+ }
+]

@@ -1,0 +1,1894 @@
+[
+ {
+  "id": "iitm-shaastra",
+  "name": "Shaastra",
+  "inst": "iitm",
+  "start": "2027-01-02",
+  "end": "2027-01-06",
+  "when": "2 to 6 January",
+  "status": "Confirmed",
+  "statusNote": "Confirmed",
+  "kind": "Technology",
+  "big": "Robowars, comedy, techno night",
+  "lineup": [
+   "Robowars, 2 and 3 January, from 10 AM, Open Air Theatre",
+   "Abishek Kumar, comedy, 3 January, 6 PM",
+   "HPO x DSOULS, techno, 4 January, 8 PM",
+   "Envisage light show, with Silver or higher"
+  ],
+  "pass": "₹549 Standard, ₹599 Silver, ₹799 Gold or ₹899 Platinum, plus a 2.5% fee",
+  "how": "Buy a Shaastra Passport on the fest site. Robowars and the techno night need Silver or higher. The comedy night needs Gold or Platinum.",
+  "idn": "Valid photo ID",
+  "walkins": "Not stated",
+  "stay": "Bookable on the fest site. Price: Not stated",
+  "last": "2–6 Jan 2026",
+  "note": "Passes can't be refunded or given to someone else. Registration for the free Open House (2 to 4 January) closed on 30 November.",
+  "url": "https://shaastra.org/passport",
+  "sources": [
+   {
+    "name": "Shaastra",
+    "url": "https://shaastra.org/passport",
+    "kind": "official",
+    "checked": "2026-12-26T14:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T14:20:00+05:30",
+  "action": "Open the passport page",
+  "rail": "Chennai Central",
+  "air": "Chennai"
+ },
+ {
+  "id": "iith-elan-nvision",
+  "name": "Elan & nVision",
+  "inst": "iith",
+  "start": "2027-01-08",
+  "end": "2027-01-10",
+  "when": "8 to 10 January",
+  "status": "Confirmed",
+  "statusNote": "Confirmed",
+  "kind": "Culture and tech",
+  "big": "34 contests, AI workshops and pro nights",
+  "lineup": [
+   "Pro night headliner: to be announced",
+   "Two-day workshops on 9 and 10 January, one of them on generative and agentic AI",
+   "34 contests with ₹10.05 lakh in prizes"
+  ],
+  "pass": "Not stated. The campus stay includes every concert and show",
+  "how": "Register for contests and workshops through the fest site",
+  "idn": "College ID, carried at all times",
+  "walkins": "Not stated",
+  "stay": "₹1,099 for one night up to ₹2,999 for all three, with breakfast, a bed, a mattress and a pillow. No refunds",
+  "last": "9–11 Jan 2026",
+  "note": "Bring bed sheets, toiletries and a padlock. The fest says its details may still change.",
+  "url": "https://elannvision.org/",
+  "sources": [
+   {
+    "name": "Elan & nVision",
+    "url": "https://elannvision.org/",
+    "kind": "official",
+    "checked": "2026-12-26T14:20:00+05:30"
+   },
+   {
+    "name": "The stay, on Unstop",
+    "url": "https://unstop.com/p/accommodation-for-elan-nvision-2027-elan-nvision-2027-iit-hyderabad-1873410",
+    "kind": "official",
+    "checked": "2026-12-26T14:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T14:20:00+05:30",
+  "action": "Open the fest site",
+  "rail": "Lingampalli",
+  "air": "Hyderabad",
+  "by": [
+   {
+    "what": "Booking for the campus stay closes",
+    "at": "2027-01-06T23:59:00+05:30"
+   }
+  ]
+ },
+ {
+  "id": "iitm-saarang",
+  "name": "Saarang",
+  "inst": "iitm",
+  "start": "2027-01-06",
+  "end": "2027-01-10",
+  "when": "6 to 10 January",
+  "status": "Confirmed",
+  "statusNote": "Confirmed",
+  "kind": "Cultural",
+  "big": "Agam, Benny Dayal, Andrea Jeremiah",
+  "lineup": [
+   "World Fest, 7 to 9 January, KV Grounds: free for everyone, line-up coming soon",
+   "Rock Night with Agam, 9 January, Open Air Theatre",
+   "Pop Night with Benny Dayal and Andrea Jeremiah, 10 January"
+  ],
+  "pass": "World Fest is free. Rock Night and Pop Night need passes, and the price shows only after you log in",
+  "how": "Buy passes on the Saarang sales site",
+  "idn": "Government photo ID and student ID, for the campus stay",
+  "walkins": "World Fest: yes, no ticket needed. The two concerts: pass only",
+  "stay": "₹850 for the first night and ₹800 for each extra night, from 6 to 11 January. Bedding and breakfast included. ₹400 deposit, returned when you leave",
+  "last": "8–12 Jan 2026",
+  "note": "The fest's own page says 6 to 10 January. World Fest is on the 7th, 8th and 9th, and the two concert nights are the 9th and 10th.",
+  "url": "https://saarang.org/proshows",
+  "sources": [
+   {
+    "name": "Saarang shows",
+    "url": "https://saarang.org/proshows",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   },
+   {
+    "name": "Saarang stay",
+    "url": "https://competitions.saarang.org/accommodation",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "action": "See the shows",
+  "rail": "Chennai Central",
+  "air": "Chennai",
+  "by": [
+   {
+    "what": "The 70% refund for a cancelled stay ends",
+    "at": "2027-01-04"
+   }
+  ],
+  "also": [
+   "https://saarang.org/proshows"
+  ]
+ },
+ {
+  "id": "iitbhu-kashiyatra",
+  "name": "Kashiyatra",
+  "inst": "iitbhu",
+  "start": "2027-01-14",
+  "end": "2027-01-17",
+  "when": "14 to 17 January",
+  "status": "Confirmed",
+  "statusNote": "Confirmed",
+  "kind": "Cultural",
+  "big": "Line-up not revealed",
+  "lineup": [
+   "Line-up not revealed yet"
+  ],
+  "pass": "₹2,399, or ₹2,699 with a campus stay, or ₹2,999 with the stay and food",
+  "how": "Choose a pass on the fest site. Each one has entry to all events and pro nights, a campus tour and a welcome kit",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Included in the ₹2,699 and ₹2,999 passes",
+  "last": null,
+  "note": "It falls on Makar Sankranti, so Varanasi hotels fill up. The pass page speaks of a 3-day festival, so check which days your pass covers.",
+  "url": "https://www.kashiyatra.org/passes",
+  "sources": [
+   {
+    "name": "Kashiyatra",
+    "url": "https://www.kashiyatra.org/passes",
+    "kind": "official",
+    "checked": "2026-12-26T14:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T14:20:00+05:30",
+  "action": "See the passes",
+  "rail": "Varanasi Junction",
+  "air": "Varanasi"
+ },
+ {
+  "id": "iitkgp-kshitij",
+  "name": "Kshitij",
+  "inst": "iitkgp",
+  "start": "2027-01-15",
+  "end": "2027-01-17",
+  "when": "15 to 17 January",
+  "status": "Confirmed",
+  "statusNote": "Confirmed",
+  "kind": "Tech and management",
+  "big": "Contests, workshops and talks",
+  "lineup": [
+   "Concert line-up: Not stated"
+  ],
+  "pass": "Not stated",
+  "how": "Register online",
+  "idn": "Government ID and college ID",
+  "walkins": "Not stated",
+  "stay": "₹1,750 for up to 4 nights, no food. Check in from 12 PM on 14 January, check out by 8 AM on 18 January. No refunds.",
+  "last": "16–18 Jan 2026",
+  "note": "Rooms go to people in contests or workshops first. Indian Case Challenge (Business Club) is usually judged here.",
+  "url": "https://ktj.in/Accommodation/Register",
+  "sources": [
+   {
+    "name": "Kshitij",
+    "url": "https://ktj.in/",
+    "kind": "official",
+    "checked": "2026-12-26T14:20:00+05:30"
+   },
+   {
+    "name": "Kshitij stay",
+    "url": "https://ktj.in/Accommodation/FAQ",
+    "kind": "official",
+    "checked": "2026-12-26T14:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T14:20:00+05:30",
+  "action": "Book the stay",
+  "rail": "Kharagpur Junction",
+  "air": "Kolkata",
+  "by": [
+   {
+    "what": "Registration for Robowars, Laws of Motion and Source Code closes",
+    "at": "2026-12-31"
+   },
+   {
+    "what": "Registration for Sand Rover closes",
+    "at": "2027-01-05"
+   }
+  ]
+ },
+ {
+  "id": "iima-chaos",
+  "name": "Chaos",
+  "inst": "iima",
+  "start": "2027-01-15",
+  "end": "2027-01-17",
+  "when": "15 to 17 January",
+  "status": "Reported",
+  "statusNote": "Confirmed",
+  "kind": "Cultural",
+  "big": "Line-up not found",
+  "lineup": [
+   "Line-up: Not stated"
+  ],
+  "pass": "Competitions on Unstop, open to any UG/PG student in India (college ID needed, no spot entry). Rap battle lyrics due 8 Jan; photography closed 30 Nov.",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "None found; arrange your own travel and stay",
+  "last": "16–18 Jan 2026",
+  "note": "Dates come from your sheet. I couldn't confirm them on an official page.",
+  "url": null,
+  "sources": [
+   {
+    "name": "Chaos",
+    "url": "",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30",
+  "rail": "Ahmedabad Junction",
+  "air": "Ahmedabad"
+ },
+ {
+  "id": "iimr-infusion",
+  "name": "Infusion",
+  "inst": "iimr",
+  "start": "2027-01-15",
+  "end": null,
+  "when": "Expected mid-Jan",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Management, cultural, sports",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "17–19 Jan 2025",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iimkashipur-agnitraya",
+  "name": "Agnitraya",
+  "inst": "iimkashipur",
+  "start": "2027-01-15",
+  "end": null,
+  "when": "Expected mid-Jan",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Management, cultural, sports",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "16–18 Jan 2026",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitj-ignus",
+  "name": "Ignus",
+  "inst": "iitj",
+  "start": "2027-01-29",
+  "end": "2027-01-31",
+  "when": "29 to 31 January",
+  "status": "Reported",
+  "statusNote": "In the institute's calendar, not announced by the fest",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "January 2026",
+  "url": null,
+  "sources": [
+   {
+    "name": "IIT Jodhpur academic calendar",
+    "url": "https://iitj.ac.in/PageImages/Gallery/06-2026/Academic-Calendar-AY-2026-27-639178076336417495.pdf",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   },
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "note": "IIT Jodhpur's calendar, printed in June, stops classes on these days for Ignus. The same calendar had Prometeo in October, and that one moved to February, so wait for the fest to say it.",
+  "rail": "Jodhpur Junction",
+  "air": "Jodhpur"
+ },
+ {
+  "id": "iitkgp-spring-fest",
+  "name": "Spring Fest",
+  "inst": "iitkgp",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "when": "22–24 Jan 2027",
+  "status": "Reported",
+  "statusNote": "Tentative",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not open yet. Confirm dates before booking travel.",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "23 to 25 Jan 2026",
+  "note": "Dates marked tentative by IIT Kharagpur.",
+  "url": "https://www.springfest.in/",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://springfest.in",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30",
+  "also": [
+   "https://gymkhana.iitkgp.ac.in/events"
+  ]
+ },
+ {
+  "id": "udgam",
+  "name": "Udgam",
+  "inst": "iitg",
+  "start": "2027-01-22",
+  "end": "2027-01-24",
+  "when": "22 to 24 January",
+  "status": "Confirmed",
+  "kind": "Startup summit",
+  "big": "PMx final happens here",
+  "lineup": [
+   "Startup contests, talks, workshops and an internship fair",
+   "Speakers: Not stated"
+  ],
+  "pass": "₹250",
+  "how": "Buy the event pass on MeraEvents",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "₹2,500 for 3 nights on campus, from 10 AM on 22 January to 10 AM on 25 January",
+  "note": "This is its 19th year. The PMx product case contest has its final here.",
+  "url": "https://meraevents.com/events/udgam27",
+  "action": "Get the pass",
+  "rail": "Kamakhya Junction",
+  "air": "Guwahati",
+  "last": null,
+  "sources": [
+   {
+    "name": "Udgam, on MeraEvents",
+    "url": "https://meraevents.com/events/udgam27",
+    "kind": "official",
+    "checked": "2026-12-26T14:20:00+05:30"
+   },
+   {
+    "name": "Udgam",
+    "url": "https://www.udgamiitg.com/",
+    "kind": "official",
+    "checked": "2026-12-26T14:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T14:20:00+05:30",
+  "statusNote": "Confirmed",
+  "by": [
+   {
+    "what": "Booking for the campus stay closes",
+    "at": "2027-01-24"
+   }
+  ]
+ },
+ {
+  "id": "iitk-techkriti",
+  "name": "Techkriti",
+  "inst": "iitk",
+  "start": "2027-01-28",
+  "end": "2027-01-31",
+  "when": "28 to 31 January",
+  "status": "Confirmed",
+  "statusNote": "Confirmed",
+  "kind": "Technology",
+  "big": "Tech, business and pro nights",
+  "lineup": [
+   "Pro night artists: Not stated"
+  ],
+  "pass": "₹3,500, one pass for all four days",
+  "how": "Pay online on the fest site. One pass covers up to 5 contests",
+  "idn": "Not stated",
+  "walkins": "Not stated. Students from any college can register",
+  "stay": "Arranged by the fest for outstation participants; details on techkriti.org",
+  "last": "19–22 Mar 2026",
+  "url": "https://techkriti.org/register",
+  "sources": [
+   {
+    "name": "Techkriti",
+    "url": "https://techkriti.org/",
+    "kind": "official",
+    "checked": "2026-12-26T14:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T14:20:00+05:30",
+  "action": "Open registration",
+  "rail": "Kanpur Central",
+  "air": "Kanpur or Lucknow",
+  "by": [
+   {
+    "what": "Payment for the festival pass closes",
+    "at": "2027-01-03"
+   }
+  ]
+ },
+ {
+  "id": "iitd-tryst",
+  "name": "Tryst",
+  "inst": "iitd",
+  "start": "2027-01-29",
+  "end": "2027-01-31",
+  "when": "29 to 31 January",
+  "status": "Confirmed",
+  "statusNote": "On official academic calendar",
+  "kind": "Technology",
+  "big": "Line-up not announced",
+  "lineup": [
+   "Line-up: Not stated"
+  ],
+  "pass": "Entry was free at the last one. Some workshops and contests charge a fee",
+  "how": "Not stated",
+  "idn": "Student ID, or a government ID if you aren't a student",
+  "walkins": "Not stated",
+  "stay": "No campus stay",
+  "last": "27 Feb–1 Mar 2026",
+  "note": "Dates come from the institute calendar. The fest site still shows 2025.",
+  "url": "https://trystiitd.org",
+  "sources": [
+   {
+    "name": "Tryst",
+    "url": "https://trystiitd.org",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T14:20:00+05:30",
+  "action": "Open the fest site",
+  "rail": "Hazrat Nizamuddin",
+  "air": "Delhi"
+ },
+ {
+  "id": "iimi-inter-ipm",
+  "name": "Inter-IPM",
+  "inst": "iimi",
+  "start": "2027-01-29",
+  "end": "2027-01-31",
+  "when": "29–31 Jan 2027",
+  "status": "Reported",
+  "statusNote": "From your college notice",
+  "kind": "Inter-IIM undergrad meet",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Ask your student council whether IIM Mumbai is sending a team.",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Ask your student council",
+  "last": null,
+  "note": "Not found online.",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "esummit",
+  "name": "E-Summit",
+  "inst": "iitr",
+  "start": "2027-01-29",
+  "end": "2027-01-31",
+  "when": "29 to 31 January",
+  "status": "Confirmed",
+  "kind": "Startup summit",
+  "big": "DataForge and Build & Break finals",
+  "lineup": [
+   "Speakers: Not stated"
+  ],
+  "pass": "₹1,799 student pass, ₹2,999 premium",
+  "how": "Buy a pass online",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "url": "https://esummit.in/passes",
+  "action": "Open the passes page",
+  "rail": "Roorkee",
+  "air": "Dehradun",
+  "last": null,
+  "sources": [
+   {
+    "name": "E-Summit",
+    "url": "https://esummit.in/passes",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iimt-dhruva",
+  "name": "Dhruva",
+  "inst": "iimt",
+  "start": "2027-01-30",
+  "end": null,
+  "when": "Expected late Jan",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Business-cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "30 Jan 2026",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitkgp-global-entrepreneurship-summit",
+  "name": "Global Entrepreneurship Summit",
+  "inst": "iitkgp",
+  "start": "2027-02-01",
+  "end": null,
+  "when": "Expected late Jan or early Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Entrepreneurship",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "Around 1 Feb 2026",
+  "url": "https://ges.ecell-iitkgp.org/",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://ecell-iitkgp.in",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30",
+  "also": [
+   "https://www.ecell-iitkgp.org/"
+  ]
+ },
+ {
+  "id": "iimn-zero-mile-fest",
+  "name": "Zero Mile Fest",
+  "inst": "iimn",
+  "start": "2027-02-01",
+  "end": null,
+  "when": "Expected early Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "1 Feb 2026",
+  "note": "One-evening cultural fest.",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitg-alcheringa",
+  "name": "Alcheringa",
+  "inst": "iitg",
+  "start": "2027-02-04",
+  "end": "2027-02-07",
+  "when": "Around 4 to 7 February",
+  "status": "Expected",
+  "statusNote": "In IIT Guwahati's calendar",
+  "kind": "Cultural",
+  "big": "Dates not settled",
+  "lineup": [
+   "Line-up: Not stated"
+  ],
+  "pass": "Competition registration open (example: Parliamentary Debate ₹900 per person or ₹2,700 per team).",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "On-campus stay first come first served (debate: ₹1,200 for 4 days, cash on arrival, no food)",
+  "last": null,
+  "note": "IIT Guwahati's 2027 calendar has it from the evening of 4 February to 7 February, but the fest's own site still says \"This January\". Don't book travel until both agree.",
+  "url": "https://alcheringa.co.in/",
+  "sources": [
+   {
+    "name": "Alcheringa",
+    "url": "https://alcheringa.co.in/",
+    "kind": "official",
+    "checked": "2026-12-26T19:40:00+05:30"
+   },
+   {
+    "name": "IIT Guwahati academic calendar 2027",
+    "url": "https://academic.iitg.ac.in/acad/calanders/Acad_Calendar_2027.pdf",
+    "kind": "official",
+    "checked": "2026-12-26T19:40:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T19:40:00+05:30",
+  "action": "Open the fest site",
+  "rail": "Kamakhya Junction",
+  "air": "Guwahati"
+ },
+ {
+  "id": "iitism-srijan",
+  "name": "Srijan",
+  "inst": "iitism",
+  "start": "2027-02-04",
+  "end": null,
+  "when": "Expected early Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "5–8 Feb 2026",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iiml-manfest-varchasva",
+  "name": "Manfest-Varchasva",
+  "inst": "iiml",
+  "start": "2027-02-05",
+  "end": "2027-02-07",
+  "when": "5 to 7 February",
+  "status": "Reported",
+  "statusNote": "Confirmed",
+  "kind": "Business and culture",
+  "big": "Line-up not found",
+  "lineup": [
+   "Line-up: Not stated"
+  ],
+  "pass": "2027 registrations not open yet. Some business events may be MBA-only.",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": null,
+  "url": "https://iiml-manfestvarchasva.com/",
+  "sources": [
+   {
+    "name": "Manfest-Varchasva",
+    "url": "https://iiml-manfestvarchasva.com/",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30",
+  "action": "Open the fest site",
+  "rail": "Lucknow",
+  "air": "Lucknow"
+ },
+ {
+  "id": "iitp-anwesha",
+  "name": "Anwesha",
+  "inst": "iitp",
+  "start": "2027-02-05",
+  "end": null,
+  "when": "Expected early Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Techno-cultural-management",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "6–8 Feb 2026",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iimranchi-rush",
+  "name": "Rush",
+  "inst": "iimranchi",
+  "start": "2027-02-05",
+  "end": null,
+  "when": "Expected early Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "6–8 Feb 2026",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iimu-audacity",
+  "name": "Audacity",
+  "inst": "iimu",
+  "start": "2027-02-05",
+  "end": null,
+  "when": "Expected early Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "Ended 4 Feb (2024 edition)",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitm-e-summit",
+  "name": "E-Summit",
+  "inst": "iitm",
+  "start": "2027-02-06",
+  "end": "2027-02-07",
+  "when": "6–7 Feb 2027",
+  "status": "Reported",
+  "statusNote": "On official academic calendar",
+  "kind": "Entrepreneurship",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": null,
+  "note": "Clashes with Manfest-Varchasva.",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iimi-iris",
+  "name": "IRIS",
+  "inst": "iimi",
+  "start": "2027-02-12",
+  "end": null,
+  "when": "Expected mid-Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Management and cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "14–16 Feb 2025",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitgn-blithchron",
+  "name": "Blithchron",
+  "inst": "iitgn",
+  "start": "2027-02-12",
+  "end": null,
+  "when": "Expected mid-Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "Mid-Feb 2025",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iimraipur-mirai",
+  "name": "MIRAI",
+  "inst": "iimraipur",
+  "start": "2027-02-20",
+  "end": null,
+  "when": "Expected late Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural-management",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "21–22 Feb 2026",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iimb-unmaad",
+  "name": "Unmaad",
+  "inst": "iimb",
+  "start": "2027-02-26",
+  "end": null,
+  "when": "Expected late Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "27 Feb to 1 Mar 2026",
+  "url": "https://www.iimb.ac.in/unmaad-2027",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://unmaad.co.in",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30",
+  "also": [
+   "https://www.iimb.ac.in/unmaad-2026",
+   "https://www.iimb.ac.in/iimb-unmaad-2026"
+  ],
+  "note": "Last edition ran 27 February to 1 March 2026, so late February is likely."
+ },
+ {
+  "id": "iims-nirvana",
+  "name": "Nirvana",
+  "inst": "iims",
+  "start": "2027-02-26",
+  "end": null,
+  "when": "Expected late Feb",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "27–28 Feb 2026",
+  "url": "https://nirvana-iims.org",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://nirvana-iims.org",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "prometeo",
+  "name": "Prometeo",
+  "inst": "iitj",
+  "start": "2027-02-26",
+  "end": "2027-02-28",
+  "when": "26 to 28 February",
+  "status": "Confirmed",
+  "kind": "Technology",
+  "big": "MLCodefest and trading finals",
+  "lineup": [
+   "Line-up: Not stated"
+  ],
+  "pass": "Not stated",
+  "how": "Register for a contest on Unstop",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "url": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166",
+  "action": "See MLCodefest",
+  "rail": "Jodhpur Junction",
+  "air": "Jodhpur",
+  "last": null,
+  "sources": [
+   {
+    "name": "Prometeo",
+    "url": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30",
+  "also": [
+   "https://www.prometeo.in/"
+  ]
+ },
+ {
+  "id": "iitbhu-technex",
+  "name": "Technex",
+  "inst": "iitbhu",
+  "start": "2027-03-05",
+  "end": "2027-03-07",
+  "when": "5 to 7 March",
+  "status": "Reported",
+  "statusNote": "In the institute's calendar, not announced by the fest",
+  "kind": "Techno-management",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not open yet (only campus ambassador programme).",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Past editions sold passes with campus stay",
+  "last": null,
+  "url": "https://technex.co.in/",
+  "sources": [
+   {
+    "name": "IIT BHU academic calendar",
+    "url": "https://www.iitbhu.ac.in/contents/institute/dean/doaa/doc/calendar_26-27_even.pdf",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   },
+   {
+    "name": "Your fest sheet",
+    "url": "https://technex.in",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "note": "IIT BHU's own calendar has these days, and classes stop on Friday 5 March. The fest hasn't opened its passes yet."
+ },
+ {
+  "id": "iiti-fluxus",
+  "name": "Fluxus",
+  "inst": "iiti",
+  "start": "2027-03-10",
+  "end": null,
+  "when": "Expected Feb–Mar",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Techno-cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "10–12 Mar (a past edition)",
+  "url": "https://www.fluxus.co.in/",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://fluxus.in",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30",
+  "also": [
+   "https://fluxus.in/"
+  ]
+ },
+ {
+  "id": "iitr-cognizance",
+  "name": "Cognizance",
+  "inst": "iitr",
+  "start": "2027-03-12",
+  "end": "2027-03-14",
+  "when": "12 to 14 March",
+  "status": "Confirmed",
+  "statusNote": "Tentative",
+  "kind": "Technology",
+  "big": "Line-up not announced",
+  "lineup": [
+   "Line-up: Not stated"
+  ],
+  "pass": "Not open yet.",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "13–15 Mar 2026",
+  "note": "Tentative on IIT Roorkee's academic calendar.",
+  "url": "https://cognizance.org.in/",
+  "sources": [
+   {
+    "name": "Cognizance",
+    "url": "https://cognizance.org.in/",
+    "kind": "official",
+    "checked": "2026-12-22T20:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30",
+  "action": "Open the fest site",
+  "rail": "Roorkee",
+  "air": "Dehradun"
+ },
+ {
+  "id": "iitd-becon",
+  "name": "BECon",
+  "inst": "iitd",
+  "start": "2027-03-13",
+  "end": "2027-03-14",
+  "when": "13–14 Mar 2027",
+  "status": "Confirmed",
+  "statusNote": "Confirmed",
+  "kind": "Entrepreneurship",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Regional rounds in Mumbai and other cities in Dec–Jan.",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": null,
+  "url": "https://becon27.edciitd.in",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://becon27.edciitd.in",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitrpr-zeitgeist-advitiya",
+  "name": "Zeitgeist / Advitiya",
+  "inst": "iitrpr",
+  "start": "2027-03-15",
+  "end": null,
+  "when": "Expected Feb–Apr (varies)",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural / technical",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": null,
+  "note": "Low confidence on timing.",
+  "url": "https://advitiya.in",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://advitiya.in",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitmandi-exodia",
+  "name": "Exodia",
+  "inst": "iitmandi",
+  "start": "2027-04-09",
+  "end": null,
+  "when": "Expected April",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "11–13 Apr 2026",
+  "url": "https://iitmandi.co.in/",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://exodia-iitmandi.org",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iimb-venix",
+  "name": "VENIX",
+  "inst": "iimb",
+  "start": "2027-08-06",
+  "end": null,
+  "when": "Expected early Aug",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Business and entrepreneurship",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "7–9 Aug 2026",
+  "note": "Has a Young Leaders Summit for UG and PG students.",
+  "url": "https://www.iimb.ac.in/",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://iimb.ac.in",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitg-techniche",
+  "name": "Techniche",
+  "inst": "iitg",
+  "start": "2027-08-27",
+  "end": null,
+  "when": "Expected late Aug",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Techno-management",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "Finals 28–29 Aug 2026",
+  "url": "https://www.techniche.org.in/",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitd-rendezvous",
+  "name": "Rendezvous",
+  "inst": "iitd",
+  "start": "2027-09-27",
+  "end": null,
+  "when": "Expected late Sep–early Oct",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "28 Sep–1 Oct 2026",
+  "url": "https://www.rdv-iitd.org/",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitk-udghosh",
+  "name": "Udghosh",
+  "inst": "iitk",
+  "start": "2027-10-01",
+  "end": null,
+  "when": "Expected early Oct",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Sports",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "4–6 Oct 2024",
+  "url": "https://udghosh.org.in",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://udghosh.org.in",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitr-thomso",
+  "name": "Thomso",
+  "inst": "iitr",
+  "start": "2027-10-08",
+  "end": null,
+  "when": "Expected Oct",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "9–11 Oct 2026",
+  "note": "Open to non-IIT students.",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitk-antaragni",
+  "name": "Antaragni",
+  "inst": "iitk",
+  "start": "2027-10-28",
+  "end": null,
+  "when": "Expected late Oct",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "29 Oct–1 Nov 2026",
+  "url": "https://antaragni.in/",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitgn-amalthea",
+  "name": "Amalthea",
+  "inst": "iitgn",
+  "start": "2027-10-30",
+  "end": null,
+  "when": "Expected late Oct–early Nov",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Technical",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "31 Oct–1 Nov 2026",
+  "url": "https://amalthea.iitgn.ac.in/",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30",
+  "shut": true
+ },
+ {
+  "id": "iimc-7-lakes-fest",
+  "name": "7 Lakes Fest",
+  "inst": "iimc",
+  "start": "2027-11-19",
+  "end": null,
+  "when": "Expected Nov",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Business, cultural, sports",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "Around 22 Nov 2025",
+  "url": "https://iimcal.ac.in",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://iimcal.ac.in",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitb-e-summit",
+  "name": "E-Summit",
+  "inst": "iitb",
+  "start": "2027-12-11",
+  "end": null,
+  "when": "Expected mid-Dec",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Entrepreneurship",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "12–13 Dec 2026",
+  "note": "Near you in Powai.",
+  "url": null,
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitb-techfest",
+  "name": "Techfest",
+  "inst": "iitb",
+  "start": "2027-12-15",
+  "end": null,
+  "when": "Expected mid-Dec",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Technical",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "2026 stay: ₹3,999 for 4 days/4 nights",
+  "last": "16–18 Dec 2026",
+  "note": "Near you in Powai.",
+  "url": "https://techfest.org",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://techfest.org",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitb-mood-indigo",
+  "name": "Mood Indigo",
+  "inst": "iitb",
+  "start": "2027-12-20",
+  "end": null,
+  "when": "Expected late Dec",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "2026: free registration on my.moodi.org, passes reviewed by hand, no walk-ins.",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "2026 stay: ₹4,799 for 5 days/5 nights",
+  "last": "21–24 Dec 2026",
+  "note": "Near you in Powai.",
+  "url": "https://moodi.org",
+  "sources": [
+   {
+    "name": "Your fest sheet",
+    "url": "https://moodi.org",
+    "kind": "listing",
+    "checked": "2026-12-22T12:00:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-22T20:00:00+05:30"
+ },
+ {
+  "id": "iitb-aakaar",
+  "name": "Aakaar",
+  "inst": "iitb",
+  "start": "2027-03-01",
+  "end": "2027-03-31",
+  "when": "Expected in March",
+  "status": "Expected",
+  "statusNote": "Month from its own portal",
+  "kind": "Civil engineering",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": null,
+  "url": "https://aakaariitb.org.in/",
+  "sources": [
+   {
+    "name": "Aakaar",
+    "url": "https://crportal.aakaariitb.org.in/cr/",
+    "kind": "official",
+    "checked": "2026-12-26T19:40:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T19:40:00+05:30",
+  "note": "Run by IIT Bombay's civil engineering department. Its portal says the campus fest is in March and gives no days yet.",
+  "action": "Open the fest site"
+ },
+ {
+  "id": "iitbbs-pravaah",
+  "name": "Pravaah",
+  "inst": "iitbbs",
+  "start": "2027-02-05",
+  "end": null,
+  "when": "From 5 February",
+  "status": "Reported",
+  "statusNote": "In the institute's calendar, not announced by the fest",
+  "kind": "Cultural, tech and startup",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "5 to 8 February 2026",
+  "url": "https://gymkhana.iitbbs.ac.in/fests.php",
+  "sources": [
+   {
+    "name": "IIT Bhubaneswar academic calendar",
+    "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/02/Academic-Calendar-Spring-Session-2026-27.pdf",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   },
+   {
+    "name": "IIT Bhubaneswar press release, last time",
+    "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/02/PR-Pravaah-The-Cultural-Technopreneurship-Annual-Fest-of-IITBBS-organised-with-grandeur.pdf",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "note": "The institute's calendar stops classes on Friday 5 February for Pravaah. Last year it ran four days. The student body now lists Pravaah and no longer Alma Fiesta, which was in your fest sheet.",
+  "rail": "Bhubaneswar",
+  "air": "Bhubaneswar"
+ },
+ {
+  "id": "iitdh-parsec",
+  "name": "Parsec",
+  "inst": "iitdh",
+  "start": "2027-01-23",
+  "end": null,
+  "when": "Expected late January",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Technology and cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "23 to 27 January 2026",
+  "url": "https://parsec.iitdh.ac.in/",
+  "sources": [
+   {
+    "name": "IIT Dharwad newsletter, last time",
+    "url": "https://iitdh.ac.in/sites/default/files/2026-04/APRIL%202026%20Newsletter%20%2830-04-2026%29-compressed%C2%A0%281%29_0.pdf",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "note": "Last year it had a 30-hour hackathon, an AI agents hackathon and a mock stock trading contest, with teams from colleges across India.",
+  "rail": "Dharwad",
+  "air": "Hubballi"
+ },
+ {
+  "id": "iitpkd-petrichor",
+  "name": "Petrichor",
+  "inst": "iitpkd",
+  "start": "2027-01-16",
+  "end": null,
+  "when": "Expected January or early February",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Technology and cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "18 and 19 January 2025",
+  "url": "https://petrichor.events/",
+  "sources": [
+   {
+    "name": "IIT Palakkad, last time",
+    "url": "https://iitpkd.ac.in/petrichor",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "note": "Past editions fell between 18 January and 5 February. The institute's 2027 calendar doesn't name the fest days.",
+  "rail": "Palakkad Junction",
+  "air": "Coimbatore"
+ },
+ {
+  "id": "iittp-tirutsava",
+  "name": "Tirutsava",
+  "inst": "iittp",
+  "start": "2027-02-19",
+  "end": null,
+  "when": "Expected late February",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Technology and cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "21 to 23 February 2025",
+  "url": null,
+  "sources": [
+   {
+    "name": "Deccan Chronicle, last time",
+    "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/iit-tirupati-unveils-interactive-3d-campus-map-for-tirutsava-2025-1856400",
+    "kind": "listing",
+    "checked": "2026-12-26T20:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "note": "The fest's old website address now belongs to another business, so EVO doesn't link to it.",
+  "rail": "Tirupati",
+  "air": "Tirupati"
+ },
+ {
+  "id": "iimbg-elegante",
+  "name": "Elegante",
+  "inst": "iimbg",
+  "start": "2027-01-24",
+  "end": null,
+  "when": "Expected late January",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural and sports",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "Around 26 January 2026",
+  "url": "https://iimbg.ac.in/events/",
+  "sources": [
+   {
+    "name": "IIM Bodh Gaya news, last time",
+    "url": "https://iimbg.ac.in/events/",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "note": "A three-day fest held next to Republic Day in past years.",
+  "rail": "Gaya Junction",
+  "air": "Gaya"
+ },
+ {
+  "id": "iimv-samaarambh",
+  "name": "Samaarambh",
+  "inst": "iimv",
+  "start": "2027-02-26",
+  "end": null,
+  "when": "Expected late February",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "Around 27 February 2026",
+  "url": "https://iimv.ac.in/news-events/ten-years-one-legacy-samaarambh-10-0-lights-up-iim-visakhapatnam",
+  "sources": [
+   {
+    "name": "IIM Visakhapatnam news, last time",
+    "url": "https://iimv.ac.in/news-events/ten-years-one-legacy-samaarambh-10-0-lights-up-iim-visakhapatnam",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "note": "A two-day fest with contests and performances.",
+  "rail": "Visakhapatnam Junction",
+  "air": "Visakhapatnam"
+ },
+ {
+  "id": "iitgoa-cultrang",
+  "name": "Cultrang",
+  "inst": "iitgoa",
+  "start": "2027-03-12",
+  "end": null,
+  "when": "Expected in March",
+  "status": "Expected",
+  "statusNote": "Expected (not announced)",
+  "kind": "Technology and cultural",
+  "big": "Not announced",
+  "lineup": [],
+  "pass": "Not stated",
+  "how": "Not stated",
+  "idn": "Not stated",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": "10 to 12 March 2023, the last days EVO could find",
+  "url": "https://iitgoa.ac.in/~cultrang/",
+  "sources": [
+   {
+    "name": "Cultrang page, last time",
+    "url": "https://iitgoa.ac.in/~cultrang/",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "note": "Open to students of all disciplines, its own page says. The page still shows the 2026 edition and gives no days.",
+  "rail": "Karmali or Madgaon",
+  "air": "Goa"
+ },
+ {
+  "id": "iimb-spm-summit",
+  "name": "SPM Summit",
+  "inst": "iimb",
+  "start": "2027-02-12",
+  "end": "2027-02-13",
+  "when": "12 to 13 February",
+  "status": "Confirmed",
+  "statusNote": "Confirmed",
+  "kind": "Product management summit",
+  "big": "Building software products in the age of AI agents",
+  "lineup": [],
+  "pass": "₹3,835 for students, tax included. Two lunches and the dinner on 12 February are part of it. No refunds",
+  "how": "Buy the student pass on the summit site",
+  "idn": "College ID number when you book, and the ID card on the day. Without it the pass is cancelled and not refunded",
+  "walkins": "Not stated",
+  "stay": "Not stated",
+  "last": null,
+  "url": "https://spmsummit.org/registration",
+  "sources": [
+   {
+    "name": "SPM Summit passes",
+    "url": "https://spmsummit.org/registration",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   },
+   {
+    "name": "IIM Bangalore events",
+    "url": "https://www.iimb.ac.in/iimb_conferences",
+    "kind": "official",
+    "checked": "2026-12-26T20:20:00+05:30"
+   }
+  ],
+  "lastChecked": "2026-12-26T20:20:00+05:30",
+  "note": "SPM is software product management. The summit is run by ISPMA, the product managers' association, with IIM Bangalore. The workshop day on 11 February isn't in the student pass, and its student case contest was only for second-year MBA students.",
+  "action": "See the passes",
+  "rail": "KSR Bengaluru",
+  "air": "Bengaluru",
+  "outsiders": "Yes, any college student with an ID",
+  "also": [
+   "https://spmsummit.org/india"
+  ]
+ }
+]

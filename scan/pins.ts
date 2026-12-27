@@ -1,0 +1,30 @@
+// Finds the exact spot of a venue from its name, using a list of Mumbai places saved once from OpenStreetMap. No service is asked at night.
+import { existsSync, readFileSync, writeFileSync } from "node:fs"; import type { Event, Point } from "../src/lib/types.ts"; import { AREAS } from "./places.ts"; import PLACES from "../data/places.json" with { type: "json" };
+type Place = [name: string, lat: number, lng: number, kind: string];
+const LIST = PLACES as unknown as Place[], here = import.meta.url;
+/** Words that many places share, so they can't prove a match by themselves. */
+const COMMON = new Set("the a an of at in on and by near opp opposite behind next to road rd marg street st lane west east north south w e nagar society building bldg tower complex centre center mall hall ground grounds park garden club cafe bar pub kitchen restaurant hotel studio studios theatre auditorium college school station railway metro floor shop plot no phase sector wing mumbai navi thane bombay india maharashtra andheri bandra powai borivali kandivali malad goregaon juhu khar santacruz worli dadar lower parel colaba fort bkc kurla complex vashi nerul kharghar mulund ghatkopar chembur vikhroli social house room lounge new old city main gate entrance beach lake main hiranandani gardens".split(" "));
+const toks = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/['’.]/g, "").replace(/[^a-z0-9]+/g, " ").trim().split(" ").filter((w) => w && !/^(the|and|of|at|in|a|by)$/.test(w));
+const index = new Map<string, Place[]>(); for (const p of LIST) for (const w of new Set(toks(p[0]))) if (!COMMON.has(w)) (index.get(w) ?? index.set(w, []).get(w)!).push(p);
+const km = (a: Point, b: Point) => { const r = Math.PI / 180, x = (b[1] - a[1]) * r * Math.cos(((a[0] + b[0]) / 2) * r), y = (b[0] - a[0]) * r; return Math.hypot(x, y) * 6371; };
+/** Every special word of the place's name must be in the venue, and it must sit near the area the event names. Two equal matches far apart mean no answer. */
+export function pin(venue: string, area?: string): { at: Point; name: string } | null {
+  const first = venue.split(/,|\(| - |\|/)[0], full = new Set(toks(venue)), head = new Set(toks(first)); if (!head.size) return null; const near = area ? AREAS[area] : undefined, can = new Set<Place>(); for (const w of head) for (const p of index.get(w) ?? []) can.add(p); const good: { p: Place; s: number }[] = [];
+  for (const p of can) { const w = [...new Set(toks(p[0]))], own = w.filter((x) => !COMMON.has(x)); if (!own.length || !own.every((x) => full.has(x))) continue; const hit = w.filter((x) => full.has(x)).length, back = [...head].filter((x) => w.includes(x)).length; const s = hit / w.length * .55 + back / head.size * .45; if (s < .72 || (own.length === 1 && own[0].length < 5 && s < .95)) continue; if (near && km(near, [p[1], p[2]]) > 4.5) continue; if (!near && w.length < 2 && s < .99) continue; good.push({ p, s }); }
+  good.sort((a, b) => b.s - a.s || b.p[0].length - a.p[0].length); const top = good[0]; if (!top) return null; const same = good.filter((g) => g.s > top.s - .03); if (same.some((g) => km([g.p[1], g.p[2]], [top.p[1], top.p[2]]) > .8)) return null; return { at: [top.p[1], top.p[2]], name: top.p[0] };
+}
+// ---- Venues that some other listing has pinned exactly. The book grows every night, so a venue stays known after that listing is gone.
+export type Book = Record<string, { at: Point; seen: string; n: number }>;
+const BOOK = () => new URL("../data/venues.json", here), AREA_WORDS = new Set(Object.keys(AREAS).flatMap((a) => a.toLowerCase().split(" "))), DULL = new Set("the a an of at in on and by near mumbai navi thane bombay india maharashtra west east north south andheri bandra powai".split(" "));
+export const readBook = (): Book => { try { return existsSync(BOOK()) ? JSON.parse(readFileSync(BOOK(), "utf8")) as Book : {}; } catch { return {}; } }, saveBook = (b: Book) => writeFileSync(BOOK(), JSON.stringify(Object.fromEntries(Object.entries(b).sort(([a], [c]) => a.localeCompare(c))), null, 0).replace(/\},/g, "},\n") + "\n");
+/** "The Finch, Powai" and "The Finch" are one key in one area. A bare area name is never a venue. */
+export function venueKey(venue: string, area?: string) { if (!area || /not stated|announced|register|shown/i.test(venue)) return null; const t = toks(venue.split(/,|\(|\||\s[-–—]\s?|\s[–—]/)[0]), own = t.filter((w) => !DULL.has(w) && !AREA_WORDS.has(w)); if (!own.length || own.every((w) => COMMON.has(w)) || own.join("").length < 3) return null; return `${own.join(" ")}|${area}`; }
+/** Remembers exact pins. When two listings put one venue far apart, neither is trusted. */
+export function learn(events: Event[], book: Book, day: string) {
+  const got = new Map<string, Point[]>(); for (const e of events) { if (!e.at || e.flags?.includes(ROUGH)) continue; const k = venueKey(e.venue, e.area), mid = e.area ? AREAS[e.area] : undefined; if (!k || (mid && km(mid, e.at) > 6)) continue; (got.get(k) ?? got.set(k, []).get(k)!).push(e.at); }
+  for (const [k, l] of got) { const mid = l[Math.floor(l.length / 2)], close = l.filter((p) => km(p, mid) < .5); if (close.length < Math.ceil(l.length * .6)) { if (!book[k]) continue; } else { const at = close[0], old = book[k]; if (old && km(old.at, at) > .5 && old.n > close.length) continue; book[k] = { at: [+at[0].toFixed(5), +at[1].toFixed(5)], seen: day, n: Math.min(99, (old?.n ?? 0) + close.length) }; } }
+  return book;
+}
+const ROUGH = "The map pin shows the area, not the exact spot.";
+/** Swaps an area pin for the exact one, when the venue is on the list. */
+export function sharpen(events: Event[], book: Book = {}) { let n = 0; for (const e of events) { if (e.at && !e.flags?.includes(ROUGH)) continue; if (/^not stated$|shown after you register/i.test(e.venue)) continue; const k = venueKey(e.venue, e.area), known = k ? book[k] : undefined, p = known ?? pin(e.venue, e.area) ?? (e.address ? pin(e.address, e.area) : null); if (!p) continue; e.at = p.at; e.flags = e.flags?.filter((x) => x !== ROUGH); if (!e.flags?.length) delete e.flags; n++; } return n; }

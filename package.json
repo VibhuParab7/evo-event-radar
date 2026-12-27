@@ -1,0 +1,51 @@
+{
+  "name": "evo-event-radar",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "next dev -p 3026 -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -p 3026 -H 127.0.0.1",
+    "scan": "UV_THREADPOOL_SIZE=24 node scan/run.ts full",
+    "scan:light": "UV_THREADPOOL_SIZE=24 node scan/run.ts light",
+    "keep": "node scripts/keep.mjs",
+    "test": "node --test tests/*.test.ts",
+    "types": "tsc --noEmit",
+    "setup": "node scripts/setup.mjs",
+    "predev": "node scripts/vendor.mjs",
+    "prebuild": "node scripts/vendor.mjs",
+    "online": "node scripts/connect.mjs",
+    "code": "node scripts/connect.mjs code"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "cheerio": "^1.2.0",
+    "maplibre-gl": "^6.23.1",
+    "next": "^16.5.3",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "web-push": "^4.0.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@fontsource-variable/eczar": "^5.3.1",
+    "@fontsource-variable/overpass": "^5.3.1",
+    "@fontsource/shrikhand": "^5.3.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/web-push": "^3.6.4",
+    "tailwindcss": "^4.3.5",
+    "tesseract.js": "^7.0.0",
+    "typescript": "^7.1.2"
+  },
+  "description": "A personal event radar for Mumbai that reads public websites every night",
+  "license": "MIT"
+}

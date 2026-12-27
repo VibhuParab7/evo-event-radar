@@ -1,0 +1,7 @@
+{
+ "about": "Who EVO is for. Change this file to make EVO yours. No name and no birth date here: those stay in Settings, on your own device.",
+ "college": { "name": "IIM Mumbai", "area": "Powai", "at": [19.1339, 72.8986], "km": 4 },
+ "home": { "name": "Mulund", "at": [19.172, 72.956], "km": 5 },
+ "near": ["Powai", "Chandivali", "Vikhroli", "Mulund", "Bhandup", "Thane"],
+ "interests": ["statistics", "data science", "python", "algorithms", "ai", "startups", "stock markets", "trading", "building apps", "storytelling", "networking", "coffee", "fitness"]
+}

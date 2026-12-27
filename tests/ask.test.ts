@@ -1,0 +1,28 @@
+// Ask EVO: does it understand plain requests, and does it say honestly what it let go of?
+import { HOUSE } from "../src/lib/who.ts"; import test from "node:test"; import assert from "node:assert/strict";
+import { answer, ask, contestsFor, letText } from "../src/lib/ask.ts"; import type { Contest, Event, Me } from "../src/lib/types.ts";
+const ME: Me = { born: "2007-01-01", college: { name: "College", at: [19.1339, 72.8986] }, home: { name: "Home", at: [19.229, 72.8573] }, interests: [], busy: [], quiet: { from: 23, to: 7 } }, T = new Date("2026-12-25T12:00:00+05:30");
+const ev = (title: string, section: Event["section"], start: string, more: Partial<Event> = {}) => ({ id: title, title, section, tags: [], line: "", start: `${start}:00+05:30`, end: null, venue: "Somewhere", area: "Powai", at: [19.12, 72.905], price: { min: 299 }, age: { min: 18 }, organiser: { name: "Org" }, status: "on", ...more }) as unknown as Event;
+const labels = (s: string) => ask(s, ME, T).filters.map((x) => x.label);
+
+test("the example in the spec is understood whole", () => assert.deepEqual(labels("something active on Saturday morning under ₹500 near Powai"), ["Sat 26 Dec", "morning", "₹500 or less", "within 4 km of college", "active"]));
+test("days", () => {
+  for (const [q, want] of [["music tonight", "tonight"], ["what's on tomorrow", "tomorrow"], ["free this weekend", "this weekend"], ["plans next weekend", "next weekend"], ["comedy on sunday", "Sun 27 Dec"], ["next friday gig", "Fri 1 Jan"], ["party on 31st night", "Thu 31 Dec"], ["run on 10 jan", "Sun 10 Jan"], ["jan 3 trek", "Sun 3 Jan"], ["a trek in january", "in January"], ["nye", "Thu 31 Dec"], ["friday night", "Fri 25 Dec"]]) assert.equal(labels(q)[0], want, q);
+});
+test("time, price and place", () => {
+  assert.ok(labels("gig after 9").includes("after 9:00 PM")); assert.ok(labels("run before 7 am").includes("before 7:00 AM")); assert.ok(labels("something after class").includes("evening")); assert.ok(labels("below 1k in Bandra").includes("₹1,000 or less")); assert.ok(labels("between 200 and 800").includes("₹200 to ₹800")); assert.ok(labels("cheap food").includes("₹500 or less"));
+  assert.ok(labels("in lower parel").includes("around Lower Parel")); assert.ok(labels("within 8 km of home").includes("within 8 km of home")); assert.ok(labels(`near ${HOUSE.name.toLowerCase()}`).includes(`within ${HOUSE.km} km of home`)); assert.equal(labels("I'm free on Saturday").includes("free"), false); assert.equal(labels("within 5 km of college").some((l) => l.startsWith("₹")), false); assert.ok(labels("where can I go alone").includes("easy to go alone"));
+});
+test("the answer keeps to every condition", () => {
+  const list = [ev("Sat run", "run", "2026-12-26T06:30"), ev("Sat run far", "run", "2026-12-26T06:30", { at: [18.93, 72.82] }), ev("Sat costly padel", "play", "2026-12-26T08:00", { price: { min: 900 } }), ev("Sat evening ride", "ride", "2026-12-26T18:00"), ev("Sat gig", "after-dark", "2026-12-26T09:00"), ev("Sun run", "run", "2026-12-27T06:30"), ev("21+ run", "run", "2026-12-26T07:00", { age: { min: 21 } }), ev("Cancelled run", "run", "2026-12-26T07:00", { status: "cancelled" })];
+  const a = ask("something active on Saturday morning under ₹500 near Powai", ME, T); assert.deepEqual(answer(a, list, ME).events.map((e) => e.title), ["Sat run"]); assert.deepEqual(answer(a, list, ME, ["price"]).events.map((e) => e.title).sort(), ["Sat costly padel", "Sat run"]);
+});
+test("when nothing fits, EVO says what it let go of, one thing at a time", () => {
+  const list = [ev("Sat evening ride", "ride", "2026-12-26T18:00"), ev("Sat costly padel", "play", "2026-12-26T08:00", { price: { min: 900 } })], r = answer(ask("something active on Saturday morning under ₹500 near Powai", ME, T), list, ME); assert.deepEqual(r.let, ["morning"]); assert.deepEqual(r.events.map((e) => e.title), ["Sat evening ride"]); assert.deepEqual(answer(ask("skating tonight", ME, T), [], ME).events, []);
+});
+test("a page that states no price or time is offered as a maybe, before anything is dropped", () => { const list = [ev("Sat run", "run", "2026-12-26T06:30", { price: { min: null } }), ev("Trek since Friday", "outdoors", "2026-12-25T11:00", { end: "2026-12-27T18:00:00+05:30", price: { min: 200 } })], r = answer(ask("something active on Saturday morning under ₹500 near Powai", ME, T), list, ME); assert.deepEqual(r.events.map((e) => e.title), ["Sat run"]); assert.deepEqual([r.let, r.unsure], [[], ["price"]]); assert.match(letText(r), /don't state a price/); });
+test("names and other words are searched as they are", () => {
+  const list = [ev("Jazz evening", "after-dark", "2026-12-28T20:00", { details: { people: [{ name: "Gary Clark Jr." }] } }), ev("Lollapalooza India", "after-dark", "2027-01-23T14:00", { at: [18.98, 72.82] })]; assert.deepEqual(answer(ask("lollapalooza", ME, T), list, ME).events.map((e) => e.title), ["Lollapalooza India"]); assert.deepEqual(answer(ask("gary clark", ME, T), list, ME).events.map((e) => e.title), ["Jazz evening"]);
+  const r = answer(ask("zorbing tonight", ME, T), [ev("Gig", "after-dark", "2026-12-25T20:00")], ME); assert.deepEqual(r.let, ['"zorbing"']); assert.match(letText(r), /left out "zorbing"/);
+});
+test("contests are looked up only when asked for", () => { const c = [{ id: "1", name: "Data cup", kind: "Data", matches: ["data science"], regClose: "2027-01-05T00:00:00+05:30", eligible: "yes", team: { solo: true } }] as unknown as Contest[]; assert.equal(contestsFor(ask("data contests at IITs", ME, T), "data contests at IITs", c, T).length, 1); assert.equal(contestsFor(ask("music tonight", ME, T), "music tonight", c, T).length, 0); });

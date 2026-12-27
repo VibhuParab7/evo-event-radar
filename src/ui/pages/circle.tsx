@@ -1,0 +1,44 @@
+"use client";
+// Circle: a pocket phone diary of people you met. You write it yourself. EVO never looks anyone up and never sends this to any other service.
+import { useEffect, useMemo, useRef, useState } from "react";
+import { handleOf, letterOf, linkedinOf } from "../../lib/people.ts"; import { addDays, dayKey, daysTo, dayName, f, noon } from "../../lib/time.ts";
+import { Icon } from "../art.tsx"; import { calm, go, Out, useRoute } from "../router.tsx"; import { type Person, type Plan, put, type Rec, useAll, useMe } from "../store.ts"; import { css, Head, Paper, plural, seeded, toast, useTick } from "../bits.tsx";
+
+const AZ = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"], BLANK: Person = { name: "" };
+const when = (d: string, t: Date) => { const n = daysTo(noon(d), t); return n < -1 ? `${-n} days ago` : n === -1 ? "yesterday" : n === 0 ? "today" : dayName(noon(d), t).replace(/^Tomorrow/, "tomorrow"); };
+
+function Form({ id, was, done }: { id: string; was: Person; done: () => void }) {
+  const [v, set] = useState(was), [bad, fail] = useState<Partial<Record<keyof Person, string>>>({}), first = useRef<HTMLInputElement>(null), t = useTick(6e4), plans = useAll<Plan>("plan"), places = useMemo(() => [...new Set(plans.map((p) => p.data.event.title))].slice(0, 30), [plans]);
+  useEffect(() => { first.current?.focus({ preventScroll: true }); }, []);
+  const put1 = (k: keyof Person, x: string) => { set({ ...v, [k]: x }); if (bad[k]) fail({ ...bad, [k]: undefined }); };
+  const save = () => { const b: typeof bad = {}, insta = handleOf(v.insta ?? ""), link = linkedinOf(v.link ?? ""); if (!v.name.trim()) b.name = "Write a name first."; if (insta === null) b.insta = "Type just the name, like nmimsmumbai."; if (link === null) b.link = "Paste the full LinkedIn link of the profile."; fail(b); if (Object.keys(b).length) return; void put<Person>("people", id, { ...v, name: v.name.trim(), insta: insta || undefined, link: link || undefined, done: v.next && v.next === was.next ? v.done : undefined }).then(() => { toast(was.name ? "Saved" : `${v.name.trim()} is in your diary`); done(); }); };
+  const field = (k: keyof Person, label: string, o: { type?: string; list?: string; hint?: string; ref?: React.Ref<HTMLInputElement>; auto?: string } = {}) => <label className="field"><span>{label}</span><input ref={o.ref} type={o.type ?? "text"} list={o.list} value={(v[k] as string) ?? ""} onChange={(e) => put1(k, e.target.value)} aria-invalid={!!bad[k]} autoComplete="off" autoCapitalize={o.auto} spellCheck={false} />{bad[k] ? <em role="alert">{bad[k]}</em> : o.hint ? <small>{o.hint}</small> : null}</label>;
+  return <Paper id={`form${id}`} as="section" className="info entry" fix="pin" tilt={0.5}><form noValidate onSubmit={(e) => { e.preventDefault(); save(); }}><h2>{was.name ? `Change ${was.name}` : "Someone new"}</h2>
+    {field("name", "Name", { ref: first })}{field("met", "Where you met", { list: "places" })}<datalist id="places">{places.map((p) => <option key={p} value={p} />)}</datalist>{field("metAt", "On which day", { type: "date" })}
+    {field("insta", "Instagram, if they gave it to you", { auto: "none" })}{field("link", "LinkedIn, if they gave it to you", { auto: "none" })}<label className="field"><span>What to remember</span><textarea value={v.note ?? ""} onChange={(e) => put1("note", e.target.value)} rows={3} /></label>
+    {field("next", "Remind me to follow up on", { type: "date" })}<div className="ways quick">{[["Tomorrow", 1], ["In 3 days", 3], ["Next week", 7]].map(([n, d]) => <button type="button" key={n} onClick={() => put1("next", addDays(dayKey(t), d as number))}>{n}</button>)}{v.next ? <button type="button" onClick={() => put1("next", "")}>No reminder</button> : null}</div>{v.next ? field("nextNote", "What to say or ask") : null}
+    <div className="acts"><button className="btn" type="submit">Save</button><button className="btn hollow" type="button" onClick={done}>Close without saving</button></div></form></Paper>;
+}
+const Ways = ({ p }: { p: Person }) => (p.insta || p.link ? <div className="ways">{p.insta ? <Out href={`https://www.instagram.com/${p.insta}/`}>Instagram, @{p.insta}</Out> : null}{p.link ? <Out href={p.link}>LinkedIn</Out> : null}</div> : null);
+function Someone({ r, t, edit }: { r: Rec<Person>; t: Date; edit: () => void }) {
+  const p = r.data, [sure, ask] = useState(false);
+  return <li className="who"><h3>{p.name}</h3>{p.met || p.metAt ? <p className="pen">{[p.met ? `Met at ${p.met}` : "Met", p.metAt ? `on ${f.date(noon(p.metAt))}` : ""].filter(Boolean).join(" ")}</p> : null}{p.note ? <p className="pen">{p.note}</p> : null}{p.next && !p.done ? <p className="pen red">{p.nextNote ? `${p.nextNote}, ` : "Follow up "}{when(p.next, t)}</p> : null}<Ways p={p} />
+    <div className="do"><button onClick={edit}>Change</button>{sure ? <><button className="red" onClick={() => void put("people", r.id, null).then(() => toast("Removed"))}>Remove {p.name.split(" ")[0]} for good</button><button onClick={() => ask(false)}>Keep</button></> : <button onClick={() => ask(true)}>Remove</button>}</div></li>;
+}
+export function Circle() {
+  const r = useRoute(), t = useTick(6e4), all = useAll<Person>("people"), me = useMe(), empty = r.q.get("state") === "empty", [q, find] = useState(""), [open, set] = useState<{ id: string; was: Person } | null>(null), top = useRef<HTMLDivElement>(null);
+  const fresh = (x: Partial<Person> = {}) => { set({ id: `p${Date.now().toString(36)}`, was: { ...BLANK, metAt: dayKey(t), ...x } }); };
+  useEffect(() => { if (r.q.get("add")) { fresh({ met: r.q.get("met") ?? undefined, metAt: r.q.get("on") ?? dayKey(t) }); const h = setTimeout(() => go("/circle", { replace: true, keep: true })); return () => clearTimeout(h); } }, [r.key]);
+  useEffect(() => { if (open) top.current?.scrollIntoView({ block: "start", behavior: calm() ? "auto" : "smooth" }); }, [open?.id]);
+  const list = useMemo(() => (empty ? [] : all.filter((p) => !q || `${p.data.name} ${p.data.met ?? ""} ${p.data.note ?? ""}`.toLowerCase().includes(q.toLowerCase())).sort((a, b) => a.data.name.localeCompare(b.data.name))), [all, q, empty]), groups = [...Map.groupBy(list, (p) => letterOf(p.data.name))], have = new Set(groups.map(([k]) => k)), due = (empty ? [] : all).filter((p) => p.data.next && !p.data.done && daysTo(noon(p.data.next), t) <= 0).sort((a, b) => a.data.next!.localeCompare(b.data.next!));
+  void me; return <div className="circle">
+    <Head title="Circle" sub={all.length && !empty ? `${plural(all.length, "person", "people")} you met` : "People you meet, in your own words"}><button className="tool" onClick={() => fresh()}><Icon k="add" />Add someone</button></Head>
+    <div ref={top} className="anchor" />{open ? <Form key={open.id} id={open.id} was={open.was} done={() => set(null)} /> : null}
+    {due.map((p) => <Paper key={p.id} id={`due${p.id}`} className="info hot followup" tilt={0.8}><h2>{p.data.nextNote ? p.data.nextNote : `Say hello to ${p.data.name}`}</h2><p>{p.data.nextNote ? `${p.data.name}. ` : ""}You asked to be reminded {when(p.data.next!, t)}.{p.data.met ? ` You met at ${p.data.met}.` : ""}</p><Ways p={p.data} /><div className="acts"><button className="btn" onClick={() => void put<Person>("people", p.id, { ...p.data, done: true }).then(() => toast("Good. Off the list"))}>I did it</button><button className="btn hollow" onClick={() => void put<Person>("people", p.id, { ...p.data, next: addDays(dayKey(t), 2) }).then(() => toast("Moved by two days"))}>Later</button></div></Paper>)}
+    <div className="phonebook"><div className="pg"><div className="names2">
+      {all.length > 5 ? <label className="field find"><span>Find a name or a place</span><input type="search" value={q} onChange={(e) => find(e.target.value)} /></label> : null}
+      {!list.length ? <div className="nobody"><h2>{q ? `Nobody matches "${q}"` : "Nobody written in yet"}</h2><p>{q ? "Check the spelling, or look for the place where you met." : "Met someone good at a run or a meetup? Write down where, and one thing to remember. Then pick a day to say hello again."}</p>{q ? <button className="btn" onClick={() => find("")}>Show everyone</button> : <button className="btn" onClick={() => fresh()}>Add someone</button>}</div> : groups.map(([k, l]) => <section key={k} id={`az-${k}`}><h2 style={css({ rotate: `${((seeded(k)() - 0.5) * 3).toFixed(1)}deg` })}>{k}</h2><ul>{l.map((p) => <Someone key={p.id} r={p} t={t} edit={() => set({ id: p.id, was: p.data })} />)}</ul></section>)}
+    </div><nav className="az" aria-label="Jump to a letter">{AZ.map((l) => <button key={l} disabled={!have.has(l)} onClick={() => document.getElementById(`az-${l}`)?.scrollIntoView({ block: "start", behavior: calm() ? "auto" : "smooth" })}>{l}</button>)}</nav></div></div>
+    <p className="foot-note">Only you can see this. EVO never looks anyone up, never fills this in by itself, and never sends it to an AI service.</p>
+  </div>;
+}

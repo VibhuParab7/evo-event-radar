@@ -1,0 +1,26 @@
+// The Mac helper: when it reads, what it saves, and what it does when things go wrong. Uses a throwaway copy of the project and a pretend scan.
+import { test } from "node:test"; import assert from "node:assert/strict"; import { execFileSync } from "node:child_process"; import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"; import { tmpdir } from "node:os"; import { join } from "node:path"; import { fileURLToPath } from "node:url";
+import { broken, job, MAC, TIMES } from "../scripts/keep.mjs";
+const at = (s: string) => new Date(`2026-12-${s}:00+05:30`), night = (d: string) => ({ at: `2026-12-${d}T02:40:00+05:30`, end: `2026-12-${d}T02:46:00+05:30`, kind: "full", sources: 140 }), here = fileURLToPath(new URL("..", import.meta.url));
+test("the Mac reads its own sites twice a day, after the cloud's scans", () => {
+  const runs = [night("26")]; assert.deepEqual(TIMES, ["04:30", "14:00"]);
+  assert.equal(job(at("26T04:00"), { last: at("25T14:10").toISOString() }, runs), null); assert.equal(job(at("26T04:31"), { last: at("25T14:10").toISOString() }, runs), "mac"); assert.equal(job(at("26T09:00"), { last: at("26T04:36").toISOString() }, runs), null); assert.equal(job(at("26T14:05"), { last: at("26T04:36").toISOString() }, runs), "mac");
+  assert.equal(job(at("26T09:00"), {}, runs), "mac", "the first time it runs, it reads at once"); assert.equal(job(at("26T03:00"), { last: at("25T04:40").toISOString() }, runs), "mac", "a Mac that was shut catches up when it opens");
+});
+test("when GitHub misses a night, the Mac does the whole scan", () => { assert.equal(job(at("27T14:05"), { last: at("27T04:36").toISOString() }, [night("26")]), "all"); assert.equal(job(at("26T14:05"), {}, []), "all"); });
+test("after a failure it waits an hour", () => { assert.equal(job(at("26T09:20"), { failed: at("26T09:00").toISOString() }, [night("26")]), null); assert.equal(job(at("26T10:01"), { failed: at("26T09:00").toISOString() }, [night("26")]), "mac"); });
+test("it saves the data folder only, keeps the cloud's newer files, and never touches your keys", () => {
+  const T = mkdtempSync(join(tmpdir(), "evo-keep-")), sh = (cwd: string, ...a: string[]) => execFileSync("git", a, { cwd, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }), put = (d: string, n: string, v: unknown) => writeFileSync(join(d, n), JSON.stringify(v, null, 1));
+  try {
+    sh(T, "init", "-q", "--bare", "hub.git"); sh(T, "clone", "-q", "hub.git", "mac"); const mac = join(T, "mac"), cloud = join(T, "cloud"), who = (d: string) => { sh(d, "config", "user.email", "t@example.org"); sh(d, "config", "user.name", "t"); };
+    who(mac); mkdirSync(join(mac, "data/hand"), { recursive: true }); cpSync(join(here, ".gitattributes"), join(mac, ".gitattributes")); writeFileSync(join(mac, ".gitignore"), ".env*\ndata/private/\n"); put(mac, "data/feed.json", { events: [1, 2, 3] }); put(mac, "data/runs.json", [{ ...night("26"), end: new Date().toISOString() }]); put(mac, "data/hand/events.json", []); writeFileSync(join(mac, "app.txt"), "app");
+    sh(mac, "add", "-A"); sh(mac, "commit", "-qm", "one"); sh(mac, "branch", "-M", "main"); sh(mac, "push", "-q", "origin", "main"); sh(T, "clone", "-q", "-b", "main", "hub.git", "cloud"); who(cloud);
+    put(cloud, "data/extra.json", { from: "cloud" }); sh(cloud, "add", "-A"); sh(cloud, "commit", "-qm", "cloud"); sh(cloud, "push", "-q", "origin", "main");
+    writeFileSync(join(mac, ".env.local"), "GEMINI_API_KEY=not-a-real-key\n"); writeFileSync(join(mac, "app.txt"), "half-finished edit"); writeFileSync(join(T, "scan.mjs"), `import { writeFileSync } from "node:fs"; writeFileSync("data/feed.json", JSON.stringify({ events: [1, 2, 3, 4], args: process.argv.slice(2) }, null, 1));`);
+    const run = (scan: string) => execFileSync("node", [join(here, "scripts/keep.mjs"), "--once"], { cwd: mac, encoding: "utf8", env: { ...process.env, EVO_KEEP_ROOT: mac, EVO_KEEP_SCAN: scan }, timeout: 60000 });
+    const said = run(`node ${join(T, "scan.mjs")}`); assert.match(said, /Done\. 4 plans\./); sh(cloud, "pull", "-q"); const feed = JSON.parse(readFileSync(join(cloud, "data/feed.json"), "utf8")); assert.equal(feed.events.length, 4); assert.deepEqual(feed.args, [`--only=${MAC.join(",")}`]);
+    assert.ok(existsSync(join(mac, "data/extra.json")), "the cloud's file came down"); assert.equal(readFileSync(join(cloud, "app.txt"), "utf8"), "app", "unfinished work outside data stays here"); assert.equal(readFileSync(join(mac, "app.txt"), "utf8"), "half-finished edit"); assert.equal(sh(cloud, "ls-files").includes(".env"), false); assert.equal(sh(cloud, "ls-files").includes("private"), false);
+    writeFileSync(join(T, "bad.mjs"), `import { writeFileSync } from "node:fs"; writeFileSync("data/feed.json", "{ half a li"); process.exit(1);`); assert.match(run(`node ${join(T, "bad.mjs")}`), /old list stays/); assert.equal(JSON.parse(readFileSync(join(mac, "data/feed.json"), "utf8")).events.length, 4);
+    writeFileSync(join(mac, "data/hand/events.json"), "[ oops"); assert.deepEqual(broken(join(mac, "data")), ["hand/events.json"]); assert.match(run(`node ${join(T, "scan.mjs")}`), /typing mistake/);
+  } finally { rmSync(T, { recursive: true, force: true }); }
+});
