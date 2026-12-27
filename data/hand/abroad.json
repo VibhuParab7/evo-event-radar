@@ -9505,7 +9505,9 @@
   "applyBy": null,
   "applyTime": null,
   "applyZone": null,
-  "notMine": ["2027-02-24"],
+  "notMine": [
+   "2027-02-24"
+  ],
   "applyNote": "Each scholarship has its own rules and last date. A general one open to Indians is not announced yet; in 2026 it reportedly closed on 31 October. Watch the page.",
   "answer": null,
   "state": "unknown",
@@ -15880,5 +15882,118 @@
    "Rough total: about 1,440 euros plus flights and visa, near 2.2 lakh rupees."
   ],
   "priority": 3
+ },
+ {
+  "id": "ntu-singapore-symposium-2027",
+  "name": "Singapore Symposium 2027, NTU Honours College",
+  "type": "visit",
+  "kind": "contest",
+  "host": "Nanyang Technological University (NTU)",
+  "city": "Singapore",
+  "country": "Singapore",
+  "region": "South East Asia",
+  "start": "2027-06-30",
+  "end": "2027-07-03",
+  "when": "30 June to 3 July 2027",
+  "dates": "confirmed",
+  "opens": "2026-12-14",
+  "applyBy": "2027-02-07",
+  "applyTime": null,
+  "applyZone": "Asia/Singapore",
+  "applyNote": "This is the last day to register. The team's idea is due by March 2027.",
+  "answer": "April or May 2027",
+  "state": "open",
+  "applyFee": {
+   "amount": null,
+   "currency": null,
+   "text": "No fee is mentioned"
+  },
+  "fee": {
+   "amount": null,
+   "text": "Not stated"
+  },
+  "aid": null,
+  "covers": {
+   "stay": "unknown",
+   "food": "unknown",
+   "flights": "unknown",
+   "visa": "unknown",
+   "text": "The page says nothing about stay, food or travel. Ask the organisers what a chosen team pays before you plan."
+  },
+  "money": {
+   "stay": null,
+   "food": null,
+   "flights": null,
+   "stipend": null
+  },
+  "who": "Emerging leaders, in a student-led event. The page gives no rule on year, age or country.",
+  "firstYear": "check",
+  "firstYearWhy": "The page names no year of study, so ask before you form a team.",
+  "india": "check",
+  "indiaWhy": "The theme is South East Asia, and the page speaks of ASEAN and beyond. It gives no rule on countries.",
+  "team": {
+   "min": 5,
+   "max": 5,
+   "solo": true,
+   "note": "Teams of five. You can register alone or as a group, then form the team."
+  },
+  "send": "Your team's answer to one challenge from four themes, by March 2027.",
+  "stages": [
+   {
+    "name": "Register",
+    "when": "By 7 February 2027",
+    "where": "Online"
+   },
+   {
+    "name": "Team's idea",
+    "when": "By March 2027",
+    "where": "Online"
+   },
+   {
+    "name": "Chosen teams named",
+    "when": "April or May 2027",
+    "where": "Online"
+   },
+   {
+    "name": "Mentoring and symposium",
+    "when": "30 June to 3 July 2027",
+    "where": "Singapore"
+   }
+  ],
+  "about": "The first Singapore Symposium, run by students of NTU. Teams pick a real problem of South East Asia, build a practical answer, and the chosen ones pitch it to judges in Singapore.",
+  "why": "It's an idea contest at a top university, inside your summer break. A data or AI answer to a business problem fits your course.",
+  "match": [
+   "Entrepreneurship in digital technologies",
+   "Sustainability and digital responsibility",
+   "Business uses of AI and ML"
+  ],
+  "standing": "First edition, by NTU Honours College",
+  "url": "https://www.ntu.edu.sg/honours-college/singapore-symposium",
+  "apply": "https://www.ntu.edu.sg/honours-college/singapore-symposium",
+  "sources": [
+   {
+    "name": "NTU Honours College",
+    "url": "https://www.ntu.edu.sg/honours-college/singapore-symposium",
+    "official": true
+   }
+  ],
+  "proof": [
+   {
+    "fact": "applyBy",
+    "url": "https://www.ntu.edu.sg/honours-college/singapore-symposium",
+    "text": "Register from 14 Dec 2026 to 7 Feb 2027"
+   },
+   {
+    "fact": "start",
+    "url": "https://www.ntu.edu.sg/honours-college/singapore-symposium",
+    "text": "30 June – 3 July 2027"
+   }
+  ],
+  "notes": [
+   "What a chosen team pays isn't stated. Ask first.",
+   "Indians need a visa for Singapore."
+  ],
+  "priority": 1,
+  "answerBy": null
  }
 ]
