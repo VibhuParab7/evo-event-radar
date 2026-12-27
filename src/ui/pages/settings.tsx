@@ -93,5 +93,6 @@ const Credits = () => <Paper id="credits" anchor="credits" as="section" classNam
 
 export function Settings() {
   const known = useStore((s) => !!s.base) || !!useOne<Me>("settings", "me");
-  return <div className="stg"><Head title="Settings" sub="Changes save by themselves" /><div className="desk"><div><About key={String(known)} /><Busy /><Purse /><Likes /></div><div><Alerts />{CLOUD ? <Devices /> : null}<Campuses /><Yours /><Credits /></div></div></div>;
+  const phone = typeof matchMedia === "function" && !matchMedia("(min-width:900px)").matches; // alerts matter most on the phone, so there they come first
+  return <div className="stg"><Head title="Settings" sub="Changes save by themselves" /><div className="desk"><div>{phone ? <Alerts /> : null}<About key={String(known)} /><Busy /><Purse /><Likes /></div><div>{phone ? null : <Alerts />}{CLOUD ? <Devices /> : null}<Campuses /><Yours /><Credits /></div></div></div>;
 }

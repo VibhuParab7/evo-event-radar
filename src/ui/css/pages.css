@@ -116,3 +116,8 @@
 .gpass .btn{width:100%}.gpass .flag{margin:-6px 0 16px;color:#8d1238}.instamp{position:absolute;right:20px;top:24px;font:700 58px/.8 var(--k);color:#1c4fb0;border:5px solid;border-radius:10px;padding:14px 14px 8px;rotate:-12deg;text-align:center;mix-blend-mode:multiply;animation:thump .28s cubic-bezier(.2,.9,.3,1.2) both}.instamp small{display:block;font:600 17px/1 var(--k);margin-top:6px}@keyframes thump{from{scale:1.7;opacity:0}to{scale:1;opacity:1}}
 .gate .info code{font:600 15px/1.4 ui-monospace,Menlo,monospace;background:#0000000f;padding:3px 6px;overflow-wrap:anywhere}
 @media (min-width:900px){.gate{margin-top:40px}}@media (min-width:1180px){.gate{max-width:1040px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 44px;align-items:start}.gate>.head{grid-column:1/-1}}
+/* More: the strip of counter tickets that the phone's bottom bar has no room for */
+.rest nav{display:grid}.rest nav a{display:grid;grid-template-columns:28px minmax(0,1fr);gap:18px;align-items:center;min-height:88px;padding:14px 20px 12px;color:#000;text-decoration:none;background:var(--c,#fff);border-bottom:2px dashed #0004;font:400 17px/1.3 Mukta,sans-serif}.rest nav a:last-child{border:0}.rest nav b{display:block;font:700 26px/1.1 var(--k)}.rest nav .ico{width:28px;height:28px}
+.rest nav a:nth-child(1){--c:#f5e34d}.rest nav a:nth-child(3){--c:#cfe0ff}.rest nav a:nth-child(4){--c:var(--pista)}.rest nav a:nth-child(5){--c:#e7e5df}
+.tools .tool{white-space:nowrap}@media (min-width:900px){.tool.others{display:none}}
+@media (max-width:899px){.tools:has(.tool:nth-child(3)) .ico{display:none}}@media (max-width:389px){.tools .ico{display:none}}

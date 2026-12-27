@@ -4,7 +4,7 @@ import { type ComponentType, lazy, Suspense, useEffect, useState } from "react";
 import { dayKey } from "../lib/time.ts"; import { MUMBAI } from "../lib/campus.ts"; import { SECTIONS } from "../lib/rules.ts";
 import { Gecko, Icon } from "./art.tsx"; import { A, useRoute } from "./router.tsx";
 import { helper, watch } from "./push.ts"; import { CLOUD, dress, now, refresh, set, start, useStore } from "./store.ts";
-import { Blank, Cal, css, Say, Toast } from "./bits.tsx"; import { Home } from "./pages/home.tsx"; import { EventPage } from "./pages/event.tsx";
+import { Blank, Cal, css, Say, Toast } from "./bits.tsx"; import { Home } from "./pages/home.tsx"; import { EventPage } from "./pages/event.tsx"; import { MENU, MORE } from "./menu.ts";
 
 const loads: (() => Promise<unknown>)[] = [], page = <K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) => { loads.push(load); return lazy(async () => ({ default: (await load())[name] })); };
 /** Once the first screen is up, the rest are fetched quietly, so every screen opens with no signal later. */
@@ -14,10 +14,8 @@ const PAGES: Record<string, ComponentType> = {
   iit: page(() => import("./pages/iit.tsx"), "Iit"), contest: page(() => import("./pages/contest.tsx"), "ContestPage"), fest: page(() => import("./pages/iit.tsx"), "FestPage"), abroad: page(() => import("./pages/abroad.tsx"), "Abroad"), trip: page(() => import("./pages/trip.tsx"), "TripPage"),
   world: page(() => import("./pages/world.tsx"), "World"), worlds: page(() => import("./pages/worlds.tsx"), "Worlds"), radar: page(() => import("./pages/radar.tsx"), "Radar"),
   plan: page(() => import("./pages/plan.tsx"), "PlanPage"), stamps: page(() => import("./pages/plan.tsx"), "Stamps"), circle: page(() => import("./pages/circle.tsx"), "Circle"),
-  ask: page(() => import("./pages/ask.tsx"), "Ask"), add: page(() => import("./pages/add.tsx"), "Add"), control: page(() => import("./pages/control.tsx"), "ControlRoom"), settings: page(() => import("./pages/settings.tsx"), "Settings"), login: page(() => import("./pages/login.tsx"), "Login"),
+  ask: page(() => import("./pages/ask.tsx"), "Ask"), add: page(() => import("./pages/add.tsx"), "Add"), control: page(() => import("./pages/control.tsx"), "ControlRoom"), settings: page(() => import("./pages/settings.tsx"), "Settings"), more: page(() => import("./pages/more.tsx"), "More"), login: page(() => import("./pages/login.tsx"), "Login"),
 };
-const MENU: [string, string, string][] = [["home", "/", "Home"], ["radar", "/radar", "Radar"], ["iit", "/iit", "IIT IIM"], ["abroad", "/abroad", "Abroad"], ["worlds", "/worlds", "Worlds"], ["plan", "/plan", "My plan"]];
-const MORE: [string, string, string][] = [["ask", "/ask", "Ask EVO"], ["circle", "/circle", "Circle"], ["add", "/add", "Add an event"], ["control", "/control", "Control room"], ["settings", "/settings", "Settings"]];
 const UNDER: Record<string, string> = { event: "home", contest: "iit", fest: "iit", trip: "abroad", world: "worlds", stamps: "plan" };
 
 /** On the Mac the calendar pad hangs in the rail and tears as you scroll through the days. */
@@ -31,7 +29,7 @@ function Lizard() { const [p, go] = useState({ x: 0, y: 0, r: 0 }); return <butt
 export function App() {
   const r = useRoute(), net = useStore((s) => s.net), has = useStore((s) => !!s.feed), at = r.page, city = useStore((s) => at === "fest" && !!s.feed?.fests.some((x) => x.id === r.a && MUMBAI.has(x.inst))), on = city ? "worlds" : UNDER[at] ?? at, [up, ready] = useState(false);
   useEffect(() => { ready(true); void start(); const t = setInterval(dress, 6e4); performance.setResourceTimingBufferSize?.(1500); void helper(); void watch(); const calm = setTimeout(() => void gather(), 6000); return () => { clearInterval(t); clearTimeout(calm); }; }, []);
-  useEffect(() => { document.body.dataset.page = at || "home"; if (at !== "event") document.body.dataset.world = at === "world" ? r.a : ""; const n = MENU.concat(MORE).find(([k]) => k === at)?.[2]; if (n) document.title = at === "home" ? "EVO" : `${n}, EVO`; }, [at, r.a]);
+  useEffect(() => { document.body.dataset.page = at || "home"; if (at !== "event") document.body.dataset.world = at === "world" ? r.a : ""; const n = at === "more" ? "More" : [...MENU, ...MORE].find(([k]) => k === at)?.[2]; if (n) document.title = at === "home" ? "EVO" : `${n}, EVO`; }, [at, r.a]);
   const P = PAGES[at] ?? Home, stock = at === "world" && SECTIONS.some((s) => s.id === r.a) ? r.a : undefined;
   return (
     <>

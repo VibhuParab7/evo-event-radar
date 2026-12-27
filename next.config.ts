@@ -16,7 +16,7 @@ const config: NextConfig = {
   agentRules: false,
   // The whole app is one page that reads the address itself. That lets it open any screen with no signal.
   async rewrites() {
-    return { beforeFiles: [], afterFiles: [{ source: "/:screen(event|world|radar|iit|contest|fest|abroad|trip|worlds|plan|circle|stamps|ask|add|control|settings|login)/:rest*", destination: "/" }], fallback: [] };
+    return { beforeFiles: [], afterFiles: [{ source: "/:screen(event|world|radar|iit|contest|fest|abroad|trip|worlds|plan|circle|stamps|ask|add|control|settings|more|login)/:rest*", destination: "/" }], fallback: [] };
   },
   async headers() {
     return [

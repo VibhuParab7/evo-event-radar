@@ -97,3 +97,9 @@ test("a Skillbox page's story leaves out its date box and its address", () => {
   const page = ["## Killatk Live", "When", "27 Dec 2026 - 27 Dec 202608:00 PM Onwards", "Where", "antiSOCIALMumbai", "Tickets", "INR 1099 – 1999", "Book NowAdd to calendar", "Share", "## Description", "Sonic Squad anniversary party", "Psy Trance Music", "antiSOCIAL", "Mathuradas Mill Compound, 242, Lower Parel Mumbai, Maharashtra", "Get Directions", "View on map", "## TERMS & CONDITIONS"];
   assert.deepEqual(boxStory(page), ["## Killatk Live", "Sonic Squad anniversary party", "Psy Trance Music", "## TERMS & CONDITIONS"]); assert.deepEqual(boxStory(["## A talk", "When they came home, nothing was left."]), ["## A talk", "When they came home, nothing was left."]);
 });
+test("every screen can be opened on an iPhone, from the bottom bar or from More", async () => {
+  const { MENU, MORE } = await import("../src/ui/menu.ts"), { readFileSync } = await import("node:fs"), at = (f: string) => readFileSync(new URL(`../${f}`, import.meta.url), "utf8");
+  const open = at("next.config.ts").match(/:screen\(([^)]+)\)/)![1].split("|"), below = ["event", "world", "contest", "fest", "trip", "stamps", "login", "more"]; // each of these opens from another screen
+  assert.deepEqual(open.filter((x) => !below.includes(x)).sort(), [...MENU, ...MORE].map(([, to]) => to.slice(1)).filter(Boolean).sort());
+  assert.match(at("src/ui/bits.tsx"), /href="\/more"/); assert.match(at("src/ui/app.tsx"), /MENU\.map/); assert.match(at("src/ui/pages/more.tsx"), /MORE/);
+});
