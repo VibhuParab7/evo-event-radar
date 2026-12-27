@@ -48,6 +48,9 @@ jobs:
           path: data/memory.json
           key: memory-${{ github.run_id }}
           restore-keys: memory-
+      - name: Bring over what the monthly check noted
+        if: steps.due.outputs.kind != 'no'
+        run: node scripts/monthly.mjs take
       - name: Scan
         if: steps.due.outputs.kind != 'no'
         run: |

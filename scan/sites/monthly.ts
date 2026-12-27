@@ -1,0 +1,18 @@
+// What Claude noted in its check on the 1st of each month (MONTHLY.md). A note only points at a page. EVO opens that page itself:
+// a plan goes on the wall when its own page names that day, and waits for your yes when it doesn't.
+import { existsSync, readFileSync } from "node:fs"; import type { Event, Found, SectionId, Soon } from "../../src/lib/types.ts"; import { addDays, dayKey, f, noon } from "../../src/lib/time.ts"; import type { Site } from "../site.ts"; import { get, md5 } from "../net.ts"; import { build } from "../build.ts"; import { findDates, toIso } from "../dates.ts"; import { lines } from "../text.ts";
+export type Note = { kind: "plan" | "trip" | "contest"; name: string; line: string; where: string; proof: string; url: string; start?: string; end?: string; time?: string; section?: SectionId; closes?: string; type?: "visit" | "summer"; covers?: string; who?: string; seen: string };
+const FILE = new URL("../../data/monthly/notes.json", import.meta.url), idOf = (u: string) => md5(u.split(/[?#]/)[0]);
+export function notes(kind: Note["kind"], now: Date, file: URL | string = FILE): Note[] { try { const l = existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")).finds as Note[]) : [], day = dayKey(now); return l.filter((x) => x.kind === kind && /^https:\/\//.test(x.url) && (kind === "plan" ? (x.end ?? x.start ?? "") >= day : (x.closes ?? addDays(x.seen, 60)) >= day)); } catch { return []; } }
+/** They join the new finds on the Abroad page. EVO then looks for a fee to apply on the organiser's page, and drops the ones that have it. */
+export const trips = (now: Date, l = notes("trip", now)): Found[] => l.map((x) => ({ id: `find-${idOf(x.url)}`, title: x.name, where: x.where, closes: x.closes ?? null, ...(x.covers ? { paid: x.covers } : {}), url: x.url, official: x.url, source: "Monthly check", type: x.type ?? "visit", firstSeen: noon(x.seen) }));
+export const contests = (now: Date, l = notes("contest", now)): Soon[] => l.map((x) => ({ id: `note-${idOf(x.url)}`, name: x.name, host: x.where, when: x.closes ? `Last day to register: ${f.date(noon(x.closes))}` : "The dates are on its page", line: x.line, todo: x.who ? `Check that you can enter: ${x.who}` : "Open its page and check who can enter", match: [], until: x.closes ?? addDays(x.seen, 60), url: x.url }));
+export function toPlan(x: Note, body: string | null, now: Date): Event | null {
+  const text = body ? lines(body) : [], shown = findDates(text.join("\n"), now).some((d) => d.start === x.start || (d.end && d.start <= x.start! && d.end >= x.start!)), host = new URL(x.url).hostname.replace(/^www\./, "");
+  const e = build({ title: x.name, start: toIso(x.start!, x.time), end: x.end ? toIso(x.end, "23:59") : null, timeUnknown: !x.time, url: x.url, source: { name: host, kind: "official" }, venue: x.where, lines: shown ? text : [x.line], text: shown ? text.join("\n").slice(0, 6000) : x.line, line: x.line, hint: x.section, confidence: shown ? .75 : .5, dateStatus: shown ? "Confirmed" : "Reported" }, now); if (!e) return null;
+  e.flags = [...(e.flags ?? []), shown ? "Found by the monthly check, and its page names this day." : "Found by the monthly check. Its page didn't show this day to EVO, so look before you go."]; return e;
+}
+export const monthly: Site = { id: "monthly", async read({ now }) {
+  const l = notes("plan", now), events: Event[] = []; let read = 0; await Promise.all(l.map(async (x) => { const p = await get(x.url, { ms: 20000 }); if (p.ok) read++; const e = toPlan(x, p.ok ? p.body : null, now); if (e) events.push(e); }));
+  return { events, part: true, note: l.length ? `${l.length} plans noted, ${read} of their pages opened` : "Nothing noted yet. It runs on the 1st of each month" };
+} };

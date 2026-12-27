@@ -31,8 +31,6 @@ INSTAGRAM_TOKEN=
 INSTAGRAM_TOKEN_EXPIRES=
 INSTAGRAM_USER_ID=
 
-# May EVO use a weekly check by Claude Code in the cloud? yes or no
-WEEKLY_CLOUD_CHECK=
 
 # EVO fills these in by itself after you sign in to Supabase
 NEXT_PUBLIC_SUPABASE_URL=
@@ -121,10 +119,10 @@ const STEPS = [
   ["Google AI Studio, for reading posters", () => keyStep("Google AI", "GEMINI_API_KEY", "https://aistudio.google.com/apikey", ["Sign in, accept the terms if you agree, then click Create API key.", "The project must have no billing. If its row shows a paid plan, use another project.", "Only public event text and posters are sent. Google's free tier may let its staff read them."], test.gemini)],
   ["YouTube, for organisers' videos and Shorts", () => keyStep("YouTube", "YOUTUBE_API_KEY", "https://console.cloud.google.com/apis/library/youtube.googleapis.com", ["Pick or make a project with no billing, then click Enable.", "Then open Credentials, click Create credentials, choose API key, and copy it."], test.youtube)],
   ["Tavily, for the nightly web search of public posts", () => keyStep("Tavily", "TAVILY_API_KEY", "https://app.tavily.com", ["Make a free account. The key is on the first page. No card is needed."], test.tavily)],
-  ["Three quick questions", async () => {
+  ["Two quick questions", async () => {
     if (!value("OWNER_EMAIL")) { const e = await ask("  Which email will you sign in to EVO with? "); if (/^\S+@\S+\.\S+$/.test(e)) put("OWNER_EMAIL", e); }
     const y = await ask("  Which year of college are you in: 1, 2, 3 or 4? "); if (/^[1-4]$/.test(y)) { mkdirSync(ROOT + "data/private", { recursive: true }); const f = ROOT + "data/private/me.json", old = existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : {}; writeFileSync(f, JSON.stringify({ ...old, year: ["First year", "Second year", "Third year", "Fourth year"][y - 1] }, null, 1) + "\n"); chmodSync(f, 0o600); }
-    const w = await ask("  May EVO use a weekly check by Claude Code in the cloud? It uses your Claude plan's limits, with no extra bill. yes or no: "); if (/^(y|yes|n|no)$/i.test(w)) put("WEEKLY_CLOUD_CHECK", /^y/i.test(w) ? "yes" : "no"); return true;
+    return true;
   }],
 ];
 

@@ -21,7 +21,7 @@ export const STATE: Record<State, { name: string; say: string }> = {
 };
 export const STATES = ["refused", "broken", "quiet", "elsewhere", "waiting", "working"] as const;
 export const ROUTE: Record<string, string> = { page: "Its own page", feed: "Its calendar or feed", browser: "The page in a real browser", sitemap: "Its site map", elsewhere: "Other sellers", search: "Web search" };
-const NAMES: Record<string, string> = { hand: "Events typed in and checked by hand", "unstop-fests": "College fests listed on Unstop", tedx: "TED's list of TEDx events", "iitb-lists": "IIT Bombay's AI and data talks, and its short courses", instagram: "Instagram accounts", youtube: "YouTube", telegram: "Telegram channels", "news-and-talk": "News, Bluesky and Mastodon", "fest-sites": "The fests' own sites", abroad: "Abroad: the page of every trip and programme", soon: "Contests opening soon: their own pages", learn: "Unstop: workshops on top campuses" };
+const NAMES: Record<string, string> = { hand: "Events typed in and checked by hand", monthly: "Claude's check on the 1st of each month", "unstop-fests": "College fests listed on Unstop", tedx: "TED's list of TEDx events", "iitb-lists": "IIT Bombay's AI and data talks, and its short courses", instagram: "Instagram accounts", youtube: "YouTube", telegram: "Telegram channels", "news-and-talk": "News, Bluesky and Mastodon", "fest-sites": "The fests' own sites", abroad: "Abroad: the page of every trip and programme", soon: "Contests opening soon: their own pages", learn: "Unstop: workshops on top campuses" };
 
 /** What a site answered, in words anyone can follow. */
 export function plain(t: Tried): string {

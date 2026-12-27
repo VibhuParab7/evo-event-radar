@@ -1,6 +1,6 @@
 # Sources
 
-This page is written by `node scripts/write-sources-md.mjs` from what the last scan really saw, on Sun 27 Dec at 3:01 PM. To change a source, edit `data/sources.json`.
+This page is written by `node scripts/write-sources-md.mjs` from what the last scan really saw, on Sun 27 Dec at 4:04 PM. To change a source, edit `data/sources.json`.
 
 EVO knows **242 places** to look.
 
@@ -242,12 +242,12 @@ These say no to programs or didn't answer, so EVO doesn't read them:
 | Source | State |
 |---|---|
 | Abroad: the page of every trip and programme | 140 found, last on Sun 27 Dec |
+| Instagram accounts | 62 found, last on Sun 27 Dec |
 | Events typed in and checked by hand | 57 found, last on Sun 27 Dec |
 | College fests listed on Unstop | 16 found, last on Sun 27 Dec |
 | Unstop: workshops on top campuses | 16 found, last on Sun 27 Dec |
 | Contests opening soon: their own pages | 7 found, last on Sun 27 Dec |
 | News, Bluesky and Mastodon | 5 found, last on Sun 27 Dec |
-| Instagram accounts | Waits for your free key |
 | Telegram channels | Works, nothing new |
 | YouTube | Works, nothing new |
 

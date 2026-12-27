@@ -82,6 +82,8 @@ This walks you through each free sign-in and tells you what to click. You can sk
 
 To scan every night without your computer, keep your copy in a **private** GitHub project and switch on the timer in [`scan.yml`](.github/workflows/scan.yml). It fits in GitHub's free minutes. A few sites answer a home computer but not GitHub's, and `npm run keep` reads those from yours.
 
+If you use Claude Code, [`MONTHLY.md`](MONTHLY.md) gives it a short check for the 1st of each month: about 35 questions that a program can't answer, picked from what your list lacks. It remembers what it asked, so it never searches everything twice.
+
 ## How it works
 
 ```mermaid

@@ -1,0 +1,396 @@
+[
+ {
+  "id": "mumbai-gallery-weekend",
+  "name": "Mumbai Gallery Weekend",
+  "months": [
+   1
+  ]
+ },
+ {
+  "id": "kala-ghoda",
+  "name": "Kala Ghoda Arts Festival",
+  "months": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "lollapalooza",
+  "name": "Lollapalooza India",
+  "months": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "mahindra-blues",
+  "name": "Mahindra Blues Festival",
+  "months": [
+   2
+  ]
+ },
+ {
+  "id": "mumbai-tech-week",
+  "name": "Mumbai Tech Week",
+  "months": [
+   2
+  ]
+ },
+ {
+  "id": "tiecon",
+  "name": "TiECon Mumbai",
+  "months": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "comic-con",
+  "name": "Mumbai Comic Con",
+  "months": [
+   4,
+   12
+  ]
+ },
+ {
+  "id": "spoken-fest",
+  "name": "Spoken Fest Mumbai",
+  "months": [
+   2,
+   12
+  ]
+ },
+ {
+  "id": "devils-circuit",
+  "name": "Devils Circuit Mumbai",
+  "months": [
+   1,
+   2,
+   3,
+   11
+  ]
+ },
+ {
+  "id": "hyrox",
+  "name": "HYROX Mumbai",
+  "months": [
+   5,
+   9
+  ]
+ },
+ {
+  "id": "bird-race",
+  "name": "Mumbai Bird Race",
+  "months": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "flamingo-festival",
+  "name": "Flamingo Festival",
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "ask": "flamingo festival OR flamingo boat ride Airoli Sewri Mumbai"
+ },
+ {
+  "id": "city-nature-challenge",
+  "name": "City Nature Challenge",
+  "months": [
+   4,
+   5
+  ],
+  "ask": "City Nature Challenge Mumbai bioblitz"
+ },
+ {
+  "id": "fireflies",
+  "name": "Fireflies Festival",
+  "months": [
+   5,
+   6
+  ],
+  "ask": "fireflies festival Purushwadi OR Bhandardara OR Rajmachi"
+ },
+ {
+  "id": "elephanta-festival",
+  "name": "Elephanta Festival",
+  "months": [
+   2,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "aws-summit",
+  "name": "AWS Summit Mumbai",
+  "months": [
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "aws-community-day",
+  "name": "AWS Community Day Mumbai",
+  "months": [
+   4,
+   5
+  ]
+ },
+ {
+  "id": "google-io-extended",
+  "name": "Google I/O Extended Mumbai",
+  "months": [
+   6,
+   7
+  ]
+ },
+ {
+  "id": "devfest",
+  "name": "DevFest Mumbai",
+  "months": [
+   10,
+   11,
+   12
+  ]
+ },
+ {
+  "id": "microsoft-ai-tour",
+  "name": "Microsoft AI Tour Mumbai",
+  "months": [
+   1,
+   12
+  ]
+ },
+ {
+  "id": "global-fintech-fest",
+  "name": "Global Fintech Fest",
+  "months": [
+   8,
+   9,
+   10
+  ]
+ },
+ {
+  "id": "cfa-conference",
+  "name": "India Investment Conference",
+  "months": [
+   1,
+   2
+  ],
+  "ask": "CFA Society India investment conference Mumbai student"
+ },
+ {
+  "id": "investor-week",
+  "name": "World Investor Week",
+  "months": [
+   10,
+   11
+  ],
+  "ask": "World Investor Week NSE OR BSE OR NISM Mumbai students"
+ },
+ {
+  "id": "gsoc",
+  "name": "Google Summer of Code",
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "ask": "Google Summer of Code contributor applications"
+ },
+ {
+  "id": "mami",
+  "name": "MAMI Mumbai Film Festival",
+  "months": [
+   10,
+   11
+  ]
+ },
+ {
+  "id": "kashish",
+  "name": "KASHISH Film Festival",
+  "months": [
+   5,
+   6
+  ]
+ },
+ {
+  "id": "litfest",
+  "name": "Mumbai LitFest",
+  "months": [
+   11
+  ],
+  "ask": "Mumbai LitFest Literature Live"
+ },
+ {
+  "id": "prithvi-festival",
+  "name": "Prithvi Theatre Festival",
+  "months": [
+   11
+  ]
+ },
+ {
+  "id": "ncpa-jazz",
+  "name": "NCPA International Jazz Festival",
+  "months": [
+   11
+  ]
+ },
+ {
+  "id": "art-mumbai",
+  "name": "Art Mumbai",
+  "months": [
+   11
+  ],
+  "ask": "Art Mumbai fair Mahalaxmi"
+ },
+ {
+  "id": "design-mumbai",
+  "name": "Design Mumbai",
+  "months": [
+   11
+  ]
+ },
+ {
+  "id": "bandra-fair",
+  "name": "Mount Mary Fair",
+  "months": [
+   9
+  ],
+  "ask": "Mount Mary Bandra Fair"
+ },
+ {
+  "id": "ganeshotsav",
+  "name": "Ganeshotsav Walk",
+  "months": [
+   8,
+   9
+  ],
+  "ask": "Ganeshotsav heritage walk OR pandal tour Mumbai"
+ },
+ {
+  "id": "garba",
+  "name": "Navratri Garba Nights",
+  "months": [
+   9,
+   10
+  ],
+  "ask": "Navratri garba nights passes Borivali OR Goregaon OR Mumbai"
+ },
+ {
+  "id": "mumbai-half",
+  "name": "Mumbai Half Marathon",
+  "months": [
+   8
+  ]
+ },
+ {
+  "id": "navy-half",
+  "name": "Navy Half Marathon",
+  "months": [
+   11
+  ],
+  "ask": "WNC Navy Half Marathon Mumbai"
+ },
+ {
+  "id": "thane-varsha",
+  "name": "Thane Varsha Marathon",
+  "months": [
+   8
+  ]
+ },
+ {
+  "id": "satara-hill",
+  "name": "Satara Hill Half Marathon",
+  "months": [
+   8,
+   9
+  ]
+ },
+ {
+  "id": "mumbai-ultra",
+  "name": "Mumbai Ultra",
+  "months": [
+   8
+  ],
+  "ask": "Mumbai Ultra 12 hour run"
+ },
+ {
+  "id": "tmm-registration",
+  "name": "Tata Mumbai Marathon Registration",
+  "months": [
+   7,
+   8,
+   9
+  ],
+  "ask": "Tata Mumbai Marathon registration opens"
+ },
+ {
+  "id": "vasai-virar",
+  "name": "Vasai-Virar Marathon",
+  "months": [
+   12
+  ]
+ },
+ {
+  "id": "monsoon-treks",
+  "name": "Monsoon Trek Season",
+  "months": [
+   6,
+   7
+  ],
+  "ask": "monsoon trek batches from Mumbai"
+ },
+ {
+  "id": "malhar",
+  "name": "Malhar",
+  "months": [
+   8
+  ],
+  "ask": "Malhar St Xavier's College fest"
+ },
+ {
+  "id": "umang",
+  "name": "Umang",
+  "months": [
+   8
+  ],
+  "ask": "Umang NM College fest"
+ },
+ {
+  "id": "sunburn",
+  "name": "Sunburn Festival",
+  "months": [
+   12
+  ]
+ },
+ {
+  "id": "smart-india-hackathon",
+  "name": "Smart India Hackathon",
+  "months": [
+   8,
+   9
+  ]
+ },
+ {
+  "id": "amazon-ml",
+  "name": "Amazon ML Challenge",
+  "months": [
+   8,
+   9
+  ]
+ },
+ {
+  "id": "codevita",
+  "name": "TCS CodeVita",
+  "months": [
+   7,
+   8
+  ]
+ }
+]
