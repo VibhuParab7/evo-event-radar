@@ -85,7 +85,7 @@ To scan every night without your computer, keep your copy in a **private** GitHu
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Public websites] --> B[Readers<br>one per site]
   P[Posters, videos,<br>web search] --> B
   B --> C[Check dates, prices,<br>age and entry rules]
