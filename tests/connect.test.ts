@@ -21,6 +21,9 @@ test("one run makes the database, locks it, puts the site up and hands you a cod
   const jobs = (await S.db.query<{ jobname: string }>("select jobname from cron.job order by 1")).rows.map((j) => j.jobname); assert.deepEqual(jobs, ["evo-tick", "evo-tidy"]); assert.equal((await S.db.query<{ n: number }>("select count(*)::int n from owner")).rows[0].n, 1); assert.equal((await S.db.query<{ n: number }>("select count(*)::int n from feed")).rows[0].n, 4);
 });
 test("running it again changes nothing that matters, and makes a fresh code on request", async () => { const before = readFileSync(envFile, "utf8"), r = await run([], "yes"); assert.equal(r.code, 0, r.out); assert.equal(readFileSync(envFile, "utf8"), before, "the same keys stay"); assert.equal((readFileSync(log, "utf8").match(/projects create/g) ?? []).length, 1); assert.equal((readFileSync(log, "utf8").match(/orgs create/g) ?? []).length, 1); const c = await run(["code"], ""); assert.equal(c.code, 0, c.out); assert.match(c.out, /Your code: .*\d{6}/); });
+test("a renewed key goes to GitHub only, and the website and database stay as they are", async () => {
+  writeFileSync(log, ""); const r = await run(["keys"], ""), l = readFileSync(log, "utf8"); assert.equal(r.code, 0, r.out); assert.match(r.out, /Done\. .*saved|saved/); assert.match(l, /gh secret set GEMINI_API_KEY -R/); assert.equal(/vercel|supabase/.test(l), false, l); assert.equal(r.out.includes("test-gemini-key"), false);
+});
 test("npm run setup can do one named step, and says so when there is no such step", async () => {
   const { pick } = await import("../scripts/setup.mjs"), first = (w?: string) => pick(w).map((x: unknown[]) => String(x[0]).split(/[ ,]/)[0]);
   assert.equal(first().length, 7); assert.deepEqual(first("instagram"), ["Instagram"]); assert.deepEqual(first("Google"), ["Google"]); assert.deepEqual(first("questions"), ["Two"]); assert.deepEqual(first("tik tok"), []);

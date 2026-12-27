@@ -134,6 +134,9 @@ async function main(word) {
   say(bold("\nEVO setup")); say("Do as many steps as you like. Everything here is free. If a page asks for a payment card, skip that step.\n"); const out = [], list = pick(word); again = list.length < STEPS.length;
   if (!list.length) return say(`There is no step called "${word}". Type one of these after npm run setup: ${STEPS.map(([n]) => n.split(/[ ,]/)[0].toLowerCase().replace("three", "questions")).join(", ")}\n`);
   for (const [i, [name, run]] of list.entries()) { say(bold(list.length > 1 ? `Step ${i + 1} of ${list.length}: ${name}` : name)); let ok = false; try { ok = await run(); } catch (e) { if (e !== "skip") throw e; say("  Skipped."); } out.push([name, ok]); say(); }
-  say(bold("Finished")); for (const [n, ok] of out) say(`  ${ok ? green("Works  ") : "Skipped"}  ${n}`); if (value("OWNER_EMAIL") && (await test.supabase()) && (await test.vercel())) { const c = await import("./connect.mjs"); await c.main(); } else say("\nTo put EVO on your iPhone, do the Supabase and Vercel steps and give your email, then run npm run setup again.\n");
+  say(bold("Finished")); for (const [n, ok] of out) say(`  ${ok ? green("Works  ") : "Skipped"}  ${n}`);
+  // One renewed key, and EVO is online already: GitHub gets it, and nothing else needs to be put up again
+  if (list.length === 1 && value("SITE_URL") && /^(Instagram|Google|YouTube|Tavily)/.test(list[0][0])) { say(); if (out[0][1]) (await import("./connect.mjs")).keys(); return; }
+  if (value("OWNER_EMAIL") && (await test.supabase()) && (await test.vercel())) { const c = await import("./connect.mjs"); await c.main(); } else say("\nTo put EVO on your iPhone, do the Supabase and Vercel steps and give your email, then run npm run setup again.\n");
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) { if (process.argv[2] === "file") { if (!existsSync(FILE)) { writeFileSync(FILE, TEMPLATE); chmodSync(FILE, 0o600); } say("Made .env.local with empty lines"); } else { try { await main(process.argv[2]); } catch (e) { say(red(`\n${e.message}\n`)); process.exitCode = 1; } process.exit(process.exitCode ?? 0); } }
